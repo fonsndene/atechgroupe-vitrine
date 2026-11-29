@@ -9,8 +9,10 @@ Site vitrine officiel de **ATECH GROUPE**, startup technologique basée à Dakar
 
 ## 📋 Description
 
-Site vitrine statique présentant :
-- Services : Développement web/mobile, IT & e-boutique, Conseil digital
+Site vitrine statique (design « Dark Studio », v2, novembre 2026) présentant :
+- Développement digital : sites web, e-commerce pour entreprises, apps mobiles, SaaS, UI/UX, maintenance & SEO
+- Studio créatif : montage vidéo haute rétention, motion design, identité visuelle
+- Matériel informatique sur commande (WhatsApp). La boutique en ligne a été retirée.
 - Réalisations & projets
 - Formulaire de contact
 - Informations de contact
@@ -29,6 +31,10 @@ Fichier `index.html` à déposer dans `public_html/`.
 
 ## 📞 Contact
 
-- **Tél** : +221 76 382 11 52
+- **Tél** : +221 78 608 21 15
 - **Email** : contact@atechgroupe.com
 - **Adresse** : Fann, Dakar, Sénégal
+
+## 🗄️ Archives
+
+L'ancien site (v1) et les fichiers de la boutique en ligne sont dans `_archive/`, exclu du déploiement via `.vercelignore`.

@@ -1,7 +1,6 @@
 # robots.txt — ATECH GROUPE
 User-agent: *
 Allow: /
-Disallow: /admin.html
 
 # Crawlers IA / moteurs génératifs (visibilité AI Overviews, ChatGPT, Perplexity, Claude)
 User-agent: GPTBot

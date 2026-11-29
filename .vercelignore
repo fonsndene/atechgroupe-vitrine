@@ -14,7 +14,8 @@ scripts/
 rtk/
 skills-lock.json
 
-# Variantes archivées
+# Variantes archivées (ancien site, boutique retirée)
+_archive/
 _archive_vitrine-sans-photos.html
 _backup_*.html
 atechgroupe_vitrine.html

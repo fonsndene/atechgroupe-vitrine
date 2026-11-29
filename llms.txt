@@ -1,28 +1,25 @@
 # ATECH GROUPE
 
-> Agence web et technologique basée à Dakar (Sénégal). ATECH GROUPE conçoit des sites web premium, des applications mobiles iOS/Android, des plateformes SaaS et des solutions e-commerce, et vend du matériel informatique. Devis gratuit, paiement Wave & Orange Money, livraison à Dakar.
+> Agence digitale et studio créatif basée à Dakar (Sénégal). ATECH GROUPE conçoit des sites web, des applications mobiles iOS/Android, des plateformes SaaS et des boutiques en ligne pour les entreprises. Son studio créatif réalise du montage vidéo haute rétention, du motion design et des identités visuelles. Matériel informatique disponible sur commande. Devis gratuit sous 24 h.
 
 ## Pages principales
 - [Accueil](https://www.atechgroupe.com/): présentation de l'agence, services, réalisations, offres et contact.
-- [Services](https://www.atechgroupe.com/#services): développement digital et e-boutique informatique.
-- [Réalisations](https://www.atechgroupe.com/#portfolio): projets livrés (SADG, Médicos del Mundo, École Christ Roi, SWAA, RNP+).
-- [Offres & tarifs](https://www.atechgroupe.com/#tarifs): formules Starter, Business, Premium.
-- [FAQ](https://www.atechgroupe.com/#faq): paiement, délais, maintenance, zone d'intervention.
+- [Services](https://www.atechgroupe.com/#services): développement digital, studio créatif, matériel informatique sur commande.
+- [Réalisations](https://www.atechgroupe.com/#realisations): projets livrés (SADG, Médicos del Mundo, École Christ Roi, SWAA, RNP+).
+- [Offres](https://www.atechgroupe.com/#offres): formules Starter, Business, Premium et Pack créatif.
+- [FAQ](https://www.atechgroupe.com/#faq): paiement, délais, studio créatif, matériel, maintenance, zone d'intervention.
 - [Contact](https://www.atechgroupe.com/#contact): devis gratuit sous 24 h.
 
 ## Services
-- Site vitrine premium : site professionnel, rapide, responsive et référencé.
-- E-commerce & boutique : vente en ligne avec paiement Wave/Orange Money, gestion des stocks, tableau de bord.
-- Application mobile : iOS et Android (native ou cross-platform), publiée sur les stores.
-- Plateforme SaaS : outils métier et systèmes d'information sur mesure.
-- UI/UX Design : maquettes, prototypes interactifs, design systems.
-- Maintenance & SEO : contrat mensuel, mises à jour, sauvegardes, référencement.
+- Développement digital : site vitrine premium, e-commerce pour entreprises (paiement Wave/Orange Money), application mobile, plateforme SaaS, UI/UX design, maintenance et SEO.
+- Studio créatif : montage vidéo haute rétention (Reels, TikTok, YouTube), motion design, identité visuelle (logo, charte, flyers, affiches, kakémonos), contenus réseaux sociaux.
+- Matériel informatique : sur commande uniquement, devis par WhatsApp, livraison à Dakar.
 
 ## Faits clés
-- Localisation : Fann, Dakar, Sénégal. Zone servie : tout le Sénégal (Dakar, Thiès, Saint-Louis, Ziguinchor) et l'Afrique de l'Ouest.
-- Contact : +221 78 608 21 15 (téléphone & WhatsApp), contact@atechgroupe.com.
-- Horaires : lundi à samedi, 8 h – 19 h.
-- Paiement : Wave, Orange Money, virement bancaire, espèces (devise XOF / FCFA).
-- Délais : site vitrine 7–14 jours ; e-commerce 3–4 semaines ; app mobile / SaaS 6 semaines à 3 mois.
-- Maintenance à partir de 35 000 FCFA/mois.
+- Localisation : Fann, Dakar, Sénégal. Zone servie : tout le Sénégal et l'Afrique de l'Ouest.
+- Contact : +221 78 608 21 15 (téléphone et WhatsApp), contact@atechgroupe.com.
+- Horaires : lundi à samedi, 8 h à 19 h.
+- Paiement : Wave, Orange Money, virement bancaire, espèces (XOF / FCFA).
+- Délais : site vitrine 7 à 14 jours ; e-commerce 3 à 4 semaines ; application mobile / SaaS 6 semaines à 3 mois.
+- Maintenance à partir de 35 000 FCFA par mois.
 - Note clients : 5/5 (3 avis publiés).
