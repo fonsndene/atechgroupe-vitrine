@@ -3,20 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.atechgroupe.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://www.atechgroupe.com/hero-affiche.webp</image:loc>
-      <image:title>ATECH GROUPE, agence digitale et studio créatif à Dakar</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.atechgroupe.com/digital-jour.webp</image:loc>
-      <image:title>Développement digital : sites web, applications mobiles, SaaS</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.atechgroupe.com/studio-tournage.webp</image:loc>
-      <image:title>Studio créatif : montage vidéo, motion design, identité visuelle à Dakar</image:title>
+      <image:loc>https://www.atechgroupe.com/assets/plates/photo.webp</image:loc>
+      <image:title>ATECH GROUPE : produit à Dakar, livré sous votre marque</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.atechgroupe.com/proj-sadg.webp</image:loc>

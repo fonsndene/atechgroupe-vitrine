@@ -1,66 +1,50 @@
-# ATECH GROUPE : agence digitale et studio créatif à Dakar, Sénégal
+# ATECH GROUPE
 
-> ATECH GROUPE (Atechgroupe) est une agence basée à Fann, Dakar (Sénégal). Elle conçoit des sites web, des applications mobiles, des plateformes SaaS et des boutiques en ligne pour les entreprises, et réalise via son studio créatif du montage vidéo haute rétention, du motion design et des identités visuelles. Slogan : « Votre vision, notre code, votre succès. »
+> Agence digitale et studio créatif basée à Fann, Dakar (Sénégal). Partenaire de production en marque blanche des agences internationales : développement web et mobile, plateformes SaaS, vidéo institutionnelle, post-production, motion design et identité visuelle. Les livrables partent au nom de l'agence. Un NDA est signé avant tout brief. Site en français, version anglaise disponible (?lang=en).
 
-## Présentation
-ATECH GROUPE accompagne les entreprises, PME, écoles et ONG du Sénégal et d'Afrique de l'Ouest. L'agence couvre deux pôles : le développement digital et le studio créatif. Elle fournit aussi du matériel informatique sur commande. Le suivi se fait sur place à Dakar ou à distance (WhatsApp, Zoom, email).
+## Pages principales
+- [Accueil](https://www.atechgroupe.com/): connaissement de production, « Produit à Dakar. Livré sous votre marque. »
+- [Services](https://www.atechgroupe.com/#services): manifeste des services ATG-01 à ATG-07.
+- [Marque blanche](https://www.atechgroupe.com/#marque-blanche): votre marque, NDA avant le brief, validation de chaque étape par l'agence.
+- [Partenaire local](https://www.atechgroupe.com/#terrain): exécution terrain au Sénégal et en Afrique de l'Ouest.
+- [Méthode](https://www.atechgroupe.com/#methode): suivi du projet en 5 étapes.
+- [Réalisations](https://www.atechgroupe.com/#realisations): SADG, Médicos del Mundo, SWAA Sénégal, École Christ Roi, RNP+.
+- [Brief](https://www.atechgroupe.com/#brief): envoi d'un brief par WhatsApp, réponse sous 24 h.
 
-## Développement digital
-1. Site vitrine premium : site professionnel, rapide, responsive et bien référencé.
-2. E-commerce pour entreprises : boutique en ligne pour le client, avec paiement Wave/Orange Money, gestion des stocks et tableau de bord.
-3. Application mobile : iOS et Android, native ou cross-platform, publiée sur les stores, maintenance incluse la première année.
-4. Plateforme SaaS : outils métier et systèmes d'information sur mesure.
-5. UI/UX design : maquettes, prototypes interactifs et guides de style.
-6. Maintenance & SEO : mises à jour, sauvegardes automatiques, corrections et référencement.
+## Services
+- ATG-01 Développement web & mobile : sites, e-commerce pour les clients de l'agence, applications iOS/Android, plateformes SaaS.
+- ATG-02 Vidéo institutionnelle : films corporate, reportages, contenus institutionnels tournés au Sénégal et en Afrique de l'Ouest.
+- ATG-03 Post-production : montage haute rétention (Reels, TikTok, YouTube), sous-titres dynamiques, sound design.
+- ATG-04 Motion design : animation de logo, vidéos explicatives, habillages.
+- ATG-05 Identité visuelle : logo, charte, flyers, affiches, kakémonos, réseaux sociaux.
+- ATG-06 Projets complets : pilotage et livraison de bout en bout.
+- ATG-07 Matériel informatique : sur commande uniquement, devis WhatsApp, livraison à Dakar.
 
-## Studio créatif
-1. Montage vidéo haute rétention : Reels, TikTok et YouTube, accroche dans les 3 premières secondes, rythme serré, sous-titres dynamiques, sound design.
-2. Motion design : animation de logo, vidéos explicatives, habillages et chiffres animés.
-3. Identité visuelle : logo, couleurs, typographies et charte graphique, déclinés sur flyers, affiches, kakémonos et cartes de visite.
-4. Contenus réseaux sociaux : visuels et formats vidéo réguliers alignés sur l'identité de la marque.
+## Méthode
+1. Brief reçu. 2. NDA scellé. 3. Production à Dakar. 4. Validation par votre agence. 5. Livré sous votre marque.
 
-## Matériel informatique
-Sur commande uniquement : ordinateurs portables et de bureau, écrans, réseau et WiFi, stockage, imprimantes et accessoires. Devis par WhatsApp, livraison à Dakar.
-
-## Offres
-- Starter : pour indépendants et commerçants. Site vitrine 5 pages, design responsive, formulaire de contact, hébergement 1 an et nom de domaine .sn inclus, livraison en 2 semaines. Paiement en 2 fois possible.
-- Business (le plus demandé) : pour PME. Site complet et e-commerce, paiement Wave/Orange Money, tableau de bord admin, SEO et vitesse optimisés, formation incluse, 3 mois de maintenance. Paiement en 3 fois possible.
-- Premium : application mobile iOS et Android, plateforme SaaS sur mesure, API et intégrations, architecture évolutive, maintenance dédiée, support prioritaire. Selon complexité.
-- Pack créatif : pour les marques qui publient chaque semaine. Montages vidéo haute rétention, motion design, identité visuelle, flyers et affiches, visuels réseaux sociaux, révisions incluses. Au mois ou à la pièce.
-
-## Réalisations
-- SADG (Société Africaine de Distribution de Gaz) : plateforme de gestion (stocks, distribution, facturation, tableau de bord temps réel).
-- Médicos del Mundo Sénégal : plateforme SaaS hautement sécurisée pour une ONG médicale.
-- École Christ Roi (Dakar) : site web institutionnel.
-- SWAA Sénégal : site web d'ONG (Society for Women and AIDS in Africa).
-- RNP+ Sénégal : site web d'organisation.
+## Faits clés
+- Adresse : Fann, Dakar, Sénégal. Fuseau GMT. Zone : Sénégal (Dakar, Thiès, Saint-Louis, Ziguinchor) et Afrique de l'Ouest.
+- Contact : +221 78 608 21 15 (téléphone et WhatsApp), contact@atechgroupe.com. Lundi au samedi, 8 h à 19 h.
+- Délais : site vitrine 7 à 14 jours ; e-commerce 3 à 4 semaines ; application mobile / SaaS 6 semaines à 3 mois ; vidéo et design selon le volume.
+- Paiement : généralement 50 % à la commande, 50 % à la livraison ; virement, Wave, Orange Money, espèces.
+- Maintenance à partir de 35 000 FCFA par mois.
+- Les projets réalisés en marque blanche pour des agences restent confidentiels et ne sont pas publiés.
 
 ## Questions fréquentes
-Q : Comment se passe le paiement ?
-R : En plusieurs fois (généralement 50 % à la commande, 50 % à la livraison). Wave, Orange Money, virement bancaire ou espèces.
+Q : Comment fonctionne la marque blanche ?
+R : Vous nous briefez, nous produisons, vous livrez à votre client au nom de votre agence. ATECH ne signe pas le travail et ne contacte pas votre client, sauf demande de votre part.
 
-Q : Combien de temps pour livrer un site ?
-R : Site vitrine : 7 à 14 jours ouvrables. E-commerce : 3 à 4 semaines. Application mobile ou SaaS : 6 semaines à 3 mois.
+Q : Signez-vous un NDA ?
+R : Oui. Un accord de confidentialité est signé avant que tout brief détaillé ne soit partagé.
 
-Q : Faites-vous du montage vidéo et de l'identité visuelle ?
-R : Oui : vidéos haute rétention pour Reels, TikTok et YouTube, motion design, identité visuelle (logo, charte, flyers, affiches, kakémonos). Le délai est fixé dans le devis selon le volume.
+Q : Intervenez-vous hors de Dakar ?
+R : Oui, dans tout le Sénégal et en Afrique de l'Ouest, avec un suivi à distance par WhatsApp, Zoom et email.
 
-Q : Vendez-vous encore du matériel informatique ?
-R : Oui, sur commande, avec devis par WhatsApp et livraison à Dakar.
+## Témoignages (clients directs)
+- Omar Diallo, directeur, SADG : plateforme de gestion complète (stocks, bouteilles de gaz, distribution, facturation, tableau de bord temps réel).
+- Médicos del Mundo, coordination Sénégal : plateforme SaaS au niveau de sécurité remarquable (chiffrement, authentification renforcée, gestion fine des accès).
+- Béaz Gamiz, directrice, École Christ Roi Dakar : site adopté immédiatement par parents et élèves, livré dans les délais.
 
-Q : Est-ce que je peux modifier mon site moi-même ?
-R : Oui, via un tableau de bord simple. Formation incluse dans les offres Business et Premium.
-
-Q : Proposez-vous la maintenance ?
-R : Oui, à partir de 35 000 FCFA par mois : mises à jour, sauvegardes, corrections, hébergement, support WhatsApp.
-
-Q : Travaillez-vous hors de Dakar ?
-R : Oui, partout au Sénégal et en Afrique de l'Ouest, avec suivi à distance.
-
-## Coordonnées
-- Adresse : Fann, Dakar, Sénégal
-- Téléphone & WhatsApp : +221 78 608 21 15
-- Email : contact@atechgroupe.com
-- Horaires : lundi à samedi, 8 h à 19 h
-- Site : https://www.atechgroupe.com/
-- Note clients : 5/5 (3 avis)
+## In English
+ATECH GROUPE is a digital agency and creative studio in Dakar, Senegal, working as a white-label production partner for international agencies: web and mobile development, SaaS platforms, corporate video, post-production, motion design and visual identity. Deliverables leave under the agency's name; an NDA is signed before every brief. English version: https://www.atechgroupe.com/?lang=en

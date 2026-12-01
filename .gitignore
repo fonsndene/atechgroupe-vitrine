@@ -56,3 +56,10 @@ scripts/update_images_atech.sql
 scripts/gen_import.py
 scripts/gen_descriptions.py
 scripts/images_tool.py
+
+# Impeccable : fichiers de travail (maquettes, captures, mesures)
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/build/
+.impeccable/tmp/
+.impeccable/live/

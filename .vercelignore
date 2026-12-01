@@ -27,3 +27,13 @@ Logo gamme Atech groupe/
 # Signatures e-mail — usage interne, jamais servies comme page publique
 Signature-*.html
 Signature-*.png
+
+# Contexte design (Impeccable) et sources des visuels : jamais déployés
+.impeccable/
+PRODUCT.md
+DESIGN.md
+assets/plates/photo.png
+assets/plates/nda-tag.png
+assets/plates/stamp.png
+assets/plates/*.json
+assets/plates/ink-wear.png.json
