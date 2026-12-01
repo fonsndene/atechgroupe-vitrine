@@ -8,7 +8,7 @@
 <meta name="keywords" content="production marque blanche Dakar, white label agency Senegal, sous-traitance agence Dakar, vidéo institutionnelle Dakar, motion design Sénégal, identité visuelle Dakar, développement web Dakar, partenaire local Afrique de l'Ouest">
 <meta name="author" content="ATECH GROUPE">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0E1F45">
+<meta name="theme-color" content="#1E4FD6">
 <link rel="canonical" href="https://www.atechgroupe.com/">
 <link rel="alternate" hreflang="fr" href="https://www.atechgroupe.com/">
 <link rel="alternate" hreflang="en" href="https://www.atechgroupe.com/?lang=en">
@@ -19,7 +19,7 @@
 <meta name="ICBM" content="14.6928, -17.4467">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/brand/ATech-apple-touch-180.png">
-<link rel="preload" as="image" href="/assets/plates/photo.webp" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/team-hero.webp" fetchpriority="high">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ATECH GROUPE">
 <meta property="og:locale" content="fr_FR">
@@ -406,343 +406,261 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Stick+No+Bills:wght@600;700;800&family=Jockey+One&family=Spline+Sans:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* ── Tokens : le connaissement du port de Dakar ── */
 :root{
-  --paper:#ECF0F6;      /* papier du connaissement */
-  --paper-2:#E2E8F2;
-  --bar:#F8F8F8;        /* barre de navigation */
-  --ink:#0E1F45;        /* encre marine : filets, pochoir */
-  --ink-soft:#46536F;
-  --blue:#0B3CA8;       /* actions */
-  --blue-deep:#082E85;
-  --orange:#EF6A1D;     /* réservé au scellé NDA et à l'étape en cours */
-  --white:#FFFFFF;
-  --stencil:'Stick No Bills', 'Arial Narrow', sans-serif;
-  --label:'Barlow Condensed', 'Arial Narrow', sans-serif;
-  --head:'Jockey One', 'Arial Narrow', sans-serif;
-  --text:'Spline Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --rule:2px;
-  --gutter:clamp(16px, 3.4vw, 64px);
-  --max:1600px;
-  --ease:cubic-bezier(.2,.75,.2,1);
+  --blue:#1E4FD6; --blue-deep:#15309B; --blue-2:#3A6BF0; --blue-soft:#EEF2FE; --blue-line:#D6E0FB;
+  --ink:#0F1730; --text:#4B5368; --muted:#7A8297; --line:#E8EBF3; --bg:#FFFFFF; --bg-soft:#F6F8FD;
+  --radius:14px; --shadow:0 10px 30px rgba(21,48,155,.08); --shadow-sm:0 4px 14px rgba(21,48,155,.07);
+  --font:'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --gutter:clamp(16px,4vw,40px); --max:1200px; --ease:cubic-bezier(.2,.75,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
-a{color:inherit}
+a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+::selection{background:var(--blue);color:#fff}
 input,select,textarea{accent-color:var(--blue)}
-.manifest .ref,.slip-head,.h-fields li:first-child span,.coords a{font-variant-numeric:tabular-nums}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip:focus{position:fixed;top:10px;left:10px;width:auto;height:auto;clip:auto;z-index:200;background:var(--blue);color:#fff;padding:10px 16px}
+.skip:focus{position:fixed;top:10px;left:10px;width:auto;height:auto;clip:auto;z-index:200;background:var(--blue);color:#fff;padding:10px 16px;border-radius:8px}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:clamp(64px,8vw,104px)}
+.blue{color:var(--blue)}
 
-/* typographie */
-.stencil{font-family:var(--stencil);font-weight:700;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
-.label{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--ink-soft)}
-.h2{font-size:clamp(46px,6.2vw,104px)}
-.lede{font-size:clamp(17px,1.35vw,21px);color:var(--ink-soft);max-width:58ch}
+/* titres de section */
+.kicker{display:flex;align-items:center;justify-content:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.kicker::before,.kicker::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.kicker.left{justify-content:flex-start}
+.title{font-size:clamp(28px,3.4vw,40px);font-weight:600;line-height:1.2;letter-spacing:-.01em;margin-top:10px}
+.head-center{text-align:center;margin-bottom:clamp(36px,4.5vw,56px)}
 
 /* boutons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--text);font-weight:600;font-size:16px;line-height:1.1;
-  padding:15px 26px;border-radius:6px;border:2px solid var(--ink);text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease), color .2s var(--ease), transform .2s var(--ease)}
-.btn-blue{background:var(--blue);border-color:var(--blue);color:#fff}
-.btn-blue:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
-.btn-line{background:transparent;color:var(--ink)}
-.btn-line:hover{background:var(--ink);color:#fff}
-.btn:active{transform:translateY(1px)}
+.cta{display:inline-flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:8px;font-weight:600;font-size:14px;letter-spacing:.02em;text-transform:uppercase;cursor:pointer;border:1.5px solid transparent;transition:background-color .2s var(--ease), color .2s var(--ease), transform .2s var(--ease), box-shadow .2s var(--ease)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(30,79,214,.25)}
+.btn-blue:hover{background:var(--blue-deep);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--blue);color:var(--blue);background:#fff}
+.btn-ghost:hover{background:var(--blue-soft)}
+.btn-white{background:#fff;color:var(--blue)}
+.btn-white:hover{transform:translateY(-2px)}
+.circle{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--blue-line);color:var(--blue);background:#fff;transition:background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease)}
+.circle svg{width:18px;height:18px}
+.cta:hover .circle,.circle:hover{background:var(--blue);color:#fff;border-color:var(--blue);transform:rotate(-30deg)}
+.circle.sm{width:36px;height:36px}.circle.sm svg{width:15px;height:15px}
 
 /* ── Navigation ── */
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--bar);border-bottom:1px solid #D9DEE8;height:max(64px, calc(100vw * 114 / 2688))}
-.nav-inner{height:100%;display:flex;align-items:center;padding-left:2.6vw;padding-right:1.1vw;gap:2vw}
-.brand{display:flex;align-items:center;gap:1vw;text-decoration:none;font-family:var(--text);font-weight:700;letter-spacing:.02em;font-size:max(18px, calc(100vw * 50 / 2688));color:var(--ink)}
-.brand img{height:max(30px, calc(100vw * 60 / 2688));width:auto}
-.brand .sep{width:2px;align-self:stretch;margin-block:.2em;background:var(--ink)}
-.nav-links{list-style:none;display:flex;margin-left:auto;margin-right:auto;gap:max(22px, 3.2vw)}
-.nav-links a{text-decoration:none;font-size:max(15px, calc(100vw * 36 / 2688));color:var(--ink)}
-.nav-links a:hover{color:var(--blue)}
-.lang{display:flex;align-items:center;gap:8px;font-size:max(15px, calc(100vw * 34 / 2688))}
-.lang button{background:none;border:0;cursor:pointer;color:var(--ink);padding:4px 2px}
-.lang button[aria-pressed="true"]{color:var(--ink);font-weight:700}
-.lang span{color:var(--ink-soft)}
-.nav .btn{font-size:max(15px, calc(100vw * 31 / 2688));padding:0 1em;min-width:calc(100vw * 309 / 2688);height:max(44px, calc(100vw * 70 / 2688));border-radius:calc(100vw * 8 / 2688)}
-.burger{display:none;margin-left:auto;width:46px;height:46px;border:2px solid var(--ink);border-radius:6px;background:none;cursor:pointer;align-items:center;justify-content:center}
-.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.is-scrolled{border-color:var(--line)}
+.nav-inner{display:flex;align-items:center;gap:24px;height:76px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:.01em}
+.brand img{width:34px;height:auto}
+.nav-links{display:flex;gap:30px;list-style:none;margin-left:auto}
+.nav-links a{font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.04em;padding-block:6px;position:relative;color:var(--ink)}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transition:transform .25s var(--ease)}
+.nav-links a:hover,.nav-links a.is-active{color:var(--blue)}
+.nav-links a:hover::after,.nav-links a.is-active::after{transform:scaleX(1)}
+.lang{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.lang button{background:none;border:0;cursor:pointer;color:var(--muted);padding:4px}
+.lang button[aria-pressed="true"]{color:var(--blue)}
+.lang span{color:var(--line)}
+.nav .cta .btn{height:44px;padding:0 20px;font-size:13px}
+.nav .cta .circle{width:44px;height:44px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;cursor:pointer;place-items:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--ink);position:relative;border-radius:2px}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0}.burger span::before{top:-6px}.burger span::after{top:6px}
-.menu{position:fixed;inset:0;z-index:60;background:var(--paper);display:none;flex-direction:column;padding:96px var(--gutter) 40px;gap:6px}
+.menu{position:fixed;inset:0;z-index:60;background:#fff;display:none;flex-direction:column;gap:4px;padding:88px var(--gutter) 32px}
 .menu.is-open{display:flex}
-.menu a:not(.btn){font-family:var(--stencil);font-weight:700;text-transform:uppercase;font-size:clamp(40px,11vw,60px);line-height:1.05;text-decoration:none;border-bottom:2px solid var(--ink);padding-block:6px}
-.menu .close{display:grid;place-items:center;color:var(--ink);position:absolute;top:12px;right:var(--gutter);width:46px;height:46px;border:2px solid var(--ink);border-radius:6px;background:none;font-size:22px;cursor:pointer}
-.menu .lang{margin-top:20px;font-size:18px}
+.menu a:not(.btn){font-size:24px;font-weight:600;padding-block:12px;border-bottom:1px solid var(--line)}
+.menu .close{position:absolute;top:16px;right:var(--gutter);width:44px;height:44px;border:0;background:var(--bg-soft);border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.menu .lang{margin-top:18px;font-size:16px}
 .menu .btn{margin-top:auto}
 
-/* ── Hero : le connaissement ── */
-.hero{position:relative;aspect-ratio:2688/1520;container-type:inline-size;overflow:hidden;background:var(--paper) url(assets/plates/paper.png) repeat;background-size:24cqw auto}
-.h-photo,.h-frame,.h-rule,.h-vrule,.h-mark,.h-title,.h-kind,.h-fields,.h-headline,.h-lede,.h-cta1,.h-cta2,.h-bottom,.h-stamp,.h-tag{position:absolute}
-.h-photo{left:60.2%;top:7.6%;width:39.8%;height:92.4%;object-fit:cover}
-.h-frame{left:1.3%;top:10.9%;width:57.8%;height:87.2%;border:max(1.5px,.11cqw) solid var(--ink)}
-.h-rule{left:1.3%;width:57.8%;height:0;border-top:max(1.5px,.11cqw) solid var(--ink)}
-.h-rule.r1{top:24.5%}.h-rule.r2{top:34.3%}.h-rule.r3{top:85.6%}
-.h-vrule{width:0;border-left:max(1.5px,.11cqw) solid var(--ink)}
-.h-vrule.v-head{left:41.3%;top:13%;height:9.4%}
-.h-vrule.v1{left:13.5%;top:24.5%;height:9.8%}.h-vrule.v2{left:25.4%;top:24.5%;height:9.8%}.h-vrule.v3{left:38%;top:24.5%;height:9.8%}.h-vrule.v4{left:49.8%;top:24.5%;height:9.8%}
-.h-vrule.v5{left:18.5%;top:87.4%;height:9.4%}
-.h-mark{left:3.8%;top:12.9%;width:6.8%;height:9.2%;display:flex;align-items:center;justify-content:center}
-.h-mark img{height:100%;width:auto}
-.h-title{left:12%;top:14.7%;width:28.6%;height:6.9%;display:flex;flex-direction:column;justify-content:center;gap:.25cqw}
-.h-title strong{font-family:var(--head);font-weight:400;font-size:2.23cqw;line-height:.95;letter-spacing:.02em;text-transform:uppercase}
-.h-title span{font-family:var(--label);font-weight:500;font-size:1.05cqw;letter-spacing:.3em;text-transform:uppercase}
-.h-kind{left:43.3%;top:15%;width:15%;height:5.5%;display:flex;flex-direction:column;justify-content:center;font-family:var(--label);font-weight:500;font-size:1.45cqw;line-height:1.15;letter-spacing:.24em;text-transform:uppercase}
-.h-fields{left:1.4%;top:24.5%;width:57.6%;height:9.8%;display:grid;grid-template-columns:21.1% 20.7% 21.8% 20.5% 1fr;list-style:none}
-.h-fields li{padding:.75cqw 1.05cqw 0;display:flex;flex-direction:column;gap:.25cqw}
-.h-fields b{font-family:var(--label);font-weight:600;font-size:1.02cqw;letter-spacing:.09em;text-transform:uppercase;line-height:1}
-.h-fields span{font-family:var(--label);font-weight:600;font-size:1.6cqw;line-height:1;letter-spacing:.02em}
-.h-fields li:first-child span{font-family:var(--label);font-weight:700;font-size:2.05cqw}
-.h-headline{left:3.3%;top:40.3%;width:56%;font-family:var(--stencil);font-weight:800;font-size:5.06cqw;line-height:1.02;letter-spacing:0;text-transform:uppercase;color:var(--ink);transform:scaleY(1.16);transform-origin:0 0}
-.h-headline::after{content:"";position:absolute;inset:0;background:url(assets/plates/ink-wear.png) 0 0/100% 100% no-repeat;pointer-events:none}
-.h-headline span{display:block;white-space:nowrap}
-.h-lede{left:3.4%;top:62.1%;width:52.4%;font-family:var(--text);font-size:1.6cqw;line-height:1.24;letter-spacing:.005em;color:var(--ink)}
-.h-cta1{left:3.5%;top:75.8%;width:17.1%;height:6%;font-size:1.5cqw;padding:0;border-radius:.3cqw}
-.h-cta2{left:21.7%;top:75.7%;width:19.2%;height:6.1%;font-size:1.5cqw;padding:0;border-radius:.3cqw}
-.h-bottom{left:3.4%;top:88.6%;width:31%;height:6.3%;display:grid;grid-template-columns:47% 1fr;list-style:none}
-.h-bottom li{display:flex;flex-direction:column;justify-content:center;gap:.25cqw}
-.h-bottom li + li{padding-left:1.1cqw}
-.h-bottom b{font-family:var(--label);font-weight:600;font-size:1.0cqw;letter-spacing:.14em;text-transform:uppercase;line-height:1}
-.h-bottom span{font-family:var(--label);font-weight:700;font-size:1.55cqw;letter-spacing:.06em;text-transform:uppercase;line-height:1}
-.h-stamp{left:40.2%;top:86.2%;width:17.6%;height:10.2%;object-fit:contain}
-.h-tag{left:48.3%;top:7.6%;width:9.8%;height:46.5%;object-fit:contain;object-position:top center;transform-origin:50% 0;z-index:3}
+/* ── Hero ── */
+.hero{padding-top:clamp(28px,4vw,48px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:24px}
+.hello{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
+.hello svg{width:20px;height:20px}
+.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:600;line-height:1.16;letter-spacing:-.015em;margin:16px 0 18px}
+.hero .lead{color:var(--text);max-width:44ch;font-size:16px}
+.hero .cta{margin-top:28px}
+.hero-visual{position:relative;justify-self:center;width:min(100%,520px);aspect-ratio:1/1.02}
+.blob{position:absolute;left:8%;right:4%;top:12%;bottom:0;background:linear-gradient(160deg,var(--blue-2),var(--blue) 55%,var(--blue-deep));border-radius:48% 52% 40% 60% / 56% 46% 54% 44%}
+.hero-visual .person{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:82%;height:auto;z-index:1}
+.chip{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:600;box-shadow:var(--shadow);white-space:nowrap}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.chip svg{width:18px;height:18px;color:var(--blue)}
+.chip.dark{background:var(--ink);color:#fff}
+.chip.soft{background:var(--blue-soft);color:var(--blue-deep)}
+.c1{right:-2%;top:38%}.c2{left:-4%;top:58%}.c3{right:2%;top:70%}
+.deco-bolt{position:absolute;right:6%;top:4%;width:40px;z-index:2;color:#F5B400}
+.deco-arrow{position:absolute;left:-2%;top:72%;width:60px;color:var(--ink);z-index:2}
 
-/* entrée : le scellé se pose, une fois */
-@media (prefers-reduced-motion:no-preference){
-  .h-tag{animation:swing 2.4s cubic-bezier(.3,1.6,.5,1) .3s both}
-  @keyframes swing{0%{transform:rotate(9deg)}35%{transform:rotate(-5deg)}65%{transform:rotate(2deg)}100%{transform:rotate(0)}}
-  .h-stamp{animation:stamp .5s var(--ease) .9s both}
-  @keyframes stamp{0%{opacity:0;transform:scale(1.25)}60%{opacity:1;transform:scale(.97)}100%{transform:scale(1)}}
-}
+/* bande défilante */
+.band{background:var(--blue);color:#fff;overflow:hidden;margin-top:-1px}
+.band-track{display:flex;width:max-content;animation:roll 34s linear infinite}
+.band-track span{display:flex;align-items:center;gap:28px;padding:18px 14px;font-size:clamp(16px,1.6vw,20px);font-weight:600;white-space:nowrap}
+.band-track svg{width:14px;height:14px;opacity:.85}
+@keyframes roll{to{transform:translateX(-50%)}}
 
-/* ── Sections ── */
-.band{padding-block:clamp(80px,9vw,150px);position:relative}
-.band-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,80px);align-items:end;margin-bottom:clamp(40px,4.5vw,72px)}
-.band-head .label{display:block;margin-bottom:16px}
-.sheet{background:rgba(255,255,255,.35);border:var(--rule) solid var(--ink)}
+/* ── Services ── */
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.svc-list{display:grid;gap:14px}
+.svc{display:grid;grid-template-columns:64px 1fr 40px;align-items:center;gap:18px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:box-shadow .25s var(--ease), border-color .25s var(--ease), transform .25s var(--ease)}
+.svc:hover{box-shadow:var(--shadow);border-color:var(--blue-line);transform:translateY(-2px)}
+.svc .ico{width:56px;height:56px;border-radius:12px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center}
+.svc .ico svg{width:26px;height:26px}
+.svc h3{font-size:17px;font-weight:600;line-height:1.3}
+.svc p{font-size:13.5px;color:var(--text);line-height:1.55;margin-top:4px}
+.svc-visual{position:relative}
+.svc-visual img{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(21,48,155,.15))}
+.svc-badge{position:absolute;left:4%;bottom:10%;background:#fff;border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);font-size:13px;font-weight:600;display:flex;align-items:center;gap:10px}
+.svc-badge b{font-size:20px;color:var(--blue)}
 
-/* manifeste des services */
-.manifest{width:100%;border-collapse:collapse;border:var(--rule) solid var(--ink)}
-.manifest th{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:14px;text-align:left;padding:14px 20px;border-bottom:var(--rule) solid var(--ink);background:var(--paper-2)}
-.manifest td{padding:22px 20px;border-bottom:1px solid rgba(14,31,69,.35);vertical-align:top}
-.manifest tr:last-child td{border-bottom:0}
-.manifest td + td,.manifest th + th{border-left:1px solid rgba(14,31,69,.35)}
-.manifest .ref{font-family:var(--label);font-weight:700;font-size:20px;letter-spacing:.06em;white-space:nowrap;width:1%}
-.manifest .svc{font-family:var(--stencil);font-weight:700;text-transform:uppercase;font-size:clamp(26px,2.3vw,38px);line-height:1;width:34%}
-.manifest .what{color:var(--ink-soft);font-size:16px;line-height:1.55}
-.manifest .fmt{font-family:var(--label);font-weight:600;font-size:17px;letter-spacing:.02em;width:20%}
-.manifest tbody tr{transition:background-color .2s var(--ease)}
-.manifest tbody tr:hover{background:rgba(11,60,168,.06)}
-.manifest .note td{background:var(--paper-2);font-size:15px}
-.manifest .note .svc{font-size:clamp(22px,1.8vw,28px)}
+/* ── Réalisations ── */
+.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.work{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s var(--ease), transform .25s var(--ease)}
+.work:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.work .thumb{aspect-ratio:4/3;overflow:hidden;background:var(--bg-soft);margin:10px;border-radius:10px}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.work:hover .thumb img{transform:scale(1.05)}
+.work .info{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 16px 16px}
+.work h3{font-size:15px;font-weight:600;line-height:1.3}
+.work small{font-size:12.5px;color:var(--muted)}
+.work .arrow{color:var(--blue);width:18px;height:18px;flex-shrink:0}
+.work.is-extra{display:none}
+.work-grid.show-all .work.is-extra{display:flex}
+.center{display:flex;justify-content:center;margin-top:34px}
 
-/* marque blanche : clauses */
-.clauses{display:grid;grid-template-columns:repeat(3,1fr);border:var(--rule) solid var(--ink);background:linear-gradient(rgba(236,240,246,.6),rgba(236,240,246,.6)),url(assets/plates/paper.png);background-size:auto,322px auto}
-.clause{padding:clamp(24px,2.6vw,40px);position:relative}
-.clause + .clause{border-left:var(--rule) solid var(--ink)}
-.clause .label{display:block;margin-bottom:22px}
-.clause h3{font-family:var(--stencil);font-weight:700;text-transform:uppercase;font-size:clamp(30px,2.7vw,46px);line-height:1;margin-bottom:14px}
-.clause p{color:var(--ink-soft)}
-.clause.sealed{background:var(--white)}
-.clause.sealed .seal{position:absolute;top:-2px;right:clamp(18px,2vw,32px);width:46px;height:auto}
-.wl-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:16px;margin-top:clamp(28px,3vw,48px);font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(15px,1.2vw,19px)}
-.wl-flow div{border:var(--rule) solid var(--ink);padding:14px 18px;text-align:center;background:var(--paper)}
-.wl-flow div.us{background:var(--ink);color:#fff}
-.wl-flow i{display:grid;place-items:center}
+/* ── À propos ── */
+.about{background:var(--bg-soft)}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,5vw,72px);align-items:center}
+.about-visual{position:relative;width:min(100%,480px);aspect-ratio:1/1.05;justify-self:center}
+.about-visual .blob{left:6%;right:6%;top:10%;border-radius:52% 48% 58% 42% / 46% 56% 44% 54%}
+.about-visual .person{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:80%;z-index:1}
+.a1{left:-4%;top:22%}.a2{right:-4%;top:34%}.a3{left:-2%;top:62%}.a4{right:0;top:76%}
+.about h2{margin-top:12px}
+.about p{color:var(--text);margin-top:16px;max-width:52ch}
+.stats{display:flex;gap:clamp(24px,4vw,56px);margin:28px 0 30px}
+.stats dt{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.stats dd{font-size:clamp(28px,3vw,36px);font-weight:600;line-height:1.1;margin-top:6px}
 
-/* partenaire terrain */
-.field-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:var(--rule) solid var(--ink)}
-.field-photo{position:relative;min-height:460px;border-right:var(--rule) solid var(--ink)}
-.field-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.field-body{padding:clamp(28px,3.4vw,56px);display:flex;flex-direction:column;gap:22px;background:linear-gradient(rgba(236,240,246,.6),rgba(236,240,246,.6)),url(assets/plates/paper.png);background-size:auto,322px auto}
-.ports{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);border-top:var(--rule) solid var(--ink);margin-top:auto}
-.ports li{padding:14px 0;border-bottom:1px solid rgba(14,31,69,.35);display:flex;justify-content:space-between;gap:12px;font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:18px}
-.ports li:nth-child(odd){padding-right:18px;border-right:1px solid rgba(14,31,69,.35)}
-.ports li:nth-child(even){padding-left:18px}
-.ports small{color:var(--ink-soft);font-weight:500}
-.field-list{list-style:none;display:grid;gap:10px}
-.field-list li{padding-left:26px;position:relative}
-.field-list li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;border:2px solid var(--ink)}
+/* ── Méthode ── */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;list-style:none;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;position:relative;counter-increment:s}
+.step::before{content:"0" counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--blue-soft);color:var(--blue);font-weight:700;font-size:14px;margin-bottom:16px}
+.step.nda{border-color:var(--blue);box-shadow:var(--shadow)}
+.step.nda::before{background:var(--blue);color:#fff}
+.step h3{font-size:16px;font-weight:600;line-height:1.3;margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--text);line-height:1.55}
+.wl-note{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.wl-note div{display:flex;gap:12px;align-items:flex-start;background:var(--blue-soft);border-radius:var(--radius);padding:18px}
+.wl-note svg{width:22px;height:22px;color:var(--blue);flex-shrink:0;margin-top:2px}
+.wl-note b{display:block;font-weight:600;font-size:15px}
+.wl-note span{font-size:13.5px;color:var(--text)}
 
-/* suivi du projet : la signature */
-.track{border:var(--rule) solid var(--ink);background:linear-gradient(rgba(236,240,246,.6),rgba(236,240,246,.6)),url(assets/plates/paper.png);background-size:auto,322px auto;padding:clamp(24px,3vw,48px)}
-.stages{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative;counter-reset:st}
-.stages::before{content:"";position:absolute;left:0;right:0;top:27px;border-top:3px solid rgba(14,31,69,.25)}
-.stages::after{content:"";position:absolute;left:0;top:27px;height:3px;background:var(--ink);width:var(--p,0);transition:width .45s var(--ease)}
-.stage{position:relative;padding-right:22px;counter-increment:st}
-.stage .dot{width:56px;height:56px;border-radius:50%;border:3px solid var(--ink);background:var(--paper);display:grid;place-items:center;position:relative;z-index:1;font-family:var(--stencil);font-weight:800;font-size:26px;transition:background-color .3s, color .3s, border-color .3s}
-.stage.is-done .dot{background:var(--ink);color:#fff}
-.stage.is-sealed .dot{background:var(--orange);border-color:var(--orange);color:var(--ink)}
-.stage h3{font-family:var(--stencil);font-weight:700;text-transform:uppercase;font-size:clamp(24px,2vw,32px);line-height:1;margin:22px 0 10px}
-.stage p{color:var(--ink-soft);font-size:16px;line-height:1.5}
-.track-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:clamp(28px,3vw,44px);padding-top:18px;border-top:var(--rule) solid var(--ink)}
+/* ── Avis ── */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.testi{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:16px}
+.stars{display:flex;gap:3px;color:#F5B400}
+.stars svg{width:16px;height:16px}
+.testi blockquote{color:var(--text);font-size:14.5px;line-height:1.7}
+.testi footer{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.testi footer img{width:44px;height:44px;border-radius:50%;object-fit:contain;background:#fff;border:1px solid var(--line);padding:3px}
+.testi strong{display:block;font-size:14.5px;font-weight:600}
+.testi span{font-size:12.5px;color:var(--muted)}
 
-/* cargaisons livrées */
-.slips{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(14px,1.4vw,22px)}
-.slip{border:var(--rule) solid var(--ink);background:var(--white);display:flex;flex-direction:column}
-.slip-media{position:relative;aspect-ratio:4/3;overflow:hidden;border-bottom:var(--rule) solid var(--ink)}
-.slip-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.slip:hover .slip-media img{transform:scale(1.035)}
-.slip-head{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid rgba(14,31,69,.35);font-family:var(--label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:14px}
-.slip-body{padding:16px 16px 20px}
-.slip h3{font-family:var(--stencil);font-weight:700;text-transform:uppercase;font-size:clamp(28px,2.2vw,36px);line-height:1;margin-bottom:8px}
-.slip p{color:var(--ink-soft);font-size:15px;line-height:1.5}
-.s-1{grid-column:span 3}.s-2{grid-column:span 3}.s-3,.s-4,.s-5{grid-column:span 2}
-.s-1 .slip-media,.s-2 .slip-media{aspect-ratio:16/9}
-.confidential{margin-top:22px;display:flex;align-items:center;gap:14px;font-size:16px;color:var(--ink-soft)}
-.confidential img{width:34px;height:auto;flex-shrink:0}
-
-/* visas : témoignages */
-.visas{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.4vw,22px)}
-.visa{border:var(--rule) dashed var(--ink);padding:clamp(56px,4.6vw,72px) clamp(22px,2.4vw,36px) clamp(22px,2.4vw,36px);background:rgba(255,255,255,.5);display:flex;flex-direction:column;gap:20px;position:relative}
-.visa blockquote{font-size:clamp(17px,1.3vw,20px);line-height:1.55}
-.visa footer{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:18px;border-top:1px solid rgba(14,31,69,.35)}
-.visa footer img{width:48px;height:48px;border-radius:50%;object-fit:contain;background:#fff;border:2px solid var(--ink);padding:3px}
-.visa footer strong{display:block;font-family:var(--label);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:17px}
-.visa footer span{font-size:14px;color:var(--ink-soft)}
-.visa .ok{position:absolute;top:18px;right:18px;font-family:var(--stencil);font-weight:800;font-size:20px;color:var(--blue);border:2px solid var(--blue);padding:2px 10px;transform:rotate(-6deg);letter-spacing:.06em}
-
-/* FAQ */
-.faq-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,4vw,80px);align-items:start}
-.faq{border:var(--rule) solid var(--ink);background:rgba(255,255,255,.35)}
-.faq details + details{border-top:1px solid rgba(14,31,69,.35)}
-.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 28px;gap:12px;align-items:center;padding:20px 22px;font-weight:600;font-size:clamp(17px,1.3vw,20px);line-height:1.35}
+/* ── FAQ + brief ── */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;font-weight:600;font-size:15px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary .tg{justify-self:end;transition:transform .25s var(--ease)}
-.faq details[open] summary .tg{transform:rotate(45deg)}
-.faq details p{padding:0 22px 22px 22px;color:var(--ink-soft);max-width:72ch}
+.faq summary svg{width:18px;height:18px;color:var(--blue);flex-shrink:0;transition:transform .25s var(--ease)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding:0 18px 18px;color:var(--text);font-size:14.5px}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,34px);box-shadow:var(--shadow)}
+.form-card h3{font-size:22px;font-weight:600}
+.form-card > p{color:var(--text);font-size:14.5px;margin:6px 0 20px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1 / -1}
+.field label{font-size:13px;font-weight:600}
+.field label em{font-style:normal;font-weight:400;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px;background:var(--bg-soft);transition:border-color .2s, background-color .2s}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+.field [aria-invalid="true"]{border-color:#D23C3C;background:#FFF6F6}
+.form-error{min-height:22px;margin:12px 0 4px;color:#C02B2B;font-size:14px;font-weight:500}
+.form-foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.form-foot small{color:var(--muted);font-size:12.5px;max-width:40ch}
+.form-done{display:none;text-align:center;padding:20px 0}
+.form-done .ok{width:64px;height:64px;border-radius:50%;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;margin:0 auto 14px}
+.form-done h3{font-size:22px}
 
-/* brief */
-.brief{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:var(--rule) solid var(--ink);background:var(--white)}
-.brief-side{padding:clamp(26px,3.2vw,52px);border-right:var(--rule) solid var(--ink);display:flex;flex-direction:column;gap:22px;background:linear-gradient(rgba(236,240,246,.6),rgba(236,240,246,.6)),url(assets/plates/paper.png);background-size:auto,322px auto}
-.brief-side .coords{list-style:none;display:grid;border-top:var(--rule) solid var(--ink);margin-top:auto}
-.brief-side .coords li{padding:14px 0;border-bottom:1px solid rgba(14,31,69,.35);display:grid;gap:2px}
-.brief-side .coords a,.brief-side .coords strong{font-weight:600;font-size:18px;text-decoration:none}
-.brief-side .coords a:hover{text-decoration:underline}
-.brief-form{padding:clamp(26px,3.2vw,52px)}
-.form-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-bottom:14px;margin-bottom:22px;border-bottom:var(--rule) solid var(--ink)}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink)}
-.cell{display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-bottom:1px solid var(--ink)}
-.cell:nth-child(odd):not(.full){border-right:1px solid var(--ink)}
-.cell.full{grid-column:1 / -1}
-.cell:last-child{border-bottom:0}
-.cell label{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:13px;color:var(--ink-soft)}
-.cell label em{font-style:normal;text-transform:none;letter-spacing:0;font-family:var(--text);font-weight:400}
-.cell input,.cell select,.cell textarea{border:0;background:transparent;font-size:17px;padding:2px 0;outline:none;width:100%}
-.cell textarea{min-height:130px;resize:vertical}
-.cell:focus-within{background:rgba(11,60,168,.07);outline:2px solid var(--blue);outline-offset:-2px}
-.cell.bad{background:rgba(179,65,11,.08);outline:2px solid #B3410B;outline-offset:-2px}
-.form-error{min-height:24px;margin:14px 0 6px;color:#B3410B;font-weight:500;font-size:15px}
-.form-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
-.form-actions small{color:var(--ink-soft);font-size:14px;max-width:44ch}
-.form-done{display:none;padding-block:20px}
-.form-done h3{font-family:var(--stencil);font-weight:800;text-transform:uppercase;font-size:clamp(44px,4vw,64px);line-height:1;margin-bottom:10px}
+/* ── Bannière ── */
+.banner{background:linear-gradient(120deg,var(--blue-deep),var(--blue) 60%,var(--blue-2));color:#fff;border-radius:18px;padding:clamp(24px,3.4vw,40px) clamp(22px,4vw,56px);display:flex;align-items:center;gap:22px;flex-wrap:wrap;position:relative;overflow:hidden}
+.banner::after{content:"";position:absolute;right:-60px;top:-80px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.08)}
+.banner .plane{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;flex-shrink:0}
+.banner .plane svg{width:30px;height:30px}
+.banner h2{font-size:clamp(22px,2.6vw,30px);font-weight:600;line-height:1.2}
+.banner p{opacity:.85;font-size:14.5px}
+.banner .btn{margin-left:auto;position:relative;z-index:1}
 
-/* pied de page */
-.footer{background:var(--ink);color:#E9EDF5;padding-top:clamp(60px,7vw,100px)}
-.footer .grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
-.footer h4{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:14px;color:#9FB0D3;margin-bottom:14px}
-.footer ul{list-style:none;display:grid;gap:8px}
-.footer a{text-decoration:none}.footer a:hover{text-decoration:underline}
-.footer p{color:#C4CDE0;max-width:38ch;margin-top:14px}
-.footer .wordmark{font-family:var(--stencil);font-weight:800;text-transform:uppercase;line-height:.8;font-size:clamp(40px,14.6vw,250px);letter-spacing:.01em;color:#fff;margin-top:clamp(48px,6vw,90px);white-space:nowrap;overflow:hidden}
-.footer .bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:22px;margin-top:14px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;color:#9FB0D3}
+/* ── Pied de page ── */
+.footer{padding-top:clamp(48px,6vw,72px)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px}
+.foot-grid p{color:var(--text);font-size:14px;margin-top:14px;max-width:32ch}
+.foot-grid h4{font-size:15px;font-weight:600;margin-bottom:14px}
+.foot-grid ul{list-style:none;display:grid;gap:8px;font-size:14px;color:var(--text)}
+.foot-grid a:hover{color:var(--blue)}
+.foot-grid li.ic{display:flex;gap:10px;align-items:flex-start}
+.foot-grid li.ic svg{width:17px;height:17px;color:var(--blue);flex-shrink:0;margin-top:3px}
+.socials{display:flex;gap:10px;margin-top:18px}
+.socials a{width:38px;height:38px;border-radius:50%;background:var(--bg-soft);display:grid;place-items:center;color:var(--ink);transition:background-color .2s, color .2s}
+.socials a:hover{background:var(--blue);color:#fff}
+.socials svg{width:17px;height:17px}
+.copy{text-align:center;font-size:13px;color:var(--muted);padding-block:22px;margin-top:40px;border-top:1px solid var(--line)}
 
-/* apparition au défilement */
-.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease), transform .7s var(--ease)}
+/* apparition */
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease), transform .7s var(--ease)}
 .js .reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:no-preference){
+  .chip{animation:float 5s ease-in-out infinite}
+  .c2,.a2{animation-delay:-1.6s}.c3,.a3{animation-delay:-3.2s}.a4{animation-delay:-2.4s}
+  @keyframes float{50%{transform:translateY(-8px)}}
+}
 
 /* ── Responsive ── */
-@media (max-width:1100px){
-  .nav-links,.nav-inner > .lang,.nav-inner > .btn{display:none}
-  .burger{display:inline-flex}
-  .nav-inner{padding-inline:var(--gutter)}
-  .hero{aspect-ratio:auto;container-type:normal;display:grid;grid-template-columns:1fr;padding-top:max(64px, calc(100vw * 114 / 2688))}
-  .h-photo, .h-frame, .h-rule, .h-vrule, .h-mark, .h-title, .h-kind, .h-fields, .h-headline, .h-lede, .h-cta1, .h-cta2, .h-bottom, .h-stamp, .h-tag{position:static}
-  .h-rule,.h-vrule{display:none}
-  .h-sheet{grid-row:1}
-  .h-photo{grid-row:2;width:100%;height:auto;aspect-ratio:4/3}
-  .band-head,.field-grid,.brief,.faq-grid{grid-template-columns:1fr}
-  .field-photo{border-right:0;border-bottom:var(--rule) solid var(--ink)}
-  .brief-side{border-right:0;border-bottom:var(--rule) solid var(--ink)}
-  .clauses{grid-template-columns:1fr}
-  .clause + .clause{border-left:0;border-top:var(--rule) solid var(--ink)}
-  .stages{grid-template-columns:1fr;gap:26px}
-  .stages::before{left:27px;right:auto;top:0;bottom:0;border-top:0;border-left:3px solid rgba(14,31,69,.25)}
-  .stages::after{left:27px;top:0;width:3px;height:var(--p,0);transition:height .45s var(--ease)}
-  .stage{display:grid;grid-template-columns:56px 1fr;column-gap:18px;padding-right:0}
-  .stage h3{margin:12px 0 6px}
-  .stage .txt{grid-column:2}
-  .slips{grid-template-columns:repeat(2,1fr)}
-  .s-1,.s-2,.s-3,.s-4,.s-5{grid-column:span 1}
-  .s-1{grid-column:1 / -1}
-  .visas{grid-template-columns:1fr}
-  .footer .grid{grid-template-columns:1fr 1fr}
-  .footer .grid > div:first-child{grid-column:1 / -1}
+@media (max-width:1024px){
+  .nav-links,.nav-inner > .lang,.nav-inner > .cta{display:none}
+  .burger{display:grid}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .steps .step:last-child{grid-column:1 / -1}
+  .foot-grid{grid-template-columns:1fr 1fr}
 }
-/* feuille du connaissement en mobile */
-.h-sheet{display:contents}
-@media (max-width:1100px){
-  .h-sheet{display:block;margin:20px var(--gutter) 24px;border:var(--rule) solid var(--ink);background:rgba(255,255,255,.35);position:relative}
-  .h-frame{display:none}
-  .h-sheet .m-head{display:flex;align-items:center;gap:14px;padding:16px;border-bottom:var(--rule) solid var(--ink)}
-  .h-mark{width:46px;height:46px}
-  .h-title strong{font-size:24px;white-space:nowrap}.h-title span{font-size:12px;letter-spacing:.06em}
-  .h-title{flex:1;min-width:0;padding-right:48px}
-  .h-kind{font-size:12px;letter-spacing:.16em;flex-basis:100%;flex-direction:row !important;gap:12px;padding-right:56px}
-  .h-fields{grid-template-columns:1fr 1fr;border-bottom:var(--rule) solid var(--ink)}
-  .h-fields li{padding:10px 14px;border-bottom:1px solid rgba(14,31,69,.35)}
-  .h-fields li:nth-child(odd){border-right:1px solid rgba(14,31,69,.35)}
-  .h-fields li:last-child{grid-column:1 / -1;border-bottom:0}
-  .h-fields b{font-size:11px}.h-fields span,.h-fields li:first-child span{font-size:19px}
-  .h-headline{font-size:clamp(44px,12.6vw,96px);line-height:1.02;padding:22px 16px 0;width:auto;transform:none}
-  .h-headline span{white-space:normal}
-  .h-lede{font-size:17px;padding:16px;width:auto}
-  .h-ctas{display:flex;flex-wrap:wrap;gap:12px;padding:0 16px 22px}
-  .h-cta1,.h-cta2{width:auto;height:auto;font-size:16px;padding:15px 22px;border-radius:6px}
-  .h-bottom{grid-template-columns:1fr 1fr;width:auto;border-top:var(--rule) solid var(--ink);padding:12px 16px}
-  .h-bottom b{font-size:11px}.h-bottom span{font-size:17px}
-  .h-stamp{width:200px;height:auto;margin:0 16px 16px}
-  .h-tag{position:absolute !important;top:-2px;right:12px;width:62px;height:auto}
+@media (max-width:820px){
+  .hero-grid,.svc-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-visual{width:min(100%,420px);margin-top:10px}
+  .svc-visual{order:-1;max-width:520px;margin-inline:auto}
+  .testi-grid,.wl-note{grid-template-columns:1fr}
+  .banner .btn{margin-left:0}
 }
-.h-ctas{display:contents}
-.m-head{display:contents}
-@media (max-width:1100px){
-  .h-sheet .m-head{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:10px}
-  .h-mark,.h-title,.h-kind,.h-fields,.h-headline,.h-lede,.h-cta1,.h-cta2,.h-bottom,.h-stamp{left:auto;top:auto;width:auto;height:auto}
-  .h-mark{width:46px;height:46px}
-  .h-stamp{width:200px}
-  .h-title{display:flex}
-  .h-ctas{display:flex}
-  .h-tag{width:42px !important;left:auto !important;right:14px !important}
-}
-@media (max-width:640px){
-  body{font-size:16px}
-  .slips{grid-template-columns:1fr}
-  .manifest thead{display:none}
-  .manifest,.manifest tbody,.manifest tr,.manifest td{display:block;width:100% !important}
-  .manifest tr{border-bottom:1px solid var(--ink);padding:14px 16px}
-  .manifest td{border:0 !important;padding:2px 0}
-  .ports{grid-template-columns:1fr}
-  .ports li:nth-child(odd){border-right:0;padding-right:0}.ports li:nth-child(even){padding-left:0}
-  .form-grid{grid-template-columns:1fr}
-  .cell:nth-child(odd):not(.full){border-right:0}
-  .faq summary{grid-template-columns:1fr 24px;padding:16px}
-  .faq details p{padding:0 16px 18px 16px}
-  .wl-flow{grid-template-columns:1fr;text-align:center}
-  .wl-flow i{transform:rotate(90deg)}
-  .footer .grid{grid-template-columns:1fr}
+@media (max-width:560px){
+  body{font-size:15px}
+  .chip{font-size:12px;padding:8px 11px}
+  .c1{right:-1%}.c2{left:0}.a1{left:0}.a2{right:0}
+  .deco-arrow{display:none}
+  .svc{grid-template-columns:46px 1fr 36px;gap:14px;padding:16px}
+  .svc .ico{width:46px;height:46px}
+  .svc .ico svg{width:22px;height:22px}
+  .work small{line-height:1.4;display:block}
+  .stats{gap:22px}
+  .fields{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none !important;transition:none !important}
@@ -754,280 +672,246 @@ input,select,textarea{accent-color:var(--blue)}
 <body>
 <a class="sr-only skip" href="#main" data-en="Skip to content">Aller au contenu</a>
 
-<header class="nav">
-  <div class="nav-inner">
-    <a class="brand" href="#top" aria-label="ATECH GROUPE">
-      <img src="assets/atech-a-blue.svg" alt="" width="120" height="100">
-      <span class="sep" aria-hidden="true"></span>ATECH GROUPE
-    </a>
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="ATECH GROUPE"><img src="assets/atech-a-blue.svg" alt="" width="120" height="100">ATECH GROUPE</a>
     <ul class="nav-links">
+      <li><a href="#top" class="is-active" data-en="Home">Accueil</a></li>
       <li><a href="#services" data-en="Services">Services</a></li>
-      <li><a href="#marque-blanche" data-en="White label">Marque blanche</a></li>
       <li><a href="#realisations" data-en="Work">Réalisations</a></li>
       <li><a href="#methode" data-en="Process">Méthode</a></li>
-      <li><a href="#brief" data-en="Contact">Contact</a></li>
+      <li><a href="#contact" data-en="Contact">Contact</a></li>
     </ul>
-    <div class="lang" role="group" aria-label="Langue / Language">
-      <button type="button" data-lang="fr" aria-pressed="true">FR</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
-    </div>
-    <a class="btn btn-blue" href="#brief" data-en="Send a brief">Envoyer un brief</a>
+    <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+    <a class="cta" href="#contact"><span class="btn btn-blue" data-en="Send a brief">Envoyer un brief</span><span class="circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
   </div>
 </header>
 
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
-  <button class="close" id="menuClose" aria-label="Fermer" data-en-aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg></button>
+  <button class="close" id="menuClose" aria-label="Fermer" data-en-aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a href="#top" data-en="Home">Accueil</a>
   <a href="#services" data-en="Services">Services</a>
-  <a href="#marque-blanche" data-en="White label">Marque blanche</a>
   <a href="#realisations" data-en="Work">Réalisations</a>
   <a href="#methode" data-en="Process">Méthode</a>
-  <a href="#brief" data-en="Contact">Contact</a>
+  <a href="#contact" data-en="Contact">Contact</a>
   <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
-  <a class="btn btn-blue" href="#brief" data-en="Send a brief">Envoyer un brief</a>
+  <a class="btn btn-blue" href="#contact" data-en="Send a brief">Envoyer un brief</a>
 </div>
 
 <main id="main">
 
-<!-- HERO : le connaissement de production -->
-<section class="hero" id="top" aria-labelledby="hero-title">
-  <img class="h-photo" src="assets/plates/photo.webp" alt="Port de Dakar au lever du soleil : grues, navire à quai et conteneurs ATG-2026" data-en-alt="Port of Dakar at sunrise: cranes, ship at the quay and ATG-2026 containers" width="1632" height="2144" fetchpriority="high">
-  <div class="h-frame" aria-hidden="true"></div>
-  <span class="h-rule r1" aria-hidden="true"></span><span class="h-rule r2" aria-hidden="true"></span><span class="h-rule r3" aria-hidden="true"></span>
-  <span class="h-vrule v-head" aria-hidden="true"></span><span class="h-vrule v1" aria-hidden="true"></span><span class="h-vrule v2" aria-hidden="true"></span><span class="h-vrule v3" aria-hidden="true"></span><span class="h-vrule v4" aria-hidden="true"></span><span class="h-vrule v5" aria-hidden="true"></span>
-
-  <div class="h-sheet">
-    <div class="m-head">
-      <div class="h-mark" aria-hidden="true">
-        <img src="assets/atech-a-navy.svg" alt="" width="120" height="100">
-      </div>
-      <p class="h-title"><strong>ATECH GROUPE</strong><span data-en="Production · Dakar – Senegal">Production · Dakar – Sénégal</span></p>
-      <p class="h-kind"><span data-en="Bill of lading">Connaissement</span><span data-en="Production order">Bill of lading</span></p>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="hello"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.9H22l-6 4.6 2.3 7L12 16.2 5.7 20.5 8 13.5 2 8.9h7.6z"/></svg><span data-en="Welcome to ATECH GROUPE">Bienvenue chez ATECH GROUPE</span></p>
+      <h1 data-en="Your <span class='blue'>production</span> partner based in <span class='blue'>Dakar</span>">Votre partenaire de <span class="blue">production</span> basé à <span class="blue">Dakar</span></h1>
+      <p class="lead" data-en="Web development, apps, corporate video, motion design and visual identity, produced white-label for international agencies. An NDA is signed before every brief.">Développement web, applications, vidéo institutionnelle, motion design et identité visuelle, produits en marque blanche pour les agences internationales. Un NDA est signé avant chaque brief.</p>
+      <a class="cta" href="#contact"><span class="btn btn-blue" data-en="Send a brief">Envoyer un brief</span><span class="circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
-    <ul class="h-fields">
-      <li><b data-en="Bill of lading No.">Connaissement N°</b><span>ATG-2026</span></li>
-      <li><b data-en="Shipper:">Expéditeur :</b><span data-en="your agency">votre agence</span></li>
-      <li><b>Production :</b><span>ATECH GROUPE,<br>Dakar</span></li>
-      <li><b data-en="Consignee:">Destination :</b><span data-en="your clients">vos clients</span></li>
-      <li><b data-en="Seal:">Scellé :</b><span>NDA</span></li>
-    </ul>
-    <h1 class="h-headline" id="hero-title"><span data-en="Produced in Dakar.">Produit à Dakar.</span><span data-en="Delivered under your brand.">Livré sous votre marque.</span></h1>
-    <p class="h-lede" data-en="Web development, apps, corporate video, motion design and visual identity, produced white-label for international agencies.">Développement web, applications, vidéo institutionnelle, motion design et identité visuelle, produits en marque blanche pour les agences internationales.</p>
-    <div class="h-ctas">
-      <a class="btn btn-blue h-cta1" href="#brief" data-en="Send a brief">Envoyer un brief</a>
-      <a class="btn btn-line h-cta2" href="#realisations" data-en="See our work">Voir nos réalisations</a>
+    <div class="hero-visual">
+      <div class="blob" aria-hidden="true"></div>
+      <img class="person" src="assets/team-hero.webp" alt="Un membre de l'équipe créative d'ATECH GROUPE (visuel d'illustration)" data-en-alt="A member of the ATECH GROUPE creative team (illustrative image)" width="1200" height="1600" fetchpriority="high">
+      <svg class="deco-bolt" viewBox="0 0 40 56" aria-hidden="true"><path d="M24 0 4 32h14l-4 24 22-34H22z" fill="currentColor" stroke="#0F1730" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="deco-arrow" viewBox="0 0 60 50" fill="none" aria-hidden="true"><path d="M52 6C38 4 18 12 14 40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 32l8 9 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="chip dark c1" data-en="White-label production">Production en marque blanche</span>
+      <span class="chip c2"><span class="dot"></span><span data-en="Web &amp; apps">Web &amp; applications</span></span>
+      <span class="chip soft c3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-en="NDA before the brief">NDA avant le brief</span></span>
     </div>
-    <ul class="h-bottom">
-      <li><b data-en="Port of loading:">Port de chargement :</b><span>Dakar (SN)</span></li>
-      <li><b data-en="Port of discharge:">Port de déchargement :</b><span>International</span></li>
-    </ul>
-    <img class="h-stamp" src="assets/plates/stamp.webp" alt="" width="1440" height="480">
-    <img class="h-tag" src="assets/plates/nda-tag.webp" alt="Scellé NDA" data-en-alt="NDA seal" width="512" height="1376">
   </div>
 </section>
 
-<!-- MANIFESTE DES SERVICES -->
-<section class="band" id="services" aria-labelledby="svc-title">
+<div class="band" aria-hidden="true">
+  <div class="band-track">
+    <span data-en="Web development <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Mobile apps <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Corporate video <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Motion design <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Visual identity <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> White label <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg>">Développement web <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Applications mobiles <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Vidéo institutionnelle <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Motion design <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Identité visuelle <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Marque blanche <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg></span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section" id="services">
   <div class="wrap">
-    <div class="band-head reveal">
-      <div><h2 class="stencil h2" id="svc-title" data-en="What we produce for you">Ce que nous produisons pour vous</h2></div>
-      <p class="lede" data-en="Code and image under one roof: your agency briefs one team in Dakar, which builds the platform, shoots the film and designs the identity, then delivers it as your own work.">Le code et l'image sous un même toit : votre agence briefe une seule équipe à Dakar, qui développe la plateforme, tourne le film et dessine l'identité, puis vous livre le tout comme votre propre travail.</p>
+    <div class="head-center reveal">
+      <p class="kicker" data-en="Our services">Nos services</p>
+      <h2 class="title" data-en="What we produce<br>for <span class='blue'>your agency</span>">Ce que nous produisons<br>pour <span class="blue">votre agence</span></h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-list">
+        <a class="svc reveal" href="#contact" data-projet="Développement web et mobile">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M9 9l-2 2 2 2M15 9l2 2-2 2"/></svg></span>
+          <span><h3 data-en="Web &amp; mobile development">Développement web &amp; mobile</h3><p data-en="Sites, client e-commerce, iOS and Android apps, SaaS platforms.">Sites, e-commerce pour vos clients, applications iOS et Android, plateformes SaaS.</p></span>
+          <span class="circle sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc reveal" href="#contact" data-projet="Vidéo institutionnelle">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span>
+          <span><h3 data-en="Corporate video">Vidéo institutionnelle</h3><p data-en="Corporate films and reports, shot in Senegal and West Africa.">Films corporate et reportages, tournés au Sénégal et en Afrique de l'Ouest.</p></span>
+          <span class="circle sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc reveal" href="#contact" data-projet="Post-production / montage">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg></span>
+          <span><h3 data-en="Post-production &amp; motion design">Post-production &amp; motion design</h3><p data-en="High-retention edits for Reels, TikTok and YouTube, logo animation, explainers.">Montage haute rétention pour Reels, TikTok et YouTube, animation de logo, vidéos explicatives.</p></span>
+          <span class="circle sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc reveal" href="#contact" data-projet="Identité visuelle">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
+          <span><h3 data-en="Visual identity">Identité visuelle</h3><p data-en="Logo, brand guidelines, flyers, posters, roll-ups and social media.">Logo, charte graphique, flyers, affiches, kakémonos et réseaux sociaux.</p></span>
+          <span class="circle sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc reveal" href="#contact" data-projet="Partenaire local Afrique de l'Ouest">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span><h3 data-en="Local partner in West Africa">Partenaire local en Afrique de l'Ouest</h3><p data-en="On-the-ground execution for your clients: shoots, roll-outs, follow-up.">Exécution sur place pour vos clients : tournages, déploiements, suivi.</p></span>
+          <span class="circle sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="svc-visual reveal">
+        <img src="assets/dashboard-tablet.webp" alt="Tablette affichant un tableau de bord développé sur mesure (illustration)" data-en-alt="Tablet showing a custom-built dashboard (illustration)" width="1280" height="1024" loading="lazy">
+        <div class="svc-badge"><b>50+</b><span data-en="projects delivered">projets livrés</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RÉALISATIONS -->
+<section class="section" id="realisations" style="padding-top:0">
+  <div class="wrap">
+    <div class="head-center reveal">
+      <p class="kicker" data-en="Our work">Nos réalisations</p>
+      <h2 class="title" data-en="Our latest projects<br><span class='blue'>live on the web</span>">Nos derniers projets<br><span class="blue">déjà en ligne</span></h2>
+    </div>
+    <div class="work-grid" id="workGrid">
+      <article class="work reveal"><div class="thumb"><img src="proj-sadg.webp" alt="SADG" width="900" height="600" loading="lazy"></div><div class="info"><div><h3 data-en="SADG management platform">Plateforme de gestion SADG</h3><small data-en="Energy · SaaS">Énergie · SaaS</small></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></article>
+      <article class="work reveal"><div class="thumb"><img src="proj-medicos.webp" alt="Médicos del Mundo" width="900" height="600" loading="lazy"></div><div class="info"><div><h3 data-en="Médicos del Mundo SaaS">SaaS Médicos del Mundo</h3><small data-en="Health · Secure platform">Santé · Plateforme sécurisée</small></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></article>
+      <article class="work reveal"><div class="thumb"><img src="proj-swaa.webp" alt="SWAA Sénégal" width="900" height="1350" loading="lazy"></div><div class="info"><div><h3 data-en="SWAA Senegal website">Site SWAA Sénégal</h3><small data-en="NGO · Website">ONG · Site web</small></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></article>
+      <article class="work reveal"><div class="thumb"><img src="proj-christroi.webp" alt="École Christ Roi" width="900" height="601" loading="lazy"></div><div class="info"><div><h3 data-en="École Christ Roi website">Site École Christ Roi</h3><small data-en="Education · Website">Éducation · Site web</small></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></article>
+      <article class="work is-extra"><div class="thumb"><img src="proj-rnp.webp" alt="RNP+ Sénégal" width="900" height="599" loading="lazy"></div><div class="info"><div><h3 data-en="RNP+ Senegal website">Site RNP+ Sénégal</h3><small data-en="Network · Website">Réseau · Site web</small></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></article>
+    </div>
+    <div class="center"><button class="btn btn-ghost" id="showAll" type="button" aria-controls="workGrid" aria-expanded="false" data-en="View all projects">Voir tous les projets</button></div>
+    <p class="reveal" style="text-align:center;color:var(--muted);font-size:13.5px;margin-top:18px" data-en="Projects produced white-label for agencies stay confidential and are not shown here.">Les projets produits en marque blanche pour des agences restent confidentiels et ne figurent pas ici.</p>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section class="section about" id="apropos">
+  <div class="wrap about-grid">
+    <div class="about-visual reveal">
+      <div class="blob" aria-hidden="true"></div>
+      <img class="person" src="assets/team-about.webp" alt="Une vidéaste de l'équipe ATECH GROUPE (visuel d'illustration)" data-en-alt="A videographer from the ATECH GROUPE team (illustrative image)" width="1200" height="1600" loading="lazy">
+      <span class="chip a1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span data-en="Web &amp; SaaS">Web &amp; SaaS</span></span>
+      <span class="chip a2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg><span data-en="Video">Vidéo</span></span>
+      <span class="chip a3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>Motion design</span>
+      <span class="chip a4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span data-en="Visual identity">Identité visuelle</span></span>
     </div>
     <div class="reveal">
-      <table class="manifest">
-        <thead><tr><th data-en="Ref.">Réf.</th><th data-en="Service">Service</th><th data-en="What you receive">Ce que vous recevez</th><th data-en="Format">Format</th></tr></thead>
-        <tbody>
-          <tr><td class="ref">ATG-01</td><td class="svc" data-en="Web &amp; mobile development">Développement web &amp; mobile</td><td class="what" data-en="Showcase sites, client e-commerce, iOS and Android apps, SaaS platforms and business tools, tested and documented.">Sites vitrines, e-commerce pour vos clients, applications iOS et Android, plateformes SaaS et outils métier, testés et documentés.</td><td class="fmt" data-en="Code, hosting, handover">Code, hébergement, passation</td></tr>
-          <tr><td class="ref">ATG-02</td><td class="svc" data-en="Corporate video">Vidéo institutionnelle</td><td class="what" data-en="Corporate films, reports and institutional content, shot in Senegal and West Africa.">Films corporate, reportages et contenus institutionnels, tournés au Sénégal et en Afrique de l'Ouest.</td><td class="fmt" data-en="Film, cut-downs, subtitles">Film, déclinaisons, sous-titres</td></tr>
-          <tr><td class="ref">ATG-03</td><td class="svc" data-en="Post-production">Post-production</td><td class="what" data-en="High-retention editing for Reels, TikTok and YouTube: a hook in the first seconds, tight pacing, dynamic subtitles, sound design.">Montage haute rétention pour Reels, TikTok et YouTube : accroche dans les premières secondes, rythme serré, sous-titres dynamiques, sound design.</td><td class="fmt" data-en="Edits in every ratio">Montages tous formats</td></tr>
-          <tr><td class="ref">ATG-04</td><td class="svc">Motion design</td><td class="what" data-en="Logo animation, explainer videos, broadcast packages and animated figures.">Animation de logo, vidéos explicatives, habillages et chiffres animés.</td><td class="fmt" data-en="Animated files, sources">Fichiers animés, sources</td></tr>
-          <tr><td class="ref">ATG-05</td><td class="svc" data-en="Visual identity">Identité visuelle</td><td class="what" data-en="Logo, colours, type and brand guidelines, rolled out across flyers, posters, roll-ups and social media.">Logo, couleurs, typographies et charte, déclinés sur flyers, affiches, kakémonos et réseaux sociaux.</td><td class="fmt" data-en="Guidelines, print-ready files">Charte, fichiers prêts à imprimer</td></tr>
-          <tr><td class="ref">ATG-06</td><td class="svc" data-en="Complete projects">Projets complets</td><td class="what" data-en="A site, a platform or a campaign entrusted end to end: we run it and deliver it.">Un site, une plateforme ou une campagne confiés de bout en bout : nous pilotons et livrons.</td><td class="fmt" data-en="Turnkey">Clé en main</td></tr>
-          <tr class="note"><td class="ref">ATG-07</td><td class="svc" data-en="IT hardware">Matériel informatique</td><td class="what" data-en="On order only, quoted by WhatsApp, delivered in Dakar.">Sur commande uniquement, devis par WhatsApp, livraison à Dakar.</td><td class="fmt" data-en="On order">Sur commande</td></tr>
-        </tbody>
-      </table>
+      <p class="kicker left" data-en="About us">Qui sommes-nous</p>
+      <h2 class="title" data-en="Who's behind<br><span class='blue'>the work?</span>">Qui est derrière<br><span class="blue">ce travail ?</span></h2>
+      <p data-en="ATECH GROUPE is a digital agency and creative studio in Fann, Dakar. Developers, videographers and designers work as one team, so an agency can brief the code, the film and the identity in one place, then deliver it under its own brand.">ATECH GROUPE est une agence digitale et un studio créatif installés à Fann, Dakar. Développeurs, vidéastes et designers travaillent en une seule équipe : une agence peut nous confier le code, le film et l'identité au même endroit, puis livrer le tout sous sa propre marque.</p>
+      <dl class="stats">
+        <div><dt data-en="Projects">Projets</dt><dd>50+</dd></div>
+        <div><dt data-en="Satisfied clients">Clients satisfaits</dt><dd>100%</dd></div>
+        <div><dt data-en="Time zone">Fuseau</dt><dd>GMT</dd></div>
+      </dl>
+      <a class="cta" href="#methode"><span class="btn btn-blue" data-en="Our process">Notre méthode</span><span class="circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
   </div>
 </section>
 
-<!-- MARQUE BLANCHE -->
-<section class="band" id="marque-blanche" aria-labelledby="wl-title" style="padding-top:0">
+<!-- MÉTHODE -->
+<section class="section" id="methode">
   <div class="wrap">
-    <div class="band-head reveal">
-      <div><h2 class="stencil h2" id="wl-title" data-en="White label, sealed">Marque blanche, sous scellé</h2></div>
-      <p class="lede" data-en="Your client sees your agency. We stay in the hold: we produce, you present and deliver.">Votre client voit votre agence. Nous restons dans la cale : nous produisons, vous présentez et livrez.</p>
+    <div class="head-center reveal">
+      <p class="kicker" data-en="How we work">Comment nous travaillons</p>
+      <h2 class="title" data-en="Five steps,<br><span class='blue'>under your brand</span>">Cinq étapes,<br><span class="blue">sous votre marque</span></h2>
     </div>
-    <div class="clauses reveal">
-      <article class="clause">
-        <span class="label" data-en="Clause 1">Article 1</span>
-        <h3 data-en="Your brand, not ours">Votre marque, pas la nôtre</h3>
-        <p data-en="Deliverables leave under your agency's name. ATECH does not sign the work and does not contact your client unless you ask us to.">Les livrables partent au nom de votre agence. ATECH ne signe pas le travail et ne contacte pas votre client, sauf si vous le demandez.</p>
-      </article>
-      <article class="clause sealed">
-        <img class="seal" src="assets/plates/nda-tag.webp" alt="" width="512" height="1376" style="width:46px;height:124px;object-fit:contain;object-position:top">
-        <span class="label" data-en="Clause 2">Article 2</span>
-        <h3 data-en="NDA before the brief">NDA avant le brief</h3>
-        <p data-en="A non-disclosure agreement is signed before you share any detail. Projects made for your clients are never shown publicly without your consent.">Un accord de confidentialité est signé avant que vous ne partagiez le moindre détail. Les projets réalisés pour vos clients ne sont jamais montrés publiquement sans votre accord.</p>
-      </article>
-      <article class="clause">
-        <span class="label" data-en="Clause 3">Article 3</span>
-        <h3 data-en="You approve every stage">Vous validez chaque étape</h3>
-        <p data-en="Mock-ups, prototypes or storyboards come to you before production; nothing reaches your client without your approval.">Maquettes, prototypes ou storyboards vous sont soumis avant la production ; rien n'arrive chez votre client sans votre validation.</p>
-      </article>
-    </div>
-    <div class="wl-flow reveal" aria-label="Circuit de la marque blanche" data-en-aria-label="White-label flow">
-      <div data-en="Your client">Votre client</div><i aria-hidden="true"><svg viewBox="0 0 32 24" width="32" height="24"><path d="M3 8h24m-5-5 5 5-5 5M29 16H5m5-5-5 5 5 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg></i>
-      <div data-en="Your agency">Votre agence</div><i aria-hidden="true"><svg viewBox="0 0 32 24" width="32" height="24"><path d="M3 8h24m-5-5 5 5-5 5M29 16H5m5-5-5 5 5 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" fill="none"/></svg></i>
-      <div class="us" data-en="ATECH, Dakar (hold)">ATECH, Dakar (en cale)</div>
+    <ol class="steps">
+      <li class="step reveal"><h3 data-en="Brief received">Brief reçu</h3><p data-en="Your client's goals, constraints, budget and deadline.">Objectifs de votre client, contraintes, budget et délai.</p></li>
+      <li class="step nda reveal"><h3 data-en="NDA signed">NDA signé</h3><p data-en="Confidentiality agreement signed before any detailed exchange.">Accord de confidentialité signé avant tout échange détaillé.</p></li>
+      <li class="step reveal"><h3 data-en="Produced in Dakar">Production à Dakar</h3><p data-en="Development, shooting or design, with regular checkpoints.">Développement, tournage ou design, avec des points réguliers.</p></li>
+      <li class="step reveal"><h3 data-en="Your approval">Votre validation</h3><p data-en="You review and request changes before anything reaches your client.">Vous relisez et ajustez avant tout envoi à votre client.</p></li>
+      <li class="step reveal"><h3 data-en="Delivered under your brand">Livré sous votre marque</h3><p data-en="Final files, go-live or handover, then support as agreed.">Fichiers finaux, mise en ligne ou passation, puis support.</p></li>
+    </ol>
+    <div class="wl-note">
+      <div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7L9 18l-5-5"/></svg><p><b data-en="Your brand, not ours">Votre marque, pas la nôtre</b><span data-en="Deliverables leave under your agency's name.">Les livrables partent au nom de votre agence.</span></p></div>
+      <div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><p><b data-en="Strict confidentiality">Confidentialité stricte</b><span data-en="Your clients' projects are never shown without your consent.">Les projets de vos clients ne sont jamais montrés sans votre accord.</span></p></div>
+      <div class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><p><b data-en="Reply within 24 h">Réponse sous 24 h</b><span data-en="By WhatsApp, Zoom or email.">Par WhatsApp, Zoom ou email.</span></p></div>
     </div>
   </div>
 </section>
 
-<!-- PARTENAIRE TERRAIN -->
-<section class="band" id="terrain" aria-labelledby="field-title" style="padding-top:0">
+<!-- AVIS -->
+<section class="section" id="avis" style="padding-top:0">
   <div class="wrap">
-    <div class="field-grid reveal">
-      <div class="field-photo"><img src="studio-reel.webp" alt="Tournage d'une vidéo dans une rue de Dakar" data-en-alt="Filming a video in a Dakar street" width="900" height="1600" loading="lazy"></div>
-      <div class="field-body">
-        <h2 class="stencil h2" id="field-title" data-en="Your team on the ground in West Africa">Votre équipe sur place en Afrique de l'Ouest</h2>
-        <p class="lede" data-en="When your client operates in Senegal or the region, we execute on site for you: shoots, roll-outs, on-the-ground follow-up.">Quand votre client opère au Sénégal ou dans la région, nous exécutons sur place pour vous : tournages, déploiements, suivi sur le terrain.</p>
-        <ul class="field-list">
-          <li data-en="Shoots and corporate video in Senegal">Tournages et vidéo institutionnelle au Sénégal</li>
-          <li data-en="Platform roll-outs and on-site training">Déploiement de plateformes et formation sur place</li>
-          <li data-en="Remote follow-up by WhatsApp, Zoom and email">Suivi à distance par WhatsApp, Zoom et email</li>
-        </ul>
-        <ul class="ports" aria-label="Zones d'intervention" data-en-aria-label="Areas served">
-          <li>Dakar <small data-en="base">base</small></li>
-          <li>Thiès <small>SN</small></li>
-          <li>Saint-Louis <small>SN</small></li>
-          <li>Ziguinchor <small>SN</small></li>
-          <li data-en="West Africa">Afrique de l'Ouest</li>
-          <li data-en="GMT time zone">Fuseau GMT</li>
-        </ul>
-      </div>
+    <div class="head-center reveal">
+      <p class="kicker" data-en="Client feedback">Avis clients</p>
+      <h2 class="title" data-en="What our <span class='blue'>clients</span><br>say about us">Ce que nos <span class="blue">clients</span><br>disent de nous</h2>
+    </div>
+    <div class="testi-grid">
+      <figure class="testi reveal"><div class="stars" aria-label="5/5"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg></div><blockquote data-en="“Atechgroupe built our complete management platform: stock and gas cylinder tracking, distribution, invoicing and a real-time dashboard. A reliable, tailor-made tool that has transformed how we work every day.”">« Atechgroupe a conçu notre plateforme de gestion complète : suivi des stocks et des bouteilles de gaz, distribution, facturation et tableau de bord en temps réel. Un outil fiable et sur mesure qui a transformé notre organisation au quotidien. »</blockquote><footer><img src="logo-sadg.png" alt="" loading="lazy"><div><strong>Omar Diallo</strong><span data-en="Director, SADG">Directeur, SADG</span></div></footer></figure>
+      <figure class="testi reveal"><div class="stars" aria-label="5/5"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg></div><blockquote data-en="“Atechgroupe developed our SaaS platform with a remarkable level of security. Data encryption, strong authentication, fine-grained access management: every requirement was met. A reliable technical partner for sensitive projects.”">« Atechgroupe a développé notre plateforme SaaS avec un niveau de sécurité remarquable. Chiffrement des données, authentification renforcée, gestion fine des accès : chaque exigence a été respectée. Un partenaire technique fiable pour des projets sensibles. »</blockquote><footer><img src="logo-medicos.png" alt="" loading="lazy"><div><strong>Médicos del Mundo</strong><span data-en="Senegal coordination">Coordination Sénégal</span></div></footer></figure>
+      <figure class="testi reveal"><div class="stars" aria-label="5/5"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z" fill="currentColor"/></svg></div><blockquote data-en="“Our school's website reflects our identity and values perfectly. Parents and pupils adopted it immediately. Atechgroupe understood our needs from the first conversation and delivered a polished result on time.”">« Le site de notre école reflète parfaitement notre identité et nos valeurs. Parents et élèves l'ont adopté immédiatement. Atechgroupe a compris nos besoins dès le premier échange et livré un résultat soigné dans les délais. »</blockquote><footer><img src="logo-christ-roi.webp" alt="" loading="lazy"><div><strong>Béaz Gamiz</strong><span data-en="Head, École Christ Roi Dakar">Directrice, École Christ Roi Dakar</span></div></footer></figure>
     </div>
   </div>
 </section>
 
-<!-- SUIVI DU PROJET -->
-<section class="band" id="methode" aria-labelledby="track-title" style="padding-top:0">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <div><h2 class="stencil h2" id="track-title" data-en="Every project tracked like cargo">Chaque projet suivi comme une cargaison</h2></div>
-      <p class="lede" data-en="Five stages, always the same, for a site, an app or a film. You know where your project is at every moment.">Cinq étapes, toujours les mêmes, pour un site, une application ou un film. Vous savez à tout moment où en est votre projet.</p>
-    </div>
-    <div class="track reveal">
-      <ol class="stages" id="stages">
-        <li class="stage"><span class="dot">01</span><div class="txt"><h3 data-en="Brief received">Brief reçu</h3><p data-en="We listen to your client's goals, constraints, budget and deadline.">Nous écoutons les objectifs de votre client, les contraintes, le budget et le délai.</p></div></li>
-        <li class="stage sealed-step"><span class="dot">02</span><div class="txt"><h3 data-en="NDA sealed">NDA scellé</h3><p data-en="The confidentiality agreement is signed before any detailed exchange.">L'accord de confidentialité est signé avant tout échange détaillé.</p></div></li>
-        <li class="stage"><span class="dot">03</span><div class="txt"><h3 data-en="Produced in Dakar">Production à Dakar</h3><p data-en="Development, shooting or design, with regular checkpoints.">Développement, tournage ou design, avec des points réguliers.</p></div></li>
-        <li class="stage"><span class="dot">04</span><div class="txt"><h3 data-en="Approved by your agency">Validation par votre agence</h3><p data-en="You review and request changes before anything goes to your client.">Vous relisez et demandez vos ajustements avant tout envoi à votre client.</p></div></li>
-        <li class="stage"><span class="dot">05</span><div class="txt"><h3 data-en="Delivered under your brand">Livré sous votre marque</h3><p data-en="Final files, go-live or handover, then support as agreed.">Fichiers finaux, mise en ligne ou passation, puis support selon l'accord.</p></div></li>
-      </ol>
-      <div class="track-foot"><span class="label" data-en="Port of loading: Dakar (SN)">Port de chargement : Dakar (SN)</span><span class="label" data-en="Destination: your clients, worldwide">Destination : vos clients, partout</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- CARGAISONS LIVRÉES -->
-<section class="band" id="realisations" aria-labelledby="work-title" style="padding-top:0">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <div><h2 class="stencil h2" id="work-title" data-en="Already delivered">Déjà livrés</h2></div>
-      <p class="lede" data-en="Platforms and sites delivered directly to companies, NGOs and schools in Senegal.">Des plateformes et des sites livrés en direct à des entreprises, des ONG et des écoles au Sénégal.</p>
-    </div>
-    <div class="slips">
-      <article class="slip s-1 reveal"><div class="slip-media"><img src="proj-sadg.webp" alt="Bouteilles de gaz de la SADG" data-en-alt="SADG gas cylinders" width="900" height="600" loading="lazy"></div><div class="slip-head"><span>ATG-R01</span><span data-en="Energy">Énergie</span></div><div class="slip-body"><h3>SADG</h3><p data-en="Full management platform: stock, gas cylinders, distribution, invoicing and real-time dashboard.">Plateforme de gestion complète : stocks, bouteilles de gaz, distribution, facturation et tableau de bord en temps réel.</p></div></article>
-      <article class="slip s-2 reveal"><div class="slip-media"><img src="proj-medicos.webp" alt="Médicos del Mundo Sénégal" width="900" height="600" loading="lazy"></div><div class="slip-head"><span>ATG-R02</span><span data-en="Health · SaaS">Santé · SaaS</span></div><div class="slip-body"><h3>Médicos del Mundo</h3><p data-en="Highly secure SaaS platform: encryption, strong authentication, fine-grained access control.">Plateforme SaaS hautement sécurisée : chiffrement, authentification renforcée, gestion fine des accès.</p></div></article>
-      <article class="slip s-3 reveal"><div class="slip-media"><img src="proj-swaa.webp" alt="SWAA Sénégal" width="900" height="1350" loading="lazy"></div><div class="slip-head"><span>ATG-R03</span><span data-en="NGO">ONG</span></div><div class="slip-body"><h3>SWAA Sénégal</h3><p data-en="Website for the Society for Women and AIDS in Africa.">Site web de la Society for Women and AIDS in Africa.</p></div></article>
-      <article class="slip s-4 reveal"><div class="slip-media"><img src="proj-christroi.webp" alt="École Christ Roi, Dakar" data-en-alt="École Christ Roi, Dakar" width="900" height="601" loading="lazy"></div><div class="slip-head"><span>ATG-R04</span><span data-en="Education">Éducation</span></div><div class="slip-body"><h3>École Christ Roi</h3><p data-en="School website, adopted straight away by parents and pupils.">Site de l'école, adopté immédiatement par les parents et les élèves.</p></div></article>
-      <article class="slip s-5 reveal"><div class="slip-media"><img src="proj-rnp.webp" alt="RNP+ Sénégal" width="900" height="599" loading="lazy"></div><div class="slip-head"><span>ATG-R05</span><span data-en="Network">Réseau</span></div><div class="slip-body"><h3>RNP+ Sénégal</h3><p data-en="Website for the organisation.">Site web de l'organisation.</p></div></article>
-    </div>
-    <p class="confidential reveal"><img src="assets/plates/nda-tag.webp" alt="" width="512" height="1376" style="height:72px;width:auto"><span data-en="Projects produced white-label for agencies stay under seal: they are not shown here.">Les projets produits en marque blanche pour des agences restent sous scellé : ils ne figurent pas ici.</span></p>
-  </div>
-</section>
-
-<!-- VISAS : témoignages -->
-<section class="band" id="avis" aria-labelledby="visa-title" style="padding-top:0">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <div><h2 class="stencil h2" id="visa-title" data-en="Signed off by our clients">Visés par nos clients</h2></div>
-    </div>
-    <div class="visas">
-      <figure class="visa reveal"><span class="ok" aria-hidden="true">OK</span><blockquote data-en="“Atechgroupe built our complete management platform: stock and gas cylinder tracking, distribution, invoicing and a real-time dashboard. A reliable, tailor-made tool that has transformed how we work every day.”">« Atechgroupe a conçu notre plateforme de gestion complète : suivi des stocks et des bouteilles de gaz, distribution, facturation et tableau de bord en temps réel. Un outil fiable et sur mesure qui a transformé notre organisation au quotidien. »</blockquote><footer><img src="logo-sadg.png" alt="" loading="lazy"><div><strong>Omar Diallo</strong><span data-en="Director, SADG">Directeur, SADG</span></div></footer></figure>
-      <figure class="visa reveal"><span class="ok" aria-hidden="true">OK</span><blockquote data-en="“Atechgroupe developed our SaaS platform with a remarkable level of security. Data encryption, strong authentication, fine-grained access management: every requirement was met. A reliable technical partner for sensitive projects.”">« Atechgroupe a développé notre plateforme SaaS avec un niveau de sécurité remarquable. Chiffrement des données, authentification renforcée, gestion fine des accès : chaque exigence a été respectée. Un partenaire technique fiable pour des projets sensibles. »</blockquote><footer><img src="logo-medicos.png" alt="" loading="lazy"><div><strong>Médicos del Mundo</strong><span data-en="Senegal coordination">Coordination Sénégal</span></div></footer></figure>
-      <figure class="visa reveal"><span class="ok" aria-hidden="true">OK</span><blockquote data-en="“Our school's website reflects our identity and values perfectly. Parents and pupils adopted it immediately. Atechgroupe understood our needs from the first conversation and delivered a polished result on time.”">« Le site de notre école reflète parfaitement notre identité et nos valeurs. Parents et élèves l'ont adopté immédiatement. Atechgroupe a compris nos besoins dès le premier échange et livré un résultat soigné dans les délais. »</blockquote><footer><img src="logo-christ-roi.webp" alt="" loading="lazy"><div><strong>Béaz Gamiz</strong><span data-en="Head, École Christ Roi Dakar">Directrice, École Christ Roi Dakar</span></div></footer></figure>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="band" id="faq" aria-labelledby="faq-title" style="padding-top:0">
-  <div class="wrap faq-grid">
+<!-- FAQ + BRIEF -->
+<section class="section" id="contact" style="padding-top:0">
+  <div class="wrap contact-grid">
     <div class="reveal">
-      <h2 class="stencil h2" id="faq-title" style="margin-top:16px" data-en="Before you send the brief">Avant d'envoyer le brief</h2>
-    </div>
-    <div class="faq reveal">
-      <details open><summary><span data-en="How does white label work?">Comment fonctionne la marque blanche ?</span><svg class="tg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg></summary><p data-en="You brief us, we produce, you deliver to your client under your agency's name. ATECH does not sign the work and does not contact your client unless you ask.">Vous nous briefez, nous produisons, vous livrez à votre client au nom de votre agence. ATECH ne signe pas le travail et ne contacte pas votre client, sauf demande de votre part.</p></details>
-      <details><summary><span data-en="Do you sign an NDA?">Signez-vous un NDA ?</span><svg class="tg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg></summary><p data-en="Yes. A non-disclosure agreement is signed before any detailed brief is shared.">Oui. Un accord de confidentialité est signé avant que tout brief détaillé ne soit partagé.</p></details>
-      <details><summary><span data-en="What are your lead times?">Quels sont vos délais ?</span><svg class="tg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg></summary><p data-en="A showcase site takes 7 to 14 working days, an e-commerce site 3 to 4 weeks, a mobile app or SaaS platform 6 weeks to 3 months. For video, motion and design, the lead time is set in the quote according to volume.">Un site vitrine prend 7 à 14 jours ouvrables, un e-commerce 3 à 4 semaines, une application mobile ou une plateforme SaaS 6 semaines à 3 mois. Pour la vidéo, le motion et le design, le délai est fixé dans le devis selon le volume.</p></details>
-      <details><summary><span data-en="How does payment work?">Comment se passe le paiement ?</span><svg class="tg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg></summary><p data-en="Usually 50% on order and 50% on delivery, by bank transfer, Wave, Orange Money or cash.">Généralement 50 % à la commande et 50 % à la livraison, par virement bancaire, Wave, Orange Money ou espèces.</p></details>
-      <details><summary><span data-en="Do you work outside Dakar?">Intervenez-vous hors de Dakar ?</span><svg class="tg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg></summary><p data-en="Yes, across Senegal (Thiès, Saint-Louis, Ziguinchor) and West Africa, with remote follow-up by WhatsApp, Zoom and email.">Oui, dans tout le Sénégal (Thiès, Saint-Louis, Ziguinchor) et en Afrique de l'Ouest, avec un suivi à distance par WhatsApp, Zoom et email.</p></details>
-      <details><summary><span data-en="Do you provide maintenance after delivery?">Assurez-vous la maintenance après livraison ?</span><svg class="tg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" fill="none"/></svg></summary><p data-en="Yes, with monthly contracts from 35,000 FCFA: updates, backups, fixes, hosting and WhatsApp support.">Oui, avec des contrats mensuels à partir de 35 000 FCFA : mises à jour, sauvegardes, corrections, hébergement et support par WhatsApp.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- BRIEF -->
-<section class="band" id="brief" aria-labelledby="brief-title" style="padding-top:0">
-  <div class="wrap">
-    <div class="brief reveal">
-      <div class="brief-side">
-        <h2 class="stencil h2" id="brief-title" data-en="Send a brief">Envoyer un brief</h2>
-        <p class="lede" data-en="Describe the project in a few lines. We reply within 24 hours, and an NDA can be signed before you share the details.">Décrivez le projet en quelques lignes. Nous répondons sous 24 h, et un NDA peut être signé avant que vous ne partagiez les détails.</p>
-        <ul class="coords">
-          <li><span class="label" data-en="Phone &amp; WhatsApp">Téléphone &amp; WhatsApp</span><a href="tel:+221786082115">+221 78 608 21 15</a></li>
-          <li><span class="label">Email</span><a href="mailto:contact@atechgroupe.com">contact@atechgroupe.com</a></li>
-          <li><span class="label" data-en="Address">Adresse</span><strong data-en="Fann, Dakar, Senegal">Fann, Dakar, Sénégal</strong></li>
-          <li><span class="label" data-en="Hours (GMT)">Horaires (GMT)</span><strong data-en="Monday to Saturday, 8:00 to 19:00">Lundi au samedi, 8 h à 19 h</strong></li>
-        </ul>
+      <p class="kicker left" data-en="Questions">Questions</p>
+      <h2 class="title" style="margin-bottom:24px" data-en="Before you <span class='blue'>send the brief</span>">Avant d'<span class="blue">envoyer le brief</span></h2>
+      <div class="faq">
+        <details open><summary><span data-en="How does white label work?">Comment fonctionne la marque blanche ?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p data-en="You brief us, we produce, you deliver to your client under your agency's name. ATECH does not sign the work and does not contact your client unless you ask.">Vous nous briefez, nous produisons, vous livrez à votre client au nom de votre agence. ATECH ne signe pas le travail et ne contacte pas votre client, sauf demande de votre part.</p></details>
+        <details><summary><span data-en="Do you sign an NDA?">Signez-vous un NDA ?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p data-en="Yes. A non-disclosure agreement is signed before any detailed brief is shared.">Oui. Un accord de confidentialité est signé avant que tout brief détaillé ne soit partagé.</p></details>
+        <details><summary><span data-en="What are your lead times?">Quels sont vos délais ?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p data-en="A showcase site takes 7 to 14 working days, an e-commerce site 3 to 4 weeks, a mobile app or SaaS platform 6 weeks to 3 months. For video, motion and design, the lead time is set in the quote according to volume.">Un site vitrine prend 7 à 14 jours ouvrables, un e-commerce 3 à 4 semaines, une application mobile ou une plateforme SaaS 6 semaines à 3 mois. Pour la vidéo, le motion et le design, le délai est fixé dans le devis selon le volume.</p></details>
+        <details><summary><span data-en="How does payment work?">Comment se passe le paiement ?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p data-en="Usually 50% on order and 50% on delivery, by bank transfer, Wave, Orange Money or cash.">Généralement 50 % à la commande et 50 % à la livraison, par virement bancaire, Wave, Orange Money ou espèces.</p></details>
+        <details><summary><span data-en="Do you sell IT hardware?">Vendez-vous du matériel informatique ?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p data-en="On order only: tell us what you need on WhatsApp, we send a quote and deliver in Dakar.">Sur commande uniquement : indiquez-nous votre besoin sur WhatsApp, nous envoyons un devis et livrons à Dakar.</p></details>
       </div>
-      <div class="brief-form">
-        <form id="briefForm" novalidate>
-          <div class="form-head"><span class="label" data-en="Production order">Ordre de production</span><span class="label">N° ATG-2026</span></div>
-          <div class="form-grid">
-            <div class="cell"><label for="fAgence" data-en="Agency">Agence</label><input id="fAgence" name="agence" autocomplete="organization" required></div>
-            <div class="cell"><label for="fNom" data-en="Your name">Votre nom</label><input id="fNom" name="nom" autocomplete="name" required></div>
-            <div class="cell"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email" required></div>
-            <div class="cell"><label for="fTel" data-en="Phone / WhatsApp">Téléphone / WhatsApp</label><input id="fTel" name="tel" type="tel" autocomplete="tel"></div>
-            <div class="cell"><label for="fType" data-en="Type of production">Type de production</label>
-              <select id="fType" name="type" required>
-                <option value="" data-en="Choose">Choisir</option>
-                <option value="Production en marque blanche" data-en="White-label production">Production en marque blanche</option>
-                <option value="Développement web et mobile" data-en="Web &amp; mobile development">Développement web et mobile</option>
-                <option value="Vidéo institutionnelle" data-en="Corporate video">Vidéo institutionnelle</option>
-                <option value="Post-production / montage" data-en="Post-production / editing">Post-production / montage</option>
-                <option value="Motion design">Motion design</option>
-                <option value="Identité visuelle" data-en="Visual identity">Identité visuelle</option>
-                <option value="Partenaire local Afrique de l'Ouest" data-en="Local partner in West Africa">Partenaire local Afrique de l'Ouest</option>
-                <option value="Projet complet" data-en="Complete project">Projet complet</option>
-                <option value="Matériel informatique (sur commande)" data-en="IT hardware (on order)">Matériel informatique (sur commande)</option>
-              </select></div>
-            <div class="cell"><label for="fPays" data-en="End client's country">Pays du client final</label><input id="fPays" name="pays" autocomplete="country-name"></div>
-            <div class="cell full"><label for="fBrief"><span data-en="The brief">Le brief</span> <em data-en="(goals, deadline, references)">(objectifs, délai, références)</em></label><textarea id="fBrief" name="brief"></textarea></div>
-          </div>
-          <p class="form-error" id="formError" role="alert"></p>
-          <div class="form-actions">
-            <small data-en="The brief opens in WhatsApp, ready to send. No data is stored on this site.">Le brief s'ouvre dans WhatsApp, prêt à être envoyé. Aucune donnée n'est stockée sur ce site.</small>
-            <button class="btn btn-blue" type="submit" data-en="Send the brief">Envoyer le brief</button>
-          </div>
-        </form>
-        <div class="form-done" id="formDone" tabindex="-1">
-          <span class="label" data-en="Status: brief received">Statut : brief reçu</span>
-          <h3 data-en="Brief ready to send">Brief prêt à partir</h3>
-          <p data-en="Your brief is open in WhatsApp: just send it. We reply within 24 hours.">Votre brief est ouvert dans WhatsApp : il ne reste qu'à l'envoyer. Nous répondons sous 24 h.</p>
+    </div>
+    <div class="form-card reveal">
+      <form id="briefForm" novalidate>
+        <h3 data-en="Send a brief">Envoyer un brief</h3>
+        <p data-en="A few lines are enough. We reply within 24 hours; an NDA can be signed before you share details.">Quelques lignes suffisent. Réponse sous 24 h ; un NDA peut être signé avant que vous ne partagiez les détails.</p>
+        <div class="fields">
+          <div class="field"><label for="fAgence" data-en="Agency">Agence</label><input id="fAgence" name="agence" autocomplete="organization" required></div>
+          <div class="field"><label for="fNom" data-en="Your name">Votre nom</label><input id="fNom" name="nom" autocomplete="name" required></div>
+          <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="fTel" data-en="Phone / WhatsApp">Téléphone / WhatsApp</label><input id="fTel" name="tel" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="fType" data-en="Type of production">Type de production</label>
+            <select id="fType" name="type" required>
+              <option value="" data-en="Choose">Choisir</option>
+              <option value="Production en marque blanche" data-en="White-label production">Production en marque blanche</option>
+              <option value="Développement web et mobile" data-en="Web &amp; mobile development">Développement web et mobile</option>
+              <option value="Vidéo institutionnelle" data-en="Corporate video">Vidéo institutionnelle</option>
+              <option value="Post-production / montage" data-en="Post-production / editing">Post-production / montage</option>
+              <option value="Motion design">Motion design</option>
+              <option value="Identité visuelle" data-en="Visual identity">Identité visuelle</option>
+              <option value="Partenaire local Afrique de l'Ouest" data-en="Local partner in West Africa">Partenaire local Afrique de l'Ouest</option>
+              <option value="Projet complet" data-en="Complete project">Projet complet</option>
+              <option value="Matériel informatique (sur commande)" data-en="IT hardware (on order)">Matériel informatique (sur commande)</option>
+            </select></div>
+          <div class="field"><label for="fPays" data-en="End client's country">Pays du client final</label><input id="fPays" name="pays" autocomplete="country-name"></div>
+          <div class="field full"><label for="fBrief"><span data-en="The brief">Le brief</span> <em data-en="(goals, deadline, references)">(objectifs, délai, références)</em></label><textarea id="fBrief" name="brief"></textarea></div>
         </div>
+        <p class="form-error" id="formError" role="alert"></p>
+        <div class="form-foot">
+          <small data-en="The brief opens in WhatsApp, ready to send. No data is stored on this site.">Le brief s'ouvre dans WhatsApp, prêt à être envoyé. Aucune donnée n'est stockée sur ce site.</small>
+          <button class="btn btn-blue" type="submit" data-en="Send the brief">Envoyer le brief</button>
+        </div>
+      </form>
+      <div class="form-done" id="formDone" tabindex="-1">
+        <div class="ok"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7L9 18l-5-5"/></svg></div>
+        <h3 data-en="Brief ready to send">Brief prêt à partir</h3>
+        <p data-en="Your brief is open in WhatsApp: just send it. We reply within 24 hours.">Votre brief est ouvert dans WhatsApp : il ne reste qu'à l'envoyer. Nous répondons sous 24 h.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- BANNIÈRE -->
+<section class="wrap" aria-labelledby="ban-title">
+  <div class="banner reveal">
+    <span class="plane" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></span>
+    <div><h2 id="ban-title" data-en="Let's work together">Travaillons ensemble</h2><p data-en="Available for your white-label projects. Let's talk about your brief.">Disponibles pour vos projets en marque blanche. Parlons de votre brief.</p></div>
+    <a class="btn btn-white" href="https://wa.me/221786082115" target="_blank" rel="noopener" data-en="Write on WhatsApp">Écrire sur WhatsApp</a>
   </div>
 </section>
 
@@ -1035,20 +919,26 @@ input,select,textarea{accent-color:var(--blue)}
 
 <footer class="footer">
   <div class="wrap">
-    <div class="grid">
+    <div class="foot-grid">
       <div>
-        <a class="brand" href="#top" style="color:#fff" aria-label="ATECH GROUPE">
-          <img src="assets/atech-a-white.svg" alt="" width="120" height="100" style="height:34px;width:auto">
-          ATECH GROUPE
-        </a>
-        <p data-en="Digital agency and creative studio in Fann, Dakar. Your vision, our code, your success.">Agence digitale et studio créatif à Fann, Dakar. Votre vision, notre code, votre succès.</p>
+        <a class="brand" href="#top" aria-label="ATECH GROUPE"><img src="assets/atech-a-blue.svg" alt="" width="120" height="100">ATECH GROUPE</a>
+        <p data-en="Digital agency and creative studio in Dakar. Produced in Dakar, delivered under your brand.">Agence digitale et studio créatif à Dakar. Produit à Dakar, livré sous votre marque.</p>
+        <div class="socials">
+          <a href="https://wa.me/221786082115" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35M12.05 21.79a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.88 9.88 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88"/></svg></a>
+          <a href="mailto:contact@atechgroupe.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></a>
+          <a href="tel:+221786082115" aria-label="Téléphone" data-en-aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+        </div>
       </div>
-      <div><h4 data-en="Production">Production</h4><ul><li data-en="Web &amp; mobile">Web &amp; mobile</li><li data-en="Corporate video">Vidéo institutionnelle</li><li data-en="Post-production">Post-production</li><li>Motion design</li><li data-en="Visual identity">Identité visuelle</li></ul></div>
-      <div><h4 data-en="Agencies">Agences</h4><ul><li><a href="#marque-blanche" data-en="White label">Marque blanche</a></li><li><a href="#terrain" data-en="Local partner">Partenaire local</a></li><li><a href="#methode" data-en="Process">Méthode</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li><a href="https://wa.me/221786082115" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:contact@atechgroupe.com">contact@atechgroupe.com</a></li><li><a href="tel:+221786082115">+221 78 608 21 15</a></li></ul></div>
+      <div><h4 data-en="Quick links">Liens rapides</h4><ul><li><a href="#top" data-en="Home">Accueil</a></li><li><a href="#apropos" data-en="About">À propos</a></li><li><a href="#realisations" data-en="Work">Réalisations</a></li><li><a href="#methode" data-en="Process">Méthode</a></li><li><a href="#contact" data-en="Contact">Contact</a></li></ul></div>
+      <div><h4>Services</h4><ul><li data-en="Web &amp; mobile">Web &amp; mobile</li><li data-en="Corporate video">Vidéo institutionnelle</li><li>Motion design</li><li data-en="Visual identity">Identité visuelle</li><li data-en="White label">Marque blanche</li></ul></div>
+      <div><h4 data-en="Contact info">Contact</h4><ul>
+        <li class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><a href="mailto:contact@atechgroupe.com">contact@atechgroupe.com</a></li>
+        <li class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+221786082115">+221 78 608 21 15</a></li>
+        <li class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-en="Fann, Dakar, Senegal">Fann, Dakar, Sénégal</span></li>
+        <li class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-en="Mon–Sat, 8:00–19:00 GMT">Lun–Sam, 8 h–19 h (GMT)</span></li>
+      </ul></div>
     </div>
-    <div class="wordmark" aria-hidden="true">ATECH GROUPE</div>
-    <div class="bottom"><span data-en="© 2026 ATECH GROUPE · Fann, Dakar, Senegal">© 2026 ATECH GROUPE · Fann, Dakar, Sénégal</span><span data-en="Produced in Dakar. Delivered under your brand.">Produit à Dakar. Livré sous votre marque.</span></div>
+    <p class="copy" data-en="© 2026 ATECH GROUPE. All rights reserved.">© 2026 ATECH GROUPE. Tous droits réservés.</p>
   </div>
 </footer>
 
@@ -1057,37 +947,39 @@ input,select,textarea{accent-color:var(--blue)}
   var doc = document.documentElement; doc.classList.add('js');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ── Langue FR / EN ── */
-  var META = {
-    fr:{title:document.title, desc:(document.querySelector('meta[name=description]')||{}).content},
+  /* Langue FR / EN */
+  var META = { fr:{title:document.title, desc:(document.querySelector('meta[name=description]')||{}).content},
     en:{title:'ATECH GROUPE | White-label production partner in Dakar for international agencies',
-        desc:'Dakar-based digital agency and creative studio producing web, apps, corporate video, motion design and visual identity white-label for international agencies. NDA before every brief.'}
-  };
+        desc:'Dakar-based digital agency and creative studio producing web, apps, corporate video, motion design and visual identity white-label for international agencies. NDA before every brief.'} };
   var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
   nodes.forEach(function(n){ n.dataset.fr = n.innerHTML; });
   var attrNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-alt],[data-en-aria-label]'));
-  attrNodes.forEach(function(n){
-    if(n.hasAttribute('data-en-alt')) n.dataset.frAlt = n.getAttribute('alt');
-    if(n.hasAttribute('data-en-aria-label')) n.dataset.frAria = n.getAttribute('aria-label');
-  });
+  attrNodes.forEach(function(n){ if(n.hasAttribute('data-en-alt')) n.dataset.frAlt = n.getAttribute('alt'); if(n.hasAttribute('data-en-aria-label')) n.dataset.frAria = n.getAttribute('aria-label'); });
   function setLang(l){
     nodes.forEach(function(n){ n.innerHTML = l === 'en' ? n.dataset.en : n.dataset.fr; });
     attrNodes.forEach(function(n){
       if(n.hasAttribute('data-en-alt')) n.setAttribute('alt', l === 'en' ? n.dataset.enAlt : n.dataset.frAlt);
       if(n.hasAttribute('data-en-aria-label')) n.setAttribute('aria-label', l === 'en' ? n.dataset.enAriaLabel : n.dataset.frAria);
     });
-    doc.lang = l;
-    document.title = META[l].title;
+    doc.lang = l; document.title = META[l].title;
     var md = document.querySelector('meta[name=description]'); if(md && META[l].desc) md.content = META[l].desc;
     document.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === l); });
     try{ localStorage.setItem('atech-lang', l); }catch(e){}
   }
   document.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang); }); });
-  var start = 'fr';
-  try{ start = new URLSearchParams(location.search).get('lang') || localStorage.getItem('atech-lang') || 'fr'; }catch(e){}
+  var start = 'fr'; try{ start = new URLSearchParams(location.search).get('lang') || localStorage.getItem('atech-lang') || 'fr'; }catch(e){}
   if(start === 'en') setLang('en');
 
-  /* ── Menu mobile ── */
+  /* Nav */
+  var nav = document.getElementById('nav');
+  window.addEventListener('scroll', function(){ nav.classList.toggle('is-scrolled', window.scrollY > 10); }, {passive:true});
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var secIO = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){ a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id); }); } }); }, {rootMargin:'-45% 0px -50% 0px'});
+    ['top','services','realisations','methode','contact'].forEach(function(id){ var el = document.getElementById(id); if(el) secIO.observe(el); });
+  }
+
+  /* Menu mobile */
   var burger = document.getElementById('burger'), menu = document.getElementById('menu'), close = document.getElementById('menuClose');
   function setMenu(o){ menu.classList.toggle('is-open', o); burger.setAttribute('aria-expanded', o); document.body.style.overflow = o ? 'hidden' : ''; (o ? close : burger).focus(); }
   burger.addEventListener('click', function(){ setMenu(true); });
@@ -1095,35 +987,26 @@ input,select,textarea{accent-color:var(--blue)}
   menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.classList.contains('is-open')) setMenu(false); });
 
-  /* ── Apparition ── */
+  /* Apparition */
   var reveals = document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window && !reduce){
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, {threshold:.12});
     reveals.forEach(function(el){ io.observe(el); });
   } else reveals.forEach(function(el){ el.classList.add('is-in'); });
 
-  /* ── Signature : le suivi avance étape par étape, le scellé NDA passe à l'orange ── */
-  var stages = document.getElementById('stages');
-  if(stages){
-    var items = stages.querySelectorAll('.stage');
-    function run(){
-      var vertical = window.matchMedia('(max-width:1100px)').matches;
-      items.forEach(function(it, i){
-        setTimeout(function(){
-          it.classList.add('is-done');
-          if(it.classList.contains('sealed-step')) it.classList.add('is-sealed');
-          var p = (i / (items.length - 1)) * 100;
-          stages.style.setProperty('--p', vertical ? p + '%' : 'calc(' + p + '% - ' + (p/100*56) + 'px)');
-        }, reduce ? 0 : i * 480);
-      });
-    }
-    if('IntersectionObserver' in window && !reduce){
-      var so = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ run(); so.disconnect(); } }); }, {threshold:.45});
-      so.observe(stages);
-    } else run();
-  }
+  /* Voir tous les projets */
+  var showAll = document.getElementById('showAll'), grid = document.getElementById('workGrid');
+  showAll.addEventListener('click', function(){
+    var on = !grid.classList.contains('show-all'); grid.classList.toggle('show-all', on);
+    showAll.setAttribute('aria-expanded', on);
+    var en = doc.lang === 'en'; showAll.textContent = on ? (en ? 'Show fewer projects' : 'Voir moins de projets') : (en ? 'View all projects' : 'Voir tous les projets');
+  });
 
-  /* ── Brief → WhatsApp ── */
+  /* Services → pré-remplit le type de production */
+  var sel = document.getElementById('fType');
+  document.querySelectorAll('[data-projet]').forEach(function(a){ a.addEventListener('click', function(){ sel.value = a.dataset.projet; }); });
+
+  /* Brief → WhatsApp */
   var form = document.getElementById('briefForm'), err = document.getElementById('formError');
   form.addEventListener('submit', function(e){
     e.preventDefault();
@@ -1132,26 +1015,18 @@ input,select,textarea{accent-color:var(--blue)}
     var missing = [], first = null;
     req.forEach(function(r){
       var el = form[r[0]], bad = !el.value.trim() || (r[0] === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
-      el.closest('.cell').classList.toggle('bad', bad); el.setAttribute('aria-invalid', bad);
-      if(bad){ missing.push(r[1]); if(!first) first = el; }
+      el.setAttribute('aria-invalid', bad); if(bad){ missing.push(r[1]); if(!first) first = el; }
     });
-    if(missing.length){
-      err.textContent = (en ? 'Please add ' : 'Indiquez ') + missing.join(', ') + (en ? ' so we can reply.' : ' pour que nous puissions vous répondre.');
-      first.focus(); return;
-    }
+    if(missing.length){ err.textContent = (en ? 'Please add ' : 'Indiquez ') + missing.join(', ') + (en ? ' so we can reply.' : ' pour que nous puissions vous répondre.'); first.focus(); return; }
     err.textContent = '';
     var f = form;
     var text = (en ? 'Hello ATECH GROUPE, here is a brief.' : 'Bonjour ATECH GROUPE, voici un brief.') + '\n\n' +
-      (en ? 'Agency: ' : 'Agence : ') + f.agence.value.trim() + '\n' +
-      (en ? 'Name: ' : 'Nom : ') + f.nom.value.trim() + '\n' +
-      'Email : ' + f.email.value.trim() + '\n' +
-      (en ? 'Phone: ' : 'Tél : ') + (f.tel.value.trim() || '-') + '\n' +
-      (en ? 'Production: ' : 'Production : ') + f.type.value + '\n' +
-      (en ? 'End client country: ' : 'Pays du client final : ') + (f.pays.value.trim() || '-') + '\n\n' +
+      (en ? 'Agency: ' : 'Agence : ') + f.agence.value.trim() + '\n' + (en ? 'Name: ' : 'Nom : ') + f.nom.value.trim() + '\n' +
+      'Email : ' + f.email.value.trim() + '\n' + (en ? 'Phone: ' : 'Tél : ') + (f.tel.value.trim() || '-') + '\n' +
+      'Production : ' + f.type.value + '\n' + (en ? 'End client country: ' : 'Pays du client final : ') + (f.pays.value.trim() || '-') + '\n\n' +
       (f.brief.value.trim() || (en ? '(No further detail)' : '(Pas de détail supplémentaire)'));
     window.open('https://wa.me/221786082115?text=' + encodeURIComponent(text), '_blank', 'noopener');
-    form.style.display = 'none';
-    var done = document.getElementById('formDone'); done.style.display = 'block'; done.focus();
+    form.style.display = 'none'; var done = document.getElementById('formDone'); done.style.display = 'block'; done.focus();
   });
 })();
 </script>

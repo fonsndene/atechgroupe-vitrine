@@ -37,3 +37,7 @@ assets/plates/nda-tag.png
 assets/plates/stamp.png
 assets/plates/*.json
 assets/plates/ink-wear.png.json
+assets/*.json
+assets/team-hero.png
+assets/team-about.png
+assets/dashboard-tablet.png
