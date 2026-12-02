@@ -24,7 +24,6 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": ["ProfessionalService", "Organization"], "@id": "https://www.atechgroupe.com/#organization", "name": "ATECH GROUPE", "url": "https://www.atechgroupe.com/", "logo": "https://www.atechgroupe.com/brand/ATech-lockup-light.png", "telephone": "+221786082115", "email": "contact@atechgroupe.com", "address": {"@type": "PostalAddress", "streetAddress": "Fann", "addressLocality": "Dakar", "addressCountry": "SN"}, "knowsAbout": ["Développement web", "Applications mobiles", "Plateformes SaaS", "Sécurité applicative", "Vidéo institutionnelle", "Montage vidéo", "Motion design", "Identité visuelle", "Production en marque blanche"]}
 </script>
-<link rel="preload" as="image" href="/assets/hero-dakar.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -85,25 +84,24 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .lang button:hover{background:var(--bg)}
 .lang button[aria-pressed="true"]{color:var(--ink)}
 
-/* ── Hero plein écran cinématique ── */
-.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:center;color:#fff;overflow:hidden;background:#0B1022}
-.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% center}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,30,.94) 0%,rgba(8,12,30,.82) 34%,rgba(8,12,30,.35) 62%,rgba(8,12,30,.05) 100%),linear-gradient(0deg,rgba(8,12,30,.55) 0%,transparent 35%)}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(72px,10vw,120px) clamp(110px,12vw,150px)}
-.hero-kicker{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.06);font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.9)}
-.hero-kicker i{width:7px;height:7px;border-radius:50%;background:#7EA2FF;box-shadow:0 0 0 4px rgba(126,162,255,.18)}
-.hero h1{color:#fff;font-size:clamp(38px,5.6vw,72px);font-weight:800;line-height:1.04;letter-spacing:-.035em;max-width:13ch;margin:22px 0 20px}
-.hero h1 .hl{color:#8FB0FF}
-.hero .lead{color:rgba(255,255,255,.8);max-width:46ch;font-size:clamp(16px,1.3vw,18px);line-height:1.6}
+/* ── Hero neutre ── */
+.hero{position:relative;background:#fff;border-bottom:1px solid var(--line-2)}
+.hero .wrap{padding-block:clamp(64px,9vw,112px) clamp(100px,11vw,140px)}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text)}
+.hero-kicker i{width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.hero h1{color:var(--ink);font-size:clamp(38px,5.6vw,72px);font-weight:800;line-height:1.04;letter-spacing:-.035em;max-width:14ch;margin:22px 0 20px}
+.hero h1 .hl{color:var(--blue)}
+.hero .lead{color:var(--text);max-width:48ch;font-size:clamp(16px,1.3vw,18px);line-height:1.6}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.btn-blue{background:var(--blue);color:#fff;height:50px;padding:0 26px;box-shadow:0 10px 30px rgba(47,91,234,.45)}
-.btn-blue:hover{background:#4169F0;transform:translateY(-1px)}
-.btn-glass{height:50px;padding:0 24px;color:#fff;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.06)}
-.btn-glass:hover{border-color:#fff;background:rgba(255,255,255,.12)}
-.hero .proof{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:36px;font-size:13.5px;color:rgba(255,255,255,.72)}
+.btn-blue{background:var(--blue);color:#fff;height:50px;padding:0 26px;box-shadow:0 10px 24px rgba(47,91,234,.22)}
+.btn-blue:hover{background:#2348C9;transform:translateY(-1px)}
+.btn-glass{height:50px;padding:0 24px;color:var(--ink);border-color:var(--line);background:#fff}
+.btn-glass:hover{border-color:var(--ink)}
+.hero .proof{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:36px;font-size:13.5px;color:var(--text)}
 .hero .proof span{display:inline-flex;align-items:center;gap:8px}
-.hero .proof svg{width:16px;height:16px;color:#8FB0FF}
-.kpi-row{position:relative;z-index:2;margin-top:clamp(-84px,-7vw,-64px)}
+.hero .proof svg{width:16px;height:16px;color:var(--blue)}
+.kpi-row{position:relative;z-index:2;margin-top:clamp(-76px,-6vw,-56px)}
+@media (max-width:760px){.hero .wrap{padding-block:52px 92px}}
 @media (max-width:760px){
   .hero{min-height:auto}
   .hero-bg{object-position:72% center}
@@ -293,7 +291,6 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 <!-- ═════ ACCUEIL ═════ -->
 <div class="panel" id="accueil" role="tabpanel" aria-labelledby="t-accueil">
   <section class="hero">
-    <img class="hero-bg" src="assets/hero-dakar.webp" alt="" width="2400" height="1029" fetchpriority="high">
     <div class="wrap">
       <span class="hero-kicker"><i aria-hidden="true"></i><span data-en="Digital agency &amp; video studio · Dakar">Agence digitale &amp; studio vidéo · Dakar</span></span>
       <h1 data-en="Your <span class='hl'>production</span> partner based in <span class='hl'>Dakar</span>.">Votre partenaire de <span class="hl">production</span> basé à <span class="hl">Dakar</span>.</h1>
