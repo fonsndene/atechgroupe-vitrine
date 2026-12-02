@@ -252,6 +252,64 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .foot nav{display:flex;flex-wrap:wrap;gap:18px}
 .foot a:hover{color:var(--ink)}
 
+
+/* ── Accueil retravaillé ── */
+.trust{padding-block:30px 8px}
+.trust p{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 40px;margin-top:18px}
+.logos img{height:46px;width:auto;filter:grayscale(.5);opacity:.9;transition:filter .3s, opacity .3s}
+.logos img:hover{filter:none;opacity:1}
+.logos .wm{font-family:var(--head);font-weight:800;font-size:18px;color:#94A3B8;letter-spacing:-.01em;transition:color .3s}
+.logos .wm:hover{color:var(--ink)}
+.manifesto{padding-block:clamp(64px,9vw,120px) clamp(24px,4vw,40px)}
+.manifesto h2{font-size:clamp(34px,5.6vw,72px);font-weight:800;line-height:1.04;letter-spacing:-.035em;max-width:16ch}
+.manifesto h2 .g{background:linear-gradient(90deg,var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.manifesto .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:clamp(24px,3vw,40px);max-width:920px}
+.manifesto .cols p{color:var(--text);font-size:16.5px}
+.manifesto .cols p strong{color:var(--ink)}
+.studies{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.study{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.study .img{aspect-ratio:16/9;overflow:hidden;position:relative}
+.study .img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.study:hover .img img{transform:scale(1.04)}
+.study .sector{position:absolute;left:16px;top:16px;background:rgba(255,255,255,.92);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;color:var(--ink)}
+.study .bd{padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;gap:16px}
+.study h3{font-size:clamp(21px,2.2vw,26px);font-weight:800;line-height:1.2}
+.study dl{display:grid;gap:12px}
+.study dl div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-top:12px;border-top:1px solid var(--line-2)}
+.study dt{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);padding-top:3px}
+.study dd{font-size:14.5px;color:var(--text)}
+.study blockquote{font-family:var(--head);font-weight:600;font-size:16px;line-height:1.5;color:var(--ink);background:var(--bg);border-radius:12px;padding:16px 18px}
+.study cite{display:block;font-family:var(--body);font-style:normal;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:8px}
+.also{margin-top:18px;font-size:14px;color:var(--text)}
+.also b{color:var(--ink)}
+.numbers{background:var(--ink);color:#fff;border-radius:var(--r-lg);padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:repeat(5,1fr);gap:24px;position:relative;overflow:hidden}
+.numbers::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(47,91,234,.45),transparent 70%)}
+.numbers div{position:relative;z-index:1}
+.numbers b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(32px,3.6vw,48px);line-height:1;letter-spacing:-.03em}
+.numbers span{display:block;margin-top:10px;font-size:13.5px;color:#B6C2D9;line-height:1.45}
+.bigquote{text-align:center;max-width:820px;margin-inline:auto}
+.bigquote blockquote{font-family:var(--head);font-weight:700;font-size:clamp(22px,3vw,34px);line-height:1.3;letter-spacing:-.02em}
+.bigquote figcaption{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;font-size:14px;color:var(--text)}
+.bigquote img{width:44px;height:44px;border-radius:50%;object-fit:contain;border:1px solid var(--line);background:#fff;padding:3px}
+.bigquote strong{color:var(--ink);font-family:var(--head)}
+.final{background:linear-gradient(120deg,#13226B,var(--blue) 55%,var(--violet));color:#fff;border-radius:var(--r-lg);padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:1.3fr auto;gap:28px;align-items:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:48px 48px}
+.final > *{position:relative}
+.final h2{color:#fff;font-size:clamp(28px,3.8vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+.final p{color:rgba(255,255,255,.82);margin-top:12px;font-size:16px;max-width:48ch}
+.final .acts{display:flex;flex-wrap:wrap;gap:12px}
+.final .btn-white{background:#fff;color:var(--ink)}
+.final .btn-white:hover{transform:translateY(-1px)}
+.final .btn-out{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.final .btn-out:hover{border-color:#fff}
+@media (max-width:980px){.numbers{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){
+  .studies,.manifesto .cols,.final{grid-template-columns:1fr}
+  .numbers{grid-template-columns:repeat(2,1fr)}
+  .study dl div{grid-template-columns:1fr;gap:4px}
+}
+
 /* barre d'action mobile */
 .mbar{display:none}
 @media (max-width:760px){
@@ -350,14 +408,28 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
     </div>
   </section>
 
-  <div class="wrap">
-    <article class="vision reveal">
-      <p class="eyebrow" data-en="Our vision">Notre vision</p>
-      <h2 data-en="The rigour of engineering, the standards of the image.">La rigueur de l'ingénierie, l'exigence de l'image.</h2>
-      <p data-en="Today, a successful online presence tolerates no compromise. A beautiful site is not enough if it is vulnerable or slow, and flawless technology is wasted if nobody notices it.">Aujourd'hui, une présence en ligne réussie ne tolère aucun compromis. Il ne suffit plus d'avoir un beau site s'il est vulnérable ou lent, ni d'avoir une technologie irréprochable si personne ne la remarque.</p>
-      <p data-en="At <strong>Atechgroupe</strong>, we have brought high-security digital architecture and video production together under one roof. The same team builds your platform and films what makes it known, so the code and the image tell the same story.">Chez <strong>Atechgroupe</strong>, nous avons réuni sous un même toit l'architecture numérique de haute sécurité et la production vidéo. La même équipe construit votre plateforme et filme ce qui la fait connaître : le code et l'image racontent la même histoire.</p>
-    </article>
-  </div>
+  <section class="trust" aria-label="Clients">
+    <div class="wrap">
+      <p data-en="They entrusted us with their projects">Ils nous ont confié leurs projets</p>
+      <div class="logos">
+        <img src="logo-sadg.png" alt="SADG" loading="lazy">
+        <img src="logo-medicos.png" alt="Médicos del Mundo" loading="lazy">
+        <img src="logo-christ-roi.webp" alt="École Christ Roi" loading="lazy">
+        <span class="wm">SWAA Sénégal</span>
+        <span class="wm">RNP+ Sénégal</span>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="wrap manifesto">
+    <p class="eyebrow reveal" data-en="Our vision">Notre vision</p>
+    <h2 class="reveal" data-en="The rigour of engineering, <span class='g'>the standards of the image.</span>">La rigueur de l'ingénierie, <span class="g">l'exigence de l'image.</span></h2>
+    <div class="cols reveal">
+      <p data-en="A beautiful site is useless if it is vulnerable or slow. Flawless technology is wasted if nobody notices it. Today, an online presence tolerates no compromise.">Un beau site ne sert à rien s'il est vulnérable ou lent. Une technologie irréprochable ne sert à rien si personne ne la remarque. Aujourd'hui, une présence en ligne ne tolère aucun compromis.</p>
+      <p data-en="That is why <strong>Atechgroupe</strong> brings high-security engineering and video production under one roof: the same team builds your platform and films what makes it known.">C'est pourquoi <strong>Atechgroupe</strong> réunit sous un même toit l'ingénierie de haute sécurité et la production vidéo : la même équipe construit votre plateforme et filme ce qui la fait connaître.</p>
+    </div>
+  </section>
 
   <section class="sec">
     <div class="wrap">
@@ -379,6 +451,51 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
           <span class="go" data-en="Explore the division →">Découvrir le pôle →</span>
           <div class="media"><img src="assets/video-shoot.webp" alt="" width="1600" height="900" loading="lazy"></div>
         </a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="sec" id="realisations" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow" data-en="Case studies">Études de cas</p><h2 data-en="Delivered, in production, endorsed by our clients">Livrés, en production, validés par nos clients</h2></div>
+      <div class="studies">
+        <article class="study reveal">
+          <div class="img"><img src="proj-sadg.webp" alt="Bouteilles de gaz, SADG" data-en-alt="Gas cylinders, SADG" width="900" height="600" loading="lazy"><span class="sector" data-en="Energy · SaaS">Énergie · SaaS</span></div>
+          <div class="bd">
+            <h3 data-en="SADG: a gas distributor run from one platform">SADG : un distributeur de gaz piloté depuis une seule plateforme</h3>
+            <dl>
+              <div><dt data-en="Challenge">Le défi</dt><dd data-en="Track stock and gas cylinders, distribution and invoicing without scattered tools.">Suivre stocks, bouteilles de gaz, distribution et facturation sans outils dispersés.</dd></div>
+              <div><dt data-en="Our answer">Notre réponse</dt><dd data-en="A tailor-made management platform with a real-time dashboard.">Une plateforme de gestion sur mesure avec tableau de bord en temps réel.</dd></div>
+            </dl>
+            <blockquote data-en="“A reliable, tailor-made tool that has transformed how we work every day.”">« Un outil fiable et sur mesure qui a transformé notre organisation au quotidien. »<cite data-en="Omar Diallo, Director, SADG">Omar Diallo, Directeur, SADG</cite></blockquote>
+          </div>
+        </article>
+        <article class="study reveal">
+          <div class="img"><img src="proj-medicos.webp" alt="Médicos del Mundo Sénégal" width="900" height="600" loading="lazy"><span class="sector" data-en="Health · Security">Santé · Sécurité</span></div>
+          <div class="bd">
+            <h3 data-en="Médicos del Mundo: sensitive data, uncompromising security">Médicos del Mundo : des données sensibles, une sécurité sans compromis</h3>
+            <dl>
+              <div><dt data-en="Challenge">Le défi</dt><dd data-en="A SaaS platform for a medical NGO with high security requirements.">Une plateforme SaaS pour une ONG médicale aux exigences de sécurité élevées.</dd></div>
+              <div><dt data-en="Our answer">Notre réponse</dt><dd data-en="Data encryption, strong authentication and fine-grained access management.">Chiffrement des données, authentification renforcée et gestion fine des accès.</dd></div>
+            </dl>
+            <blockquote data-en="“Every requirement was met. A reliable technical partner for sensitive projects.”">« Chaque exigence a été respectée. Un partenaire technique fiable pour des projets sensibles. »<cite data-en="Médicos del Mundo, Senegal coordination">Médicos del Mundo, Coordination Sénégal</cite></blockquote>
+          </div>
+        </article>
+      </div>
+      <p class="also reveal" data-en="Also delivered: <b>SWAA Senegal</b>, <b>École Christ Roi</b> and <b>RNP+ Senegal</b> websites. Projects produced white-label for agencies stay confidential.">Également livrés : les sites de <b>SWAA Sénégal</b>, de l'<b>École Christ Roi</b> et de <b>RNP+ Sénégal</b>. Les projets produits en marque blanche pour des agences restent confidentiels.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0" aria-label="Chiffres clés" data-en-aria-label="Key figures">
+    <div class="wrap">
+      <div class="numbers reveal">
+        <div><b>50+</b><span data-en="projects delivered">projets livrés</span></div>
+        <div><b>100%</b><span data-en="satisfied clients">de clients satisfaits</span></div>
+        <div><b>99,9%</b><span data-en="availability under SLA">de disponibilité sous SLA</span></div>
+        <div><b>24 h</b><span data-en="to receive your quote">pour recevoir votre devis</span></div>
+        <div><b>4K</b><span data-en="shooting and editing">tournage et montage</span></div>
       </div>
     </div>
   </section>
@@ -405,25 +522,24 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
     </div>
   </section>
 
-  <section class="sec" id="realisations" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head reveal"><p class="eyebrow" data-en="Work">Réalisations</p><h2 data-en="Already live">Déjà en ligne</h2></div>
-      <div class="cases">
-        <article class="case reveal"><div class="th"><img src="proj-sadg.webp" alt="SADG" width="900" height="600" loading="lazy"></div><div class="bd"><small data-en="Energy · SaaS">Énergie · SaaS</small><h3>SADG</h3><p data-en="Management platform: stock, distribution, invoicing, real-time dashboard.">Plateforme de gestion : stocks, distribution, facturation, tableau de bord temps réel.</p></div></article>
-        <article class="case reveal"><div class="th"><img src="proj-medicos.webp" alt="Médicos del Mundo" width="900" height="600" loading="lazy"></div><div class="bd"><small data-en="Health · Security">Santé · Sécurité</small><h3>Médicos del Mundo</h3><p data-en="Secure SaaS: encryption, strong authentication, access control.">SaaS sécurisé : chiffrement, authentification renforcée, gestion des accès.</p></div></article>
-        <article class="case reveal"><div class="th"><img src="proj-swaa.webp" alt="SWAA Sénégal" width="900" height="1350" loading="lazy"></div><div class="bd"><small data-en="NGO · Website">ONG · Site web</small><h3>SWAA Sénégal</h3><p data-en="Website for the Society for Women and AIDS in Africa.">Site de la Society for Women and AIDS in Africa.</p></div></article>
-      </div>
-      <p class="note reveal" data-en="Also delivered: École Christ Roi and RNP+ Senegal websites. White-label projects stay confidential.">Également livrés : sites de l'École Christ Roi et de RNP+ Sénégal. Les projets en marque blanche restent confidentiels.</p>
-    </div>
+  <section class="sec" style="padding-top:0">
+    <figure class="wrap bigquote reveal">
+      <blockquote data-en="“Our school's website reflects our identity and values perfectly. Atechgroupe understood our needs from the first conversation and delivered a polished result on time.”">« Le site de notre école reflète parfaitement notre identité et nos valeurs. Atechgroupe a compris nos besoins dès le premier échange et livré un résultat soigné dans les délais. »</blockquote>
+      <figcaption><img src="logo-christ-roi.webp" alt="" loading="lazy"><span><strong>Béaz Gamiz</strong> · <span data-en="Head, École Christ Roi Dakar">Directrice, École Christ Roi Dakar</span></span></figcaption>
+    </figure>
   </section>
 
   <section class="sec" style="padding-top:0">
     <div class="wrap">
-      <div class="sec-head reveal"><p class="eyebrow" data-en="Clients">Clients</p><h2 data-en="What they say">Ce qu'ils en disent</h2></div>
-      <div class="quotes">
-        <figure class="quote reveal"><blockquote data-en="“A reliable, tailor-made management tool that has transformed how we work every day.”">« Un outil de gestion fiable et sur mesure qui a transformé notre organisation au quotidien. »</blockquote><footer><img src="logo-sadg.png" alt="" loading="lazy"><div><strong>Omar Diallo</strong><span data-en="Director, SADG">Directeur, SADG</span></div></footer></figure>
-        <figure class="quote reveal"><blockquote data-en="“Encryption, strong authentication, fine-grained access management: every requirement was met.”">« Chiffrement, authentification renforcée, gestion fine des accès : chaque exigence a été respectée. »</blockquote><footer><img src="logo-medicos.png" alt="" loading="lazy"><div><strong>Médicos del Mundo</strong><span data-en="Senegal coordination">Coordination Sénégal</span></div></footer></figure>
-        <figure class="quote reveal"><blockquote data-en="“Parents and pupils adopted it immediately, and it was delivered on time.”">« Parents et élèves l'ont adopté immédiatement, et tout a été livré dans les délais. »</blockquote><footer><img src="logo-christ-roi.webp" alt="" loading="lazy"><div><strong>Béaz Gamiz</strong><span data-en="Head, École Christ Roi">Directrice, École Christ Roi</span></div></footer></figure>
+      <div class="final reveal">
+        <div>
+          <h2 data-en="Your next project, produced in Dakar.">Votre prochain projet, produit à Dakar.</h2>
+          <p data-en="Send us your brief: NDA if needed, quote within 24 hours, delivery under your brand.">Envoyez votre brief : NDA si besoin, devis sous 24 h, livraison sous votre marque.</p>
+        </div>
+        <div class="acts">
+          <a class="btn btn-white" href="#contact"><span data-en="Start a project">Démarrer un projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-out" href="https://wa.me/221786082115" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
       </div>
     </div>
   </section>
