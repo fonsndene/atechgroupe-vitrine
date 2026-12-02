@@ -9,12 +9,27 @@
 <link rel="canonical" href="https://www.atechgroupe.com/">
 <meta name="theme-color" content="#0F172A">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/brand/ATech-apple-touch-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ATECH GROUPE">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://www.atechgroupe.com/">
+<meta property="og:title" content="ATECH GROUPE | Ingénierie numérique et studio vidéo à Dakar">
+<meta property="og:description" content="Sites, applications, SaaS, vidéo 4K et réseaux sociaux, produits à Dakar. SLA 99,9 %, Security by Design, 100 % sur-mesure.">
+<meta property="og:image" content="https://www.atechgroupe.com/og-atech.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": ["ProfessionalService", "Organization"], "@id": "https://www.atechgroupe.com/#organization", "name": "ATECH GROUPE", "url": "https://www.atechgroupe.com/", "logo": "https://www.atechgroupe.com/brand/ATech-lockup-light.png", "telephone": "+221786082115", "email": "contact@atechgroupe.com", "address": {"@type": "PostalAddress", "streetAddress": "Fann", "addressLocality": "Dakar", "addressCountry": "SN"}, "knowsAbout": ["Développement web", "Applications mobiles", "Plateformes SaaS", "Sécurité applicative", "Vidéo institutionnelle", "Montage vidéo", "Motion design", "Identité visuelle", "Production en marque blanche"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0F172A; --text:#475569; --muted:#94A3B8; --line:#E2E8F0; --line-2:#EEF2F7;
+  --ink:#0F172A; --text:#475569; --muted:#64748B; --line:#E2E8F0; --line-2:#EEF2F7;
   --bg:#F5F6F8; --white:#FFFFFF;
   --blue:#2F5BEA; --blue-soft:#EAF0FE; --violet:#7C3AED; --violet-soft:#F1EAFE; --orange:#F97316; --orange-soft:#FFF1E7;
   --head:'Plus Jakarta Sans', system-ui, sans-serif; --body:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -31,6 +46,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 ::selection{background:var(--ink);color:#fff}
 input,select,textarea{accent-color:var(--blue)}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600}
+.skip:focus{top:12px}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
 h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
@@ -42,7 +59,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .sec-head p{color:var(--text);margin-top:12px}
 
 /* boutons */
-.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-family:var(--head);font-weight:700;font-size:14px;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease), background-color .2s var(--ease), border-color .2s var(--ease)}
+.btn{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;height:44px;padding:0 20px;border-radius:999px;font-family:var(--head);font-weight:700;font-size:14px;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease), background-color .2s var(--ease), border-color .2s var(--ease)}
 .btn svg{width:15px;height:15px}
 .btn-dark{background:var(--ink);color:#fff}
 .btn-dark:hover{background:#1E293B;transform:translateY(-1px)}
@@ -59,10 +76,12 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .tab{display:inline-flex;align-items:center;gap:8px;border:0;background:none;cursor:pointer;padding:8px 16px;border-radius:999px;font-size:13px;font-weight:500;color:var(--text);white-space:nowrap;transition:background-color .2s, color .2s, box-shadow .2s}
 .tab .d{width:6px;height:6px;border-radius:50%}
 .tab .d.b{background:var(--blue)}.tab .d.v{background:var(--violet)}
+.tab .short{display:none}
 .tab[aria-selected="true"]{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(15,23,42,.1)}
 .top-right{display:flex;justify-content:flex-end;align-items:center;gap:14px}
 .lang{display:flex;gap:4px;font-size:12px;font-weight:600}
-.lang button{border:0;background:none;cursor:pointer;color:var(--muted);padding:4px}
+.lang button{border:0;background:none;cursor:pointer;color:var(--muted);min-width:40px;min-height:44px;padding:0 6px;border-radius:8px}
+.lang button:hover{background:var(--bg)}
 .lang button[aria-pressed="true"]{color:var(--ink)}
 
 /* ── Hero ── */
@@ -119,7 +138,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .steps .n{width:36px;height:36px;border-radius:10px;background:var(--bg);display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:13px;color:var(--text)}
 .steps li.hi{background:var(--blue-soft)}
 .steps li.hi .n{background:var(--blue);color:#fff}
-.steps h4{font-family:var(--head);font-weight:700;font-size:15px}
+.steps h3{font-family:var(--head);font-weight:700;font-size:15px}
 .steps p{font-size:13.5px;color:var(--text)}
 
 /* ── Services (onglets) ── */
@@ -138,7 +157,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .band .media img{width:100%;height:100%;object-fit:cover}
 .band .media.contain img{object-fit:contain}
 .panel-hero{padding-block:clamp(40px,6vw,72px) 8px}
-.panel-hero h1{font-size:clamp(30px,4.2vw,48px);font-weight:800;line-height:1.1;max-width:20ch;margin-top:14px}
+.panel-hero h2{font-size:clamp(30px,4.2vw,48px);font-weight:800;line-height:1.1;max-width:20ch;margin-top:14px}
 .panel-hero p{color:var(--text);max-width:60ch;margin-top:14px;font-size:16px}
 
 /* ── Réalisations ── */
@@ -191,6 +210,18 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .foot nav{display:flex;flex-wrap:wrap;gap:18px}
 .foot a:hover{color:var(--ink)}
 
+/* barre d'action mobile */
+.mbar{display:none}
+@media (max-width:760px){
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(15,23,42,.06);transition:transform .3s var(--ease)}
+  .mbar.is-hidden{transform:translateY(110%)}
+  .mbar .btn{flex:1;justify-content:center;height:46px}
+  body{padding-bottom:72px}
+  .tab .long{display:none}
+  .tab .short{display:inline}
+  .tabs{justify-content:center}
+}
+
 /* panneaux */
 .panel[hidden]{display:none}
 .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease), transform .6s var(--ease)}
@@ -218,14 +249,15 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 </style>
 </head>
 <body>
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
 
 <header class="top">
   <div class="wrap top-inner">
-    <a class="logo" href="#accueil" data-tab-link="accueil" aria-label="ATECHGROUPE"><span class="mk">A</span>ATECHGROUPE<span class="dot" aria-hidden="true"></span></a>
+    <a class="logo" href="#accueil" data-tab-link="accueil" aria-label="ATECHGROUPE"><span class="mk"><img src="assets/atech-a-white.svg" alt="" width="18" height="15"></span>ATECHGROUPE<span class="dot" aria-hidden="true"></span></a>
     <div class="tabs" role="tablist" aria-label="Sections">
       <button class="tab" role="tab" id="t-accueil" aria-controls="accueil" aria-selected="true" data-en="Home">Accueil</button>
-      <button class="tab" role="tab" id="t-digital" aria-controls="digital" aria-selected="false" tabindex="-1"><span class="d b" aria-hidden="true"></span><span data-en="Digital &amp; Security">Pôle Digital &amp; Sécurité</span></button>
-      <button class="tab" role="tab" id="t-video" aria-controls="video" aria-selected="false" tabindex="-1"><span class="d v" aria-hidden="true"></span><span data-en="Video &amp; Social">Pôle Vidéo &amp; Social</span></button>
+      <button class="tab" role="tab" id="t-digital" aria-controls="digital" aria-selected="false" tabindex="-1"><span class="d b" aria-hidden="true"></span><span class="long" data-en="Digital &amp; Security">Pôle Digital &amp; Sécurité</span><span class="short">Digital</span></button>
+      <button class="tab" role="tab" id="t-video" aria-controls="video" aria-selected="false" tabindex="-1"><span class="d v" aria-hidden="true"></span><span class="long" data-en="Video &amp; Social">Pôle Vidéo &amp; Social</span><span class="short" data-en="Video">Vidéo</span></button>
     </div>
     <div class="top-right">
       <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
@@ -234,7 +266,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
   </div>
 </header>
 
-<main>
+<main id="main">
 
 <!-- ═════ ACCUEIL ═════ -->
 <div class="panel" id="accueil" role="tabpanel" aria-labelledby="t-accueil">
@@ -302,11 +334,11 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
         </ul>
       </div>
       <ol class="steps reveal">
-        <li><span class="n">01</span><div><h4 data-en="Brief received">Brief reçu</h4><p data-en="Goals, constraints, budget, deadline.">Objectifs, contraintes, budget, délai.</p></div></li>
-        <li class="hi"><span class="n">02</span><div><h4 data-en="NDA signed">NDA signé</h4><p data-en="Before any detailed exchange.">Avant tout échange détaillé.</p></div></li>
-        <li><span class="n">03</span><div><h4 data-en="Produced in Dakar">Production à Dakar</h4><p data-en="Development, shooting or design, with regular checkpoints.">Développement, tournage ou design, avec des points réguliers.</p></div></li>
-        <li><span class="n">04</span><div><h4 data-en="Your approval">Votre validation</h4><p data-en="Nothing reaches your client without it.">Rien n'arrive chez votre client sans elle.</p></div></li>
-        <li><span class="n">05</span><div><h4 data-en="Delivered under your brand">Livré sous votre marque</h4><p data-en="Files, go-live or handover, then support.">Fichiers, mise en ligne ou passation, puis support.</p></div></li>
+        <li><span class="n">01</span><div><h3 data-en="Brief received">Brief reçu</h3><p data-en="Goals, constraints, budget, deadline.">Objectifs, contraintes, budget, délai.</p></div></li>
+        <li class="hi"><span class="n">02</span><div><h3 data-en="NDA signed">NDA signé</h3><p data-en="Before any detailed exchange.">Avant tout échange détaillé.</p></div></li>
+        <li><span class="n">03</span><div><h3 data-en="Produced in Dakar">Production à Dakar</h3><p data-en="Development, shooting or design, with regular checkpoints.">Développement, tournage ou design, avec des points réguliers.</p></div></li>
+        <li><span class="n">04</span><div><h3 data-en="Your approval">Votre validation</h3><p data-en="Nothing reaches your client without it.">Rien n'arrive chez votre client sans elle.</p></div></li>
+        <li><span class="n">05</span><div><h3 data-en="Delivered under your brand">Livré sous votre marque</h3><p data-en="Files, go-live or handover, then support.">Fichiers, mise en ligne ou passation, puis support.</p></div></li>
       </ol>
     </div>
   </section>
@@ -339,7 +371,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 <div class="panel" id="digital" role="tabpanel" aria-labelledby="t-digital" hidden>
   <section class="wrap panel-hero">
     <p class="eyebrow" data-en="Digital &amp; Security division">Pôle Digital &amp; Sécurité</p>
-    <h1 data-en="Platforms built to hold, secure from the first line">Des plateformes qui tiennent, sécurisées dès la première ligne</h1>
+    <h2 data-en="Platforms built to hold, secure from the first line">Des plateformes qui tiennent, sécurisées dès la première ligne</h2>
     <p data-en="We design and build sites, apps and SaaS platforms with security designed in, then keep them running at 99.9% availability.">Nous concevons et développons sites, applications et plateformes SaaS avec la sécurité intégrée dès la conception, puis nous les maintenons à 99,9 % de disponibilité.</p>
   </section>
   <section class="sec" style="padding-top:36px">
@@ -364,7 +396,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 <div class="panel" id="video" role="tabpanel" aria-labelledby="t-video" hidden>
   <section class="wrap panel-hero">
     <p class="eyebrow v" data-en="Video &amp; Social division">Pôle Vidéo &amp; Social</p>
-    <h1 data-en="Images that get noticed, shot and delivered in 4K">Des images qui se remarquent, tournées et livrées en 4K</h1>
+    <h2 data-en="Images that get noticed, shot and delivered in 4K">Des images qui se remarquent, tournées et livrées en 4K</h2>
     <p data-en="Corporate films, high-retention edits for social media, motion design and visual identity: everything your brand needs to be seen.">Films institutionnels, montages haute rétention pour les réseaux, motion design et identité visuelle : tout ce qu'il faut pour que votre marque soit vue.</p>
   </section>
   <section class="sec" style="padding-top:36px">
@@ -428,6 +460,11 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 
 </main>
 
+<div class="mbar" id="mbar">
+  <a class="btn btn-dark" href="#contact"><span data-en="Start a project">Démarrer un projet</span></a>
+  <a class="btn btn-light" href="https://wa.me/221786082115" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
 <footer class="foot">
   <div class="wrap row">
     <span data-en="© 2026 ATECH GROUPE · Fann, Dakar, Senegal">© 2026 ATECH GROUPE · Fann, Dakar, Sénégal</span>
@@ -445,7 +482,10 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
   nodes.forEach(function(n){ n.dataset.fr = n.innerHTML; });
   var attrNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-alt],[data-en-aria-label]'));
   attrNodes.forEach(function(n){ if(n.hasAttribute('data-en-alt')) n.dataset.frAlt = n.getAttribute('alt'); if(n.hasAttribute('data-en-aria-label')) n.dataset.frAria = n.getAttribute('aria-label'); });
+  var META = { fr:{t:document.title, d:document.querySelector('meta[name=description]').content},
+    en:{t:'ATECH GROUPE | Secure engineering and video studio in Dakar', d:'ATECH GROUPE brings secure digital engineering and video production together in Dakar: sites, apps, SaaS, 4K video and social content. 99.9% SLA, Security by Design, 100% custom.'} };
   function setLang(l){
+    document.title = META[l].t; document.querySelector('meta[name=description]').content = META[l].d;
     nodes.forEach(function(n){ n.innerHTML = l === 'en' ? n.dataset.en : n.dataset.fr; });
     attrNodes.forEach(function(n){
       if(n.hasAttribute('data-en-alt')) n.setAttribute('alt', l === 'en' ? n.dataset.enAlt : n.dataset.frAlt);
@@ -475,7 +515,7 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
       if(on && focusTab) t.focus();
     });
     observe(document.getElementById(id));
-    if(scroll && history.replaceState) history.replaceState(null, '', location.pathname + location.search + '#' + id);
+    if(scroll && history.pushState && location.hash !== '#' + id) history.pushState({tab:id}, '', location.pathname + location.search + '#' + id);
     if(scroll) window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
   }
   tabs.forEach(function(t, i){
@@ -484,12 +524,17 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
       var j = null;
       if(e.key === 'ArrowRight') j = (i + 1) % tabs.length;
       if(e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+      if(e.key === 'Home') j = 0;
+      if(e.key === 'End') j = tabs.length - 1;
       if(j !== null){ e.preventDefault(); show(tabs[j].getAttribute('aria-controls'), true, false); }
     });
   });
   document.querySelectorAll('[data-tab-link]').forEach(function(a){
     a.addEventListener('click', function(e){ e.preventDefault(); show(a.dataset.tabLink, false, true); });
   });
+  window.addEventListener('popstate', function(){ var h = (location.hash || '').replace('#',''); if(h === '' || ids.indexOf(h) >= 0) show(h || 'accueil', false, false); });
+  var mbar = document.getElementById('mbar'), contactSec = document.getElementById('contact');
+  if(mbar && 'IntersectionObserver' in window){ new IntersectionObserver(function(es){ es.forEach(function(e){ mbar.classList.toggle('is-hidden', e.isIntersecting); }); }, {threshold:.15}).observe(contactSec); }
   var initial = (location.hash || '').replace('#','');
   show(ids.indexOf(initial) >= 0 ? initial : 'accueil', false, false);
   observe(document.getElementById('contact').parentNode);

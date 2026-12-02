@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/atechgroupe_ecommerce.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/admin.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
