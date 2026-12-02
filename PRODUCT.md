@@ -42,6 +42,7 @@ Contact channels: WhatsApp / phone +221 78 608 21 15, contact@atechgroupe.com, F
 - 3 real testimonials (Omar Diallo, SADG; Médicos del Mundo coordination; Béaz Gamiz, École Christ Roi).
 - "50+ projects delivered", "100 % satisfied clients" used on the previous site.
 - Confirmed guarantee: NDA and confidentiality before any brief.
+- Confirmed by the owner on 2026-12-02 (model 2): SLA 99.9 % availability, Security by Design, 100 % custom design and code (no resold templates), Studio 4K (shooting and editing delivered in 4K, social media content).
 - Absent: agency case studies, agency testimonials, certifications, showreel video. Never fabricate them.
 
 ## Product Principles

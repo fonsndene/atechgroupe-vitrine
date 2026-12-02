@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATECH GROUPE | Ingénierie numérique et studio vidéo à Dakar (modèle 2)</title>
+<meta name="description" content="ATECH GROUPE réunit l'ingénierie numérique sécurisée et la production vidéo à Dakar : sites, applications, SaaS, vidéo 4K et réseaux sociaux. SLA 99,9 %, Security by Design, 100 % sur-mesure.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.atechgroupe.com/">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0F172A; --text:#475569; --muted:#94A3B8; --line:#E2E8F0; --line-2:#EEF2F7;
+  --bg:#F5F6F8; --white:#FFFFFF;
+  --blue:#2F5BEA; --blue-soft:#EAF0FE; --violet:#7C3AED; --violet-soft:#F1EAFE; --orange:#F97316; --orange-soft:#FFF1E7;
+  --head:'Plus Jakarta Sans', system-ui, sans-serif; --body:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --r:16px; --r-lg:22px; --shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.06);
+  --gutter:clamp(16px,4vw,40px); --max:1120px; --ease:cubic-bezier(.2,.75,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);font-size:15.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:8px}
+::selection{background:var(--ink);color:#fff}
+input,select,textarea{accent-color:var(--blue)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor}
+.eyebrow.v{color:var(--violet)}
+.sec{padding-block:clamp(56px,7vw,96px)}
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.15;margin-top:12px}
+.sec-head p{color:var(--text);margin-top:12px}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-family:var(--head);font-weight:700;font-size:14px;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease), background-color .2s var(--ease), border-color .2s var(--ease)}
+.btn svg{width:15px;height:15px}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#1E293B;transform:translateY(-1px)}
+.btn-light{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-light:hover{border-color:var(--ink)}
+
+/* ── En-tête ── */
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line-2)}
+.top-inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:800;font-size:17px;letter-spacing:-.01em}
+.logo .mk{width:30px;height:30px;border-radius:8px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:14px}
+.logo .dot{width:6px;height:6px;border-radius:50%;background:var(--blue);margin-left:-6px;align-self:flex-end;margin-bottom:6px}
+.tabs{display:flex;gap:4px;padding:4px;background:var(--bg);border:1px solid var(--line);border-radius:999px}
+.tab{display:inline-flex;align-items:center;gap:8px;border:0;background:none;cursor:pointer;padding:8px 16px;border-radius:999px;font-size:13px;font-weight:500;color:var(--text);white-space:nowrap;transition:background-color .2s, color .2s, box-shadow .2s}
+.tab .d{width:6px;height:6px;border-radius:50%}
+.tab .d.b{background:var(--blue)}.tab .d.v{background:var(--violet)}
+.tab[aria-selected="true"]{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(15,23,42,.1)}
+.top-right{display:flex;justify-content:flex-end;align-items:center;gap:14px}
+.lang{display:flex;gap:4px;font-size:12px;font-weight:600}
+.lang button{border:0;background:none;cursor:pointer;color:var(--muted);padding:4px}
+.lang button[aria-pressed="true"]{color:var(--ink)}
+
+/* ── Hero ── */
+.hero{position:relative;background:linear-gradient(180deg,#EEF2FF 0%,#F6F2FF 55%,var(--bg) 100%);border-bottom:1px solid var(--line-2);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line-2) 1px,transparent 1px),linear-gradient(90deg,var(--line-2) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000 10%,transparent 90%);-webkit-mask-image:linear-gradient(180deg,#000 10%,transparent 90%);opacity:.8}
+.hero .wrap{position:relative;padding-block:clamp(48px,7vw,88px) clamp(40px,5vw,64px);text-align:center}
+.hero h1{font-size:clamp(32px,5vw,58px);font-weight:800;line-height:1.08;max-width:18ch;margin:16px auto 0}
+.hero h1 .g{background:linear-gradient(90deg,var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:var(--text);max-width:56ch;margin:18px auto 0;font-size:16.5px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.pill-note{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;background:#fff;border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--text)}
+.pill-note b{background:var(--ink);color:#fff;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(36px,5vw,56px);text-align:left}
+.kpi{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex-shrink:0}
+.kpi .ic svg{width:18px;height:18px}
+.kpi b{display:block;font-family:var(--head);font-weight:800;font-size:15px;line-height:1.2}
+.kpi span{font-size:12px;color:var(--muted)}
+.ic.b{background:var(--blue-soft);color:var(--blue)}.ic.i{background:#EEF0FF;color:#4F46E5}.ic.v{background:var(--violet-soft);color:var(--violet)}.ic.o{background:var(--orange-soft);color:var(--orange)}
+
+/* ── Vision ── */
+.vision{max-width:760px;margin:clamp(48px,6vw,72px) auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(26px,4vw,44px);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.vision::after{content:"";position:absolute;right:-90px;top:-90px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,#EAF0FE,transparent 70%)}
+.vision h2{font-size:clamp(24px,2.8vw,32px);font-weight:800;line-height:1.2;margin:12px 0 16px;position:relative}
+.vision p{color:var(--text);margin-top:12px;position:relative}
+.vision p strong{color:var(--ink)}
+
+/* ── Pôles (cartes d'entrée) ── */
+.poles{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pole{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;overflow:hidden;display:flex;flex-direction:column;gap:14px;transition:transform .25s var(--ease), box-shadow .25s var(--ease)}
+.pole:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.pole .tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--text)}
+.pole .tag .d{width:7px;height:7px;border-radius:50%}
+.pole h3{font-size:22px;font-weight:800;line-height:1.2}
+.pole p{color:var(--text)}
+.pole ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.pole li{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.pole .media{margin:6px -28px -28px;border-top:1px solid var(--line);background:var(--bg);aspect-ratio:16/8;overflow:hidden;position:relative}
+.pole .media img{width:100%;height:100%;object-fit:cover}
+.pole .media.contain img{object-fit:contain;padding:18px 18px 0}
+.pole .go{font-family:var(--head);font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:6px;margin-top:auto}
+.pole .go svg{width:15px;height:15px;transition:transform .2s}
+.pole:hover .go svg{transform:translateX(3px)}
+
+/* ── Agences / marque blanche ── */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.checks{list-style:none;display:grid;gap:12px;margin-top:22px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks svg{width:20px;height:20px;color:var(--blue);flex-shrink:0;margin-top:2px}
+.checks b{font-family:var(--head);font-weight:700}
+.steps{list-style:none;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:8px;box-shadow:var(--shadow)}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:14px;border-radius:12px;align-items:start}
+.steps li + li{border-top:1px solid var(--line-2)}
+.steps .n{width:36px;height:36px;border-radius:10px;background:var(--bg);display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:13px;color:var(--text)}
+.steps li.hi{background:var(--blue-soft)}
+.steps li.hi .n{background:var(--blue);color:#fff}
+.steps h4{font-family:var(--head);font-weight:700;font-size:15px}
+.steps p{font-size:13.5px;color:var(--text)}
+
+/* ── Services (onglets) ── */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s, transform .2s var(--ease)}
+.svc:hover{border-color:#CBD5E1;transform:translateY(-2px)}
+.svc .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center}
+.svc .ic svg{width:20px;height:20px}
+.svc h3{font-size:17px;font-weight:700;line-height:1.3}
+.svc p{font-size:14px;color:var(--text)}
+.band{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3vw,40px);align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(22px,3.4vw,40px);margin-top:18px;overflow:hidden}
+.band h3{font-size:clamp(22px,2.4vw,28px);font-weight:800;line-height:1.2}
+.band p{color:var(--text);margin-top:10px}
+.band .big{font-family:var(--head);font-weight:800;font-size:clamp(44px,6vw,72px);line-height:1;letter-spacing:-.03em}
+.band .media{border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--bg)}
+.band .media img{width:100%;height:100%;object-fit:cover}
+.band .media.contain img{object-fit:contain}
+.panel-hero{padding-block:clamp(40px,6vw,72px) 8px}
+.panel-hero h1{font-size:clamp(30px,4.2vw,48px);font-weight:800;line-height:1.1;max-width:20ch;margin-top:14px}
+.panel-hero p{color:var(--text);max-width:60ch;margin-top:14px;font-size:16px}
+
+/* ── Réalisations ── */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.case{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease), box-shadow .25s var(--ease)}
+.case:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.case .th{aspect-ratio:16/10;overflow:hidden}
+.case .th img{width:100%;height:100%;object-fit:cover}
+.case .bd{padding:16px 18px 20px}
+.case small{font-size:12px;font-weight:600;color:var(--blue)}
+.case h3{font-size:17px;font-weight:700;margin:4px 0 6px}
+.case p{font-size:13.5px;color:var(--text)}
+.note{font-size:13px;color:var(--muted);margin-top:16px}
+
+/* ── Avis ── */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px}
+.quote blockquote{font-size:14px;color:var(--text);line-height:1.7}
+.quote footer{display:flex;gap:10px;align-items:center;margin-top:auto;padding-top:14px;border-top:1px solid var(--line-2)}
+.quote footer img{width:38px;height:38px;border-radius:50%;object-fit:contain;border:1px solid var(--line);background:#fff;padding:2px}
+.quote strong{display:block;font-family:var(--head);font-size:14px}
+.quote span{font-size:12px;color:var(--muted)}
+
+/* ── Contact ── */
+.contact{background:var(--ink);color:#E2E8F0;border-radius:var(--r-lg);padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,48px)}
+.contact h2{color:#fff;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.15;margin-top:12px}
+.contact .eyebrow{color:#93B4FF}
+.contact p{color:#94A3B8;margin-top:12px}
+.contact ul{list-style:none;margin-top:24px;display:grid;gap:12px;font-size:14.5px}
+.contact ul a:hover{color:#fff;text-decoration:underline}
+.form{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(18px,2.6vw,28px)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:grid;gap:5px}
+.field.full{grid-column:1 / -1}
+.field label{font-size:12.5px;font-weight:600}
+.field label em{font-style:normal;font-weight:400;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:14.5px;background:var(--bg)}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+.field [aria-invalid="true"]{border-color:#DC2626;background:#FEF2F2}
+.form-error{min-height:20px;margin:10px 0 2px;color:#B91C1C;font-size:13.5px}
+.form-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.form-foot small{color:var(--muted);font-size:12px;max-width:36ch}
+.done{display:none;text-align:center;padding:20px 0}
+.done h3{font-size:20px;margin-bottom:6px}
+
+/* pied de page */
+.foot{padding-block:36px 28px;color:var(--text);font-size:13.5px}
+.foot .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:18px}
+.foot a:hover{color:var(--ink)}
+
+/* panneaux */
+.panel[hidden]{display:none}
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease), transform .6s var(--ease)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .top-inner{grid-template-columns:auto 1fr;height:auto;padding-block:10px;row-gap:10px}
+  .tabs{grid-column:1 / -1;grid-row:2;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .svc-grid,.cases,.quotes{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .poles,.split,.band,.contact{grid-template-columns:1fr}
+  .top-right .btn{display:none}
+}
+@media (max-width:560px){
+  .kpis,.svc-grid,.cases,.quotes,.fields{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="logo" href="#accueil" data-tab-link="accueil" aria-label="ATECHGROUPE"><span class="mk">A</span>ATECHGROUPE<span class="dot" aria-hidden="true"></span></a>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" id="t-accueil" aria-controls="accueil" aria-selected="true" data-en="Home">Accueil</button>
+      <button class="tab" role="tab" id="t-digital" aria-controls="digital" aria-selected="false" tabindex="-1"><span class="d b" aria-hidden="true"></span><span data-en="Digital &amp; Security">Pôle Digital &amp; Sécurité</span></button>
+      <button class="tab" role="tab" id="t-video" aria-controls="video" aria-selected="false" tabindex="-1"><span class="d v" aria-hidden="true"></span><span data-en="Video &amp; Social">Pôle Vidéo &amp; Social</span></button>
+    </div>
+    <div class="top-right">
+      <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <a class="btn btn-dark" href="#contact"><span data-en="Start a project">Démarrer un projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ═════ ACCUEIL ═════ -->
+<div class="panel" id="accueil" role="tabpanel" aria-labelledby="t-accueil">
+  <section class="hero">
+    <div class="wrap">
+      <span class="pill-note"><b data-en="Dakar">Dakar</b><span data-en="Digital agency &amp; video studio, white label for agencies">Agence digitale &amp; studio vidéo, marque blanche pour agences</span></span>
+      <h1 data-en="Secure engineering and <span class='g'>striking images</span>, under one roof.">L'ingénierie sécurisée et <span class="g">l'image qui marque</span>, sous un même toit.</h1>
+      <p class="sub" data-en="Sites, apps and SaaS platforms built to last, with films and social content that get noticed. Produced in Dakar, delivered under your brand if you wish.">Des sites, applications et plateformes SaaS conçus pour durer, et des films et contenus sociaux qui se remarquent. Produits à Dakar, livrés sous votre marque si vous le souhaitez.</p>
+      <div class="ctas">
+        <a class="btn btn-dark" href="#contact"><span data-en="Start a project">Démarrer un projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-light" href="#realisations" data-en="See our work">Voir nos réalisations</a>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><span class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><div><b>SLA 99,9%</b><span data-en="High availability">Haute disponibilité</span></div></div>
+        <div class="kpi"><span class="ic i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Security by Design</b><span data-en="Hardened architecture">Architecture blindée</span></div></div>
+        <div class="kpi"><span class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg></span><div><b data-en="100% custom">100% Sur-mesure</b><span data-en="Exclusive design &amp; code">Design &amp; code exclusifs</span></div></div>
+        <div class="kpi"><span class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span><div><b>Studio 4K</b><span data-en="Editing &amp; social media">Montage &amp; Social Media</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <article class="vision reveal">
+      <p class="eyebrow" data-en="Our vision">Notre vision</p>
+      <h2 data-en="The rigour of engineering, the standards of the image.">La rigueur de l'ingénierie, l'exigence de l'image.</h2>
+      <p data-en="Today, a successful online presence tolerates no compromise. A beautiful site is not enough if it is vulnerable or slow, and flawless technology is wasted if nobody notices it.">Aujourd'hui, une présence en ligne réussie ne tolère aucun compromis. Il ne suffit plus d'avoir un beau site s'il est vulnérable ou lent, ni d'avoir une technologie irréprochable si personne ne la remarque.</p>
+      <p data-en="At <strong>Atechgroupe</strong>, we have brought high-security digital architecture and video production together under one roof. The same team builds your platform and films what makes it known, so the code and the image tell the same story.">Chez <strong>Atechgroupe</strong>, nous avons réuni sous un même toit l'architecture numérique de haute sécurité et la production vidéo. La même équipe construit votre plateforme et filme ce qui la fait connaître : le code et l'image racontent la même histoire.</p>
+    </article>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow" data-en="Two divisions">Deux pôles</p><h2 data-en="One team, two areas of expertise">Une équipe, deux expertises</h2></div>
+      <div class="poles">
+        <a class="pole reveal" href="#digital" data-tab-link="digital">
+          <span class="tag"><span class="d" style="background:var(--blue)"></span><span data-en="Digital &amp; Security">Pôle Digital &amp; Sécurité</span></span>
+          <h3 data-en="Sites, apps and platforms built to hold">Sites, applications et plateformes qui tiennent</h3>
+          <p data-en="Web, mobile and SaaS development with security designed in from the start and 99.9% availability.">Développement web, mobile et SaaS, sécurité intégrée dès la conception et disponibilité à 99,9 %.</p>
+          <ul><li>Web</li><li>Mobile</li><li>SaaS</li><li data-en="Security">Sécurité</li><li data-en="Maintenance">Maintenance</li></ul>
+          <span class="go" data-en="Explore the division →">Découvrir le pôle →</span>
+          <div class="media contain"><img src="assets/dashboard-tablet.webp" alt="" width="1280" height="1024" loading="lazy"></div>
+        </a>
+        <a class="pole reveal" href="#video" data-tab-link="video">
+          <span class="tag"><span class="d" style="background:var(--violet)"></span><span data-en="Video &amp; Social">Pôle Vidéo &amp; Social</span></span>
+          <h3 data-en="Films and content that get noticed">Des films et contenus qui se remarquent</h3>
+          <p data-en="Corporate video, high-retention edits, motion design and visual identity, shot and delivered in 4K.">Vidéo institutionnelle, montage haute rétention, motion design et identité visuelle, tournés et livrés en 4K.</p>
+          <ul><li data-en="Corporate video">Vidéo institutionnelle</li><li>Reels &amp; TikTok</li><li>Motion design</li><li data-en="Identity">Identité</li></ul>
+          <span class="go" data-en="Explore the division →">Découvrir le pôle →</span>
+          <div class="media"><img src="studio-reel.webp" alt="" width="900" height="1600" loading="lazy" style="object-position:50% 64%"></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow" data-en="For agencies">Pour les agences</p>
+        <h2 style="font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.15;margin-top:12px" data-en="Your production arm in Dakar, in white label">Votre bras de production à Dakar, en marque blanche</h2>
+        <p style="color:var(--text);margin-top:12px" data-en="International agencies entrust us with development, video and design for their own clients. You stay the only face your client sees.">Les agences internationales nous confient le développement, la vidéo et le design pour leurs propres clients. Vous restez le seul visage que voit votre client.</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b data-en="NDA before the brief.">NDA avant le brief.</b> <span data-en="Nothing is shown publicly without your consent.">Rien n'est montré publiquement sans votre accord.</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b data-en="Your brand, not ours.">Votre marque, pas la nôtre.</b> <span data-en="Deliverables leave under your agency's name.">Les livrables partent au nom de votre agence.</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b data-en="On-the-ground partner.">Partenaire terrain.</b> <span data-en="Shoots and roll-outs in Senegal and West Africa.">Tournages et déploiements au Sénégal et en Afrique de l'Ouest.</span></span></li>
+        </ul>
+      </div>
+      <ol class="steps reveal">
+        <li><span class="n">01</span><div><h4 data-en="Brief received">Brief reçu</h4><p data-en="Goals, constraints, budget, deadline.">Objectifs, contraintes, budget, délai.</p></div></li>
+        <li class="hi"><span class="n">02</span><div><h4 data-en="NDA signed">NDA signé</h4><p data-en="Before any detailed exchange.">Avant tout échange détaillé.</p></div></li>
+        <li><span class="n">03</span><div><h4 data-en="Produced in Dakar">Production à Dakar</h4><p data-en="Development, shooting or design, with regular checkpoints.">Développement, tournage ou design, avec des points réguliers.</p></div></li>
+        <li><span class="n">04</span><div><h4 data-en="Your approval">Votre validation</h4><p data-en="Nothing reaches your client without it.">Rien n'arrive chez votre client sans elle.</p></div></li>
+        <li><span class="n">05</span><div><h4 data-en="Delivered under your brand">Livré sous votre marque</h4><p data-en="Files, go-live or handover, then support.">Fichiers, mise en ligne ou passation, puis support.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="realisations" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow" data-en="Work">Réalisations</p><h2 data-en="Already live">Déjà en ligne</h2></div>
+      <div class="cases">
+        <article class="case reveal"><div class="th"><img src="proj-sadg.webp" alt="SADG" width="900" height="600" loading="lazy"></div><div class="bd"><small data-en="Energy · SaaS">Énergie · SaaS</small><h3>SADG</h3><p data-en="Management platform: stock, distribution, invoicing, real-time dashboard.">Plateforme de gestion : stocks, distribution, facturation, tableau de bord temps réel.</p></div></article>
+        <article class="case reveal"><div class="th"><img src="proj-medicos.webp" alt="Médicos del Mundo" width="900" height="600" loading="lazy"></div><div class="bd"><small data-en="Health · Security">Santé · Sécurité</small><h3>Médicos del Mundo</h3><p data-en="Secure SaaS: encryption, strong authentication, access control.">SaaS sécurisé : chiffrement, authentification renforcée, gestion des accès.</p></div></article>
+        <article class="case reveal"><div class="th"><img src="proj-swaa.webp" alt="SWAA Sénégal" width="900" height="1350" loading="lazy"></div><div class="bd"><small data-en="NGO · Website">ONG · Site web</small><h3>SWAA Sénégal</h3><p data-en="Website for the Society for Women and AIDS in Africa.">Site de la Society for Women and AIDS in Africa.</p></div></article>
+      </div>
+      <p class="note reveal" data-en="Also delivered: École Christ Roi and RNP+ Senegal websites. White-label projects stay confidential.">Également livrés : sites de l'École Christ Roi et de RNP+ Sénégal. Les projets en marque blanche restent confidentiels.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow" data-en="Clients">Clients</p><h2 data-en="What they say">Ce qu'ils en disent</h2></div>
+      <div class="quotes">
+        <figure class="quote reveal"><blockquote data-en="“A reliable, tailor-made management tool that has transformed how we work every day.”">« Un outil de gestion fiable et sur mesure qui a transformé notre organisation au quotidien. »</blockquote><footer><img src="logo-sadg.png" alt="" loading="lazy"><div><strong>Omar Diallo</strong><span data-en="Director, SADG">Directeur, SADG</span></div></footer></figure>
+        <figure class="quote reveal"><blockquote data-en="“Encryption, strong authentication, fine-grained access management: every requirement was met.”">« Chiffrement, authentification renforcée, gestion fine des accès : chaque exigence a été respectée. »</blockquote><footer><img src="logo-medicos.png" alt="" loading="lazy"><div><strong>Médicos del Mundo</strong><span data-en="Senegal coordination">Coordination Sénégal</span></div></footer></figure>
+        <figure class="quote reveal"><blockquote data-en="“Parents and pupils adopted it immediately, and it was delivered on time.”">« Parents et élèves l'ont adopté immédiatement, et tout a été livré dans les délais. »</blockquote><footer><img src="logo-christ-roi.webp" alt="" loading="lazy"><div><strong>Béaz Gamiz</strong><span data-en="Head, École Christ Roi">Directrice, École Christ Roi</span></div></footer></figure>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═════ PÔLE DIGITAL & SÉCURITÉ ═════ -->
+<div class="panel" id="digital" role="tabpanel" aria-labelledby="t-digital" hidden>
+  <section class="wrap panel-hero">
+    <p class="eyebrow" data-en="Digital &amp; Security division">Pôle Digital &amp; Sécurité</p>
+    <h1 data-en="Platforms built to hold, secure from the first line">Des plateformes qui tiennent, sécurisées dès la première ligne</h1>
+    <p data-en="We design and build sites, apps and SaaS platforms with security designed in, then keep them running at 99.9% availability.">Nous concevons et développons sites, applications et plateformes SaaS avec la sécurité intégrée dès la conception, puis nous les maintenons à 99,9 % de disponibilité.</p>
+  </section>
+  <section class="sec" style="padding-top:36px">
+    <div class="wrap">
+      <div class="svc-grid">
+        <article class="svc reveal"><span class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span><h3 data-en="Premium websites">Sites vitrines premium</h3><p data-en="Fast, responsive, well-referenced sites, delivered in 7 to 14 working days.">Rapides, responsives et bien référencés, livrés en 7 à 14 jours ouvrables.</p></article>
+        <article class="svc reveal"><span class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span><h3 data-en="Mobile apps">Applications mobiles</h3><p data-en="iOS and Android, native or cross-platform, published on the stores.">iOS et Android, natives ou cross-platform, publiées sur les stores.</p></article>
+        <article class="svc reveal"><span class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span><h3 data-en="SaaS platforms">Plateformes SaaS</h3><p data-en="Business tools: stock, invoicing, dashboards, roles and permissions.">Outils métier : stocks, facturation, tableaux de bord, rôles et permissions.</p></article>
+        <article class="svc reveal"><span class="ic i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><h3>Security by Design</h3><p data-en="Encryption, strong authentication, fine-grained access control, built in from the design stage.">Chiffrement, authentification renforcée, gestion fine des accès, intégrés dès la conception.</p></article>
+        <article class="svc reveal"><span class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/></svg></span><h3 data-en="E-commerce for your clients">E-commerce pour vos clients</h3><p data-en="Online stores with Wave and Orange Money payment, stock and dashboard.">Boutiques en ligne avec paiement Wave et Orange Money, stocks et tableau de bord.</p></article>
+        <article class="svc reveal"><span class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><h3 data-en="Maintenance &amp; SEO">Maintenance &amp; SEO</h3><p data-en="Updates, backups, monitoring and SEO, from 35,000 FCFA per month.">Mises à jour, sauvegardes, surveillance et référencement, dès 35 000 FCFA par mois.</p></article>
+      </div>
+      <div class="band reveal">
+        <div><p class="eyebrow" data-en="Commitment">Engagement</p><p class="big">99,9%</p><h3 style="margin-top:8px" data-en="Availability you can sell to your clients">Une disponibilité que vous pouvez vendre à vos clients</h3><p data-en="Our SLA covers the sites and platforms we host and maintain.">Notre SLA couvre les sites et plateformes que nous hébergeons et maintenons.</p></div>
+        <div class="media contain"><img src="assets/dashboard-tablet.webp" alt="Tablette affichant un tableau de bord (illustration)" data-en-alt="Tablet showing a dashboard (illustration)" width="1280" height="1024" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═════ PÔLE VIDÉO & SOCIAL ═════ -->
+<div class="panel" id="video" role="tabpanel" aria-labelledby="t-video" hidden>
+  <section class="wrap panel-hero">
+    <p class="eyebrow v" data-en="Video &amp; Social division">Pôle Vidéo &amp; Social</p>
+    <h1 data-en="Images that get noticed, shot and delivered in 4K">Des images qui se remarquent, tournées et livrées en 4K</h1>
+    <p data-en="Corporate films, high-retention edits for social media, motion design and visual identity: everything your brand needs to be seen.">Films institutionnels, montages haute rétention pour les réseaux, motion design et identité visuelle : tout ce qu'il faut pour que votre marque soit vue.</p>
+  </section>
+  <section class="sec" style="padding-top:36px">
+    <div class="wrap">
+      <div class="svc-grid">
+        <article class="svc reveal"><span class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span><h3 data-en="Corporate video">Vidéo institutionnelle</h3><p data-en="Corporate films and reports shot in Senegal and West Africa.">Films corporate et reportages tournés au Sénégal et en Afrique de l'Ouest.</p></article>
+        <article class="svc reveal"><span class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg></span><h3 data-en="High-retention editing">Montage haute rétention</h3><p data-en="Reels, TikTok and YouTube: a hook in the first seconds, tight pacing, dynamic subtitles.">Reels, TikTok et YouTube : accroche dès les premières secondes, rythme serré, sous-titres dynamiques.</p></article>
+        <article class="svc reveal"><span class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Motion design</h3><p data-en="Logo animation, explainers, broadcast packages and animated figures.">Animation de logo, vidéos explicatives, habillages et chiffres animés.</p></article>
+        <article class="svc reveal"><span class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h3 data-en="Visual identity">Identité visuelle</h3><p data-en="Logo, brand guidelines, flyers, posters and roll-ups.">Logo, charte graphique, flyers, affiches et kakémonos.</p></article>
+        <article class="svc reveal"><span class="ic v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><h3 data-en="Social media content">Contenus réseaux sociaux</h3><p data-en="Regular visuals and videos aligned with your identity, ready to publish.">Visuels et vidéos réguliers alignés sur votre identité, prêts à publier.</p></article>
+        <article class="svc reveal"><span class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16"/></svg></span><h3>Studio 4K</h3><p data-en="Shooting and editing delivered in 4K, with cut-downs for every format.">Tournage et montage livrés en 4K, avec déclinaisons pour chaque format.</p></article>
+      </div>
+      <div class="band reveal">
+        <div><p class="eyebrow v" data-en="On the ground">Sur le terrain</p><h3 data-en="Your film crew in Dakar">Votre équipe de tournage à Dakar</h3><p data-en="For agencies whose clients operate in Senegal or West Africa, we shoot on site and deliver the edit under your brand.">Pour les agences dont les clients opèrent au Sénégal ou en Afrique de l'Ouest, nous tournons sur place et livrons le montage sous votre marque.</p></div>
+        <div class="media"><img src="assets/team-about.webp" alt="Vidéaste de l'équipe (visuel d'illustration)" data-en-alt="Team videographer (illustrative image)" width="1200" height="1600" loading="lazy" style="object-position:50% 25%;background:linear-gradient(160deg,#EDE7FE,#E0E8FD)"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═════ CONTACT (commun) ═════ -->
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <p class="eyebrow" data-en="Start a project">Démarrer un projet</p>
+        <h2 data-en="Tell us about your project">Parlez-nous de votre projet</h2>
+        <p data-en="Reply within 24 hours. An NDA can be signed before you share any detail.">Réponse sous 24 h. Un NDA peut être signé avant que vous ne partagiez le moindre détail.</p>
+        <ul>
+          <li><a href="tel:+221786082115">+221 78 608 21 15</a> <span data-en="(phone &amp; WhatsApp)">(téléphone &amp; WhatsApp)</span></li>
+          <li><a href="mailto:contact@atechgroupe.com">contact@atechgroupe.com</a></li>
+          <li data-en="Fann, Dakar, Senegal · Mon–Sat, 8:00–19:00 GMT">Fann, Dakar, Sénégal · Lun–Sam, 8 h–19 h (GMT)</li>
+        </ul>
+      </div>
+      <div class="form">
+        <form id="briefForm" novalidate>
+          <div class="fields">
+            <div class="field"><label for="fNom" data-en="Your name">Votre nom</label><input id="fNom" name="nom" autocomplete="name" required></div>
+            <div class="field"><label for="fSociete" data-en="Company / agency">Entreprise / agence</label><input id="fSociete" name="societe" autocomplete="organization"></div>
+            <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="fTel" data-en="Phone / WhatsApp">Téléphone / WhatsApp</label><input id="fTel" name="tel" type="tel" autocomplete="tel"></div>
+            <div class="field full"><label for="fType" data-en="Division">Pôle</label>
+              <select id="fType" name="type" required>
+                <option value="" data-en="Choose">Choisir</option>
+                <option value="Pôle Digital & Sécurité" data-en="Digital &amp; Security">Pôle Digital &amp; Sécurité</option>
+                <option value="Pôle Vidéo & Social" data-en="Video &amp; Social">Pôle Vidéo &amp; Social</option>
+                <option value="Les deux pôles" data-en="Both divisions">Les deux pôles</option>
+                <option value="Production en marque blanche" data-en="White-label production">Production en marque blanche</option>
+                <option value="Matériel informatique (sur commande)" data-en="IT hardware (on order)">Matériel informatique (sur commande)</option>
+              </select></div>
+            <div class="field full"><label for="fBrief"><span data-en="Your project">Votre projet</span> <em data-en="(goals, deadline)">(objectifs, délai)</em></label><textarea id="fBrief" name="brief"></textarea></div>
+          </div>
+          <p class="form-error" id="formError" role="alert"></p>
+          <div class="form-foot"><small data-en="Opens in WhatsApp, ready to send. No data is stored here.">S'ouvre dans WhatsApp, prêt à envoyer. Aucune donnée n'est stockée ici.</small><button class="btn btn-dark" type="submit" data-en="Send">Envoyer</button></div>
+        </form>
+        <div class="done" id="formDone" tabindex="-1"><h3 data-en="Ready to send">Prêt à partir</h3><p data-en="Your message is open in WhatsApp: just send it.">Votre message est ouvert dans WhatsApp : il ne reste qu'à l'envoyer.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap row">
+    <span data-en="© 2026 ATECH GROUPE · Fann, Dakar, Senegal">© 2026 ATECH GROUPE · Fann, Dakar, Sénégal</span>
+    <nav aria-label="Pied de page" data-en-aria-label="Footer"><a href="#accueil" data-tab-link="accueil" data-en="Home">Accueil</a><a href="#digital" data-tab-link="digital" data-en="Digital &amp; Security">Digital &amp; Sécurité</a><a href="#video" data-tab-link="video" data-en="Video &amp; Social">Vidéo &amp; Social</a><a href="https://wa.me/221786082115" target="_blank" rel="noopener">WhatsApp</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var doc = document.documentElement; doc.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Langue */
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  nodes.forEach(function(n){ n.dataset.fr = n.innerHTML; });
+  var attrNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-alt],[data-en-aria-label]'));
+  attrNodes.forEach(function(n){ if(n.hasAttribute('data-en-alt')) n.dataset.frAlt = n.getAttribute('alt'); if(n.hasAttribute('data-en-aria-label')) n.dataset.frAria = n.getAttribute('aria-label'); });
+  function setLang(l){
+    nodes.forEach(function(n){ n.innerHTML = l === 'en' ? n.dataset.en : n.dataset.fr; });
+    attrNodes.forEach(function(n){
+      if(n.hasAttribute('data-en-alt')) n.setAttribute('alt', l === 'en' ? n.dataset.enAlt : n.dataset.frAlt);
+      if(n.hasAttribute('data-en-aria-label')) n.setAttribute('aria-label', l === 'en' ? n.dataset.enAriaLabel : n.dataset.frAria);
+    });
+    doc.lang = l;
+    document.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === l); });
+    try{ localStorage.setItem('atech-lang', l); }catch(e){}
+  }
+  document.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang); }); });
+  var start = 'fr'; try{ start = new URLSearchParams(location.search).get('lang') || localStorage.getItem('atech-lang') || 'fr'; }catch(e){}
+  if(start === 'en') setLang('en');
+
+  /* Apparition */
+  var io = ('IntersectionObserver' in window && !reduce) ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, {threshold:.1}) : null;
+  function observe(scope){ scope.querySelectorAll('.reveal:not(.is-in)').forEach(function(el){ if(io) io.observe(el); else el.classList.add('is-in'); }); }
+
+  /* Onglets (Accueil / Digital / Vidéo) */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var ids = ['accueil','digital','video'];
+  function show(id, focusTab, scroll){
+    if(ids.indexOf(id) < 0) id = 'accueil';
+    tabs.forEach(function(t){
+      var on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      if(on && focusTab) t.focus();
+    });
+    observe(document.getElementById(id));
+    if(scroll && history.replaceState) history.replaceState(null, '', location.pathname + location.search + '#' + id);
+    if(scroll) window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ show(t.getAttribute('aria-controls'), false, true); });
+    t.addEventListener('keydown', function(e){
+      var j = null;
+      if(e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+      if(e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+      if(j !== null){ e.preventDefault(); show(tabs[j].getAttribute('aria-controls'), true, false); }
+    });
+  });
+  document.querySelectorAll('[data-tab-link]').forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); show(a.dataset.tabLink, false, true); });
+  });
+  var initial = (location.hash || '').replace('#','');
+  show(ids.indexOf(initial) >= 0 ? initial : 'accueil', false, false);
+  observe(document.getElementById('contact').parentNode);
+  if(initial === 'contact' || initial === 'realisations'){ var el = document.getElementById(initial); if(el) el.scrollIntoView(); }
+
+  /* Formulaire → WhatsApp */
+  var form = document.getElementById('briefForm'), err = document.getElementById('formError');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var en = doc.lang === 'en';
+    var req = [['nom', en ? 'your name' : 'votre nom'], ['email', en ? 'your email' : 'votre email'], ['type', en ? 'the division' : 'le pôle']];
+    var missing = [], first = null;
+    req.forEach(function(r){
+      var el = form[r[0]], bad = !el.value.trim() || (r[0] === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
+      el.setAttribute('aria-invalid', bad); if(bad){ missing.push(r[1]); if(!first) first = el; }
+    });
+    if(missing.length){ err.textContent = (en ? 'Please add ' : 'Indiquez ') + missing.join(', ') + '.'; first.focus(); return; }
+    err.textContent = '';
+    var f = form;
+    var text = (en ? 'Hello ATECH GROUPE, new project.' : 'Bonjour ATECH GROUPE, nouveau projet.') + '\n\n' +
+      (en ? 'Name: ' : 'Nom : ') + f.nom.value.trim() + '\n' + (en ? 'Company: ' : 'Entreprise : ') + (f.societe.value.trim() || '-') + '\n' +
+      'Email : ' + f.email.value.trim() + '\n' + (en ? 'Phone: ' : 'Tél : ') + (f.tel.value.trim() || '-') + '\n' +
+      (en ? 'Division: ' : 'Pôle : ') + f.type.value + '\n\n' + (f.brief.value.trim() || '-');
+    window.open('https://wa.me/221786082115?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    form.style.display = 'none'; var d = document.getElementById('formDone'); d.style.display = 'block'; d.focus();
+  });
+})();
+</script>
+</body>
+</html>
