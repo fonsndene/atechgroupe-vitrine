@@ -24,7 +24,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": ["ProfessionalService", "Organization"], "@id": "https://www.atechgroupe.com/#organization", "name": "ATECH GROUPE", "url": "https://www.atechgroupe.com/", "logo": "https://www.atechgroupe.com/brand/ATech-lockup-light.png", "telephone": "+221786082115", "email": "contact@atechgroupe.com", "address": {"@type": "PostalAddress", "streetAddress": "Fann", "addressLocality": "Dakar", "addressCountry": "SN"}, "knowsAbout": ["Développement web", "Applications mobiles", "Plateformes SaaS", "Sécurité applicative", "Vidéo institutionnelle", "Montage vidéo", "Motion design", "Identité visuelle", "Production en marque blanche"]}
 </script>
-<link rel="preload" as="image" href="/assets/team-hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/hero-dakar.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -85,51 +85,31 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 .lang button:hover{background:var(--bg)}
 .lang button[aria-pressed="true"]{color:var(--ink)}
 
-/* ── Hero (repris de la version 1) ── */
-.hero{background:#fff;overflow:hidden;border-bottom:0}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:24px;padding-top:clamp(28px,4vw,48px)}
-.hello{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
-.hello svg{width:18px;height:18px}
-.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:800;line-height:1.12;letter-spacing:-.025em;margin:16px 0 18px}
-.hero h1 .blue{color:var(--blue)}
-.hero .lead{color:var(--text);max-width:46ch;font-size:16px}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px}
-.btn-blue{background:var(--blue);color:#fff;border-radius:10px;height:48px;padding:0 24px;box-shadow:0 8px 20px rgba(47,91,234,.25)}
-.btn-blue:hover{background:#1B3FB8;transform:translateY(-2px)}
-.circle{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1.5px solid #D6E0FB;color:var(--blue);background:#fff;transition:background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease), transform .2s var(--ease)}
-.circle svg{width:18px;height:18px}
-.cta:hover .circle{background:var(--blue);color:#fff;border-color:var(--blue);transform:rotate(-30deg)}
-.hero-visual{position:relative;justify-self:center;width:min(100%,520px);aspect-ratio:1/1.02}
-.blob{position:absolute;left:8%;right:4%;top:12%;bottom:0;background:linear-gradient(160deg,#4B76F2,var(--blue) 55%,#1B3FB8);border-radius:48% 52% 40% 60% / 56% 46% 54% 44%}
-.hero-visual .person{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:82%;height:auto;z-index:1}
-.chip{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:10px;padding:10px 14px;font-family:var(--head);font-size:13px;font-weight:700;box-shadow:var(--shadow);white-space:nowrap}
-.chip .d{width:9px;height:9px;border-radius:50%;background:var(--blue)}
-.chip svg{width:18px;height:18px;color:var(--blue)}
-.chip.dark{background:var(--ink);color:#fff}
-.chip.soft{background:var(--blue-soft);color:#1B3FB8}
-.c1{right:-2%;top:38%}.c2{left:-4%;top:58%}.c3{right:2%;top:70%}
-.deco-bolt{position:absolute;right:6%;top:4%;width:40px;z-index:2;color:#F5B400}
-.deco-arrow{position:absolute;left:-2%;top:72%;width:60px;color:var(--ink);z-index:2}
-.ticker{background:var(--blue);color:#fff;overflow:hidden}
-.ticker-track{display:flex;width:max-content;animation:roll 34s linear infinite}
-.ticker-track span{display:flex;align-items:center;gap:28px;padding:18px 14px;font-family:var(--head);font-size:clamp(16px,1.6vw,20px);font-weight:700;white-space:nowrap}
-.ticker-track svg{width:14px;height:14px;opacity:.85}
-@keyframes roll{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:no-preference){
-  .chip{animation:float 5s ease-in-out infinite}
-  .c2{animation-delay:-1.6s}.c3{animation-delay:-3.2s}
-  @keyframes float{50%{transform:translateY(-8px)}}
+/* ── Hero plein écran cinématique ── */
+.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:center;color:#fff;overflow:hidden;background:#0B1022}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% center}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,30,.94) 0%,rgba(8,12,30,.82) 34%,rgba(8,12,30,.35) 62%,rgba(8,12,30,.05) 100%),linear-gradient(0deg,rgba(8,12,30,.55) 0%,transparent 35%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:clamp(72px,10vw,120px) clamp(110px,12vw,150px)}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.06);font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.9)}
+.hero-kicker i{width:7px;height:7px;border-radius:50%;background:#7EA2FF;box-shadow:0 0 0 4px rgba(126,162,255,.18)}
+.hero h1{color:#fff;font-size:clamp(38px,5.6vw,72px);font-weight:800;line-height:1.04;letter-spacing:-.035em;max-width:13ch;margin:22px 0 20px}
+.hero h1 .hl{color:#8FB0FF}
+.hero .lead{color:rgba(255,255,255,.8);max-width:46ch;font-size:clamp(16px,1.3vw,18px);line-height:1.6}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn-blue{background:var(--blue);color:#fff;height:50px;padding:0 26px;box-shadow:0 10px 30px rgba(47,91,234,.45)}
+.btn-blue:hover{background:#4169F0;transform:translateY(-1px)}
+.btn-glass{height:50px;padding:0 24px;color:#fff;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.06)}
+.btn-glass:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+.hero .proof{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:36px;font-size:13.5px;color:rgba(255,255,255,.72)}
+.hero .proof span{display:inline-flex;align-items:center;gap:8px}
+.hero .proof svg{width:16px;height:16px;color:#8FB0FF}
+.kpi-row{position:relative;z-index:2;margin-top:clamp(-84px,-7vw,-64px)}
+@media (max-width:760px){
+  .hero{min-height:auto}
+  .hero-bg{object-position:72% center}
+  .hero::after{background:linear-gradient(180deg,rgba(8,12,30,.55) 0%,rgba(8,12,30,.85) 55%,rgba(8,12,30,.95) 100%)}
+  .hero .wrap{padding-block:64px 100px}
 }
-@media (max-width:820px){
-  .hero-grid{grid-template-columns:1fr}
-  .hero-visual{width:min(100%,420px);margin-top:10px}
-}
-@media (max-width:560px){
-  .chip{font-size:12px;padding:8px 11px}
-  .c1{right:-1%}.c2{left:0}
-  .deco-arrow{display:none}
-}
-.kpi-row{padding-top:clamp(28px,4vw,44px)}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
 .kpi{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
 .kpi .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex-shrink:0}
@@ -313,31 +293,22 @@ h1,h2,h3{font-family:var(--head);letter-spacing:-.02em;color:var(--ink)}
 <!-- ═════ ACCUEIL ═════ -->
 <div class="panel" id="accueil" role="tabpanel" aria-labelledby="t-accueil">
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="hello"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 6.9H22l-6 4.6 2.3 7L12 16.2 5.7 20.5 8 13.5 2 8.9h7.6z"/></svg><span data-en="Welcome to ATECH GROUPE">Bienvenue chez ATECH GROUPE</span></p>
-        <h1 data-en="Your <span class='blue'>production</span> partner based in <span class='blue'>Dakar</span>">Votre partenaire de <span class="blue">production</span> basé à <span class="blue">Dakar</span></h1>
-        <p class="lead" data-en="Web development, apps, corporate video, motion design and visual identity, produced white-label for international agencies. An NDA is signed before every brief.">Développement web, applications, vidéo institutionnelle, motion design et identité visuelle, produits en marque blanche pour les agences internationales. Un NDA est signé avant chaque brief.</p>
-        <a class="cta" href="#contact"><span class="btn btn-blue" data-en="Send a brief">Envoyer un brief</span><span class="circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <img class="hero-bg" src="assets/hero-dakar.webp" alt="" width="2400" height="1029" fetchpriority="high">
+    <div class="wrap">
+      <span class="hero-kicker"><i aria-hidden="true"></i><span data-en="Digital agency &amp; video studio · Dakar">Agence digitale &amp; studio vidéo · Dakar</span></span>
+      <h1 data-en="Your <span class='hl'>production</span> partner based in <span class='hl'>Dakar</span>.">Votre partenaire de <span class="hl">production</span> basé à <span class="hl">Dakar</span>.</h1>
+      <p class="lead" data-en="Web development, apps, corporate video, motion design and visual identity, produced white-label for international agencies.">Développement web, applications, vidéo institutionnelle, motion design et identité visuelle, produits en marque blanche pour les agences internationales.</p>
+      <div class="ctas">
+        <a class="btn btn-blue" href="#contact"><span data-en="Send a brief">Envoyer un brief</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        <a class="btn btn-glass" href="#realisations" data-en="See our work">Voir nos réalisations</a>
       </div>
-      <div class="hero-visual">
-        <div class="blob" aria-hidden="true"></div>
-        <img class="person" src="assets/team-hero.webp" alt="Un membre de l'équipe ATECH GROUPE (visuel d'illustration)" data-en-alt="A member of the ATECH GROUPE team (illustrative image)" width="1200" height="1600" fetchpriority="high">
-        <svg class="deco-bolt" viewBox="0 0 40 56" aria-hidden="true"><path d="M24 0 4 32h14l-4 24 22-34H22z" fill="currentColor" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/></svg>
-        <svg class="deco-arrow" viewBox="0 0 60 50" fill="none" aria-hidden="true"><path d="M52 6C38 4 18 12 14 40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 32l8 9 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="chip dark c1" data-en="White-label production">Production en marque blanche</span>
-        <span class="chip c2"><span class="d"></span><span data-en="Web &amp; apps">Web &amp; applications</span></span>
-        <span class="chip soft c3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-en="NDA before the brief">NDA avant le brief</span></span>
-      </div>
+      <p class="proof">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-en="NDA before every brief">NDA avant chaque brief</span></span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Quote within 24 h">Devis sous 24 h</span></span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-en="50+ projects delivered">50+ projets livrés</span></span>
+      </p>
     </div>
   </section>
-
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span data-en="Web development <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Mobile apps <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Application security <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> 4K corporate video <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Motion design <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Visual identity <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> White label <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg>">Développement web <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Applications mobiles <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Sécurité applicative <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Vidéo institutionnelle 4K <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Motion design <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Identité visuelle <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Marque blanche <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg></span>
-      <span data-en="Web development <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Mobile apps <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Application security <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> 4K corporate video <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Motion design <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> Visual identity <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg> White label <svg viewBox='0 0 24 24'><path d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='currentColor'/></svg>">Développement web <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Applications mobiles <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Sécurité applicative <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Vidéo institutionnelle 4K <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Motion design <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Identité visuelle <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg> Marque blanche <svg viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="currentColor"/></svg></span>
-    </div>
-  </div>
 
   <section class="kpi-row">
     <div class="wrap">
